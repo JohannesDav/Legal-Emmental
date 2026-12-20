@@ -1,0 +1,562 @@
+"""Run python3 build_page.py to rebuild the standalone index.html beside this file."""
+import json
+import re
+from html import escape
+from pathlib import Path
+from urllib.parse import quote
+
+# Vector trace of Swiss cheese book icon.png. Keep the builder self-contained.
+LOGO = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="78 48 457 548">
+  <path fill="#182e37" fill-rule="evenodd" d="
+    M161 50 H503 Q532 50 532 81 V161
+    A74 74.5 0 0 0 532 310 V466 Q532 481 520 489
+    L521 557 C530 578 517 593 494 593 H151
+    C109 593 80 561 80 518 V137 C80 90 116 50 161 50 Z
+    M185 175 a68.5 70.5 0 1 0 137 0 a68.5 70.5 0 1 0 -137 0 Z
+    M349 362 a52 53 0 1 0 104 0 a52 53 0 1 0 -104 0 Z
+    M190 381 a26 27 0 1 0 52 0 a26 27 0 1 0 -52 0 Z
+    M154 489 H497 V559 H154 A35 35 0 0 1 154 489 Z"/>
+</svg>"""
+
+ROOT = Path(__file__).resolve().parent
+
+
+def rows(agent, file="findings"):
+    path = ROOT / agent / (file + ".jsonl")
+    with path.open(encoding="utf-8") as stream:
+        for number, line in enumerate(stream, 1):
+            if not line.strip():
+                continue
+            try:
+                yield json.loads(line)
+            except json.JSONDecodeError as exc:
+                if not line.endswith("\n"):
+                    print(f"Skipping unfinished last line in {path}")
+                    break
+                raise ValueError(f"{path}:{number}: {exc}") from exc
+
+
+def findings(agent):
+    results = list(rows(agent))
+    if agent != "Fuzzer":
+        return results
+    # Only a definite disagreement is a finding. Attach its question and facts.
+    cases = {case["id"]: case for case in rows(agent, "cases")}
+    final = []
+    for row in results:
+        if {row["intended_outcome"], row["legal_outcome"]} == {"yes", "no"}:
+            if any(row.get(key) is None for key in ("impact", "likelihood")):
+                raise ValueError(f"Fuzzer case {row['case_id']} needs both impact and likelihood. "
+                                 "Rebuild after rescoring finishes.")
+            case = cases[row["case_id"]]
+            final.append(dict(row, question=case["question"], scenario=case["scenario"]))
+    return final
+
+
+def characteristic_options(prompt, results):
+    field = re.search(r"(?ms)^- characteristics:(.*?)(?=^- |\Z)", prompt)
+    allowed = re.findall(r'"([^"]+)"', field[1]) if field else []
+    if not allowed:
+        raise ValueError("Cannot read allowed characteristics from Equality/prompt.md")
+    present = {tag for row in results for tag in row["characteristics"]}
+    return [tag for tag in allowed if tag in present]
+
+
+def build():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    sections = re.split(r"(?m)^#{1,3} +(.+?) *$", readme)
+    md = dict(zip(sections[1::2], map(str.strip, sections[2::2])))
+    agents = {}
+    for name in ("Fuzzer", "Housekeeping", "Opinion", "Equality", "Constitution"):
+        results = findings(name)
+        prompt = (ROOT / name / "prompt.md").read_text(encoding="utf-8")
+        agents[name] = dict(description=md[name], prompt=prompt, rows=results)
+        if name == "Equality":
+            agents[name]["options"] = characteristic_options(prompt, results)
+        print(f"{name}: {len(results):,}")
+    data = dict(agents=agents)
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    output = ROOT / "index.html"
+    temp = output.with_suffix(".html.tmp")
+    page = HTML.replace("ICON_URL", quote(LOGO)).replace("HEADER_ICON", LOGO)
+    page = page.replace("DISCLAIMER_TEXT", escape(md["Disclaimer"], quote=False))
+    temp.write_text(page.replace("DATA_JSON", payload), encoding="utf-8")
+    temp.replace(output)
+    print(output)
+
+
+HTML = r"""<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal Emmental</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,ICON_URL">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182e37;--gray:#53636a;--line:#dce2e1;--primary:#14635f;--accent:#25857d;--soft:#e2f2ee;--paper:#f7f8f6}
+html{scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+.wrap{width:min(1100px,91%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+.flex,button,.control,nav,.metrics,.tools{display:flex;align-items:center;gap:10px}
+.brand{padding:23px 0 8px}
+.project{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px;color:var(--gray);font-size:15px}
+.project a{font-size:14px;font-weight:550;text-underline-offset:3px}
+.brand{font-size:21px;letter-spacing:-.8px;font-weight:710}
+.logo{display:flex;width:30px;height:36px}
+.logo svg{width:100%;height:100%}
+button,input,select{color:inherit;font:inherit;min-width:0}
+button,select{cursor:pointer}
+button{background:none;border:0;padding:0;font-weight:550}
+button:hover,a,summary:hover{color:var(--primary)}
+:focus-visible{outline:3px solid #3979b6;outline-offset:2px}
+svg.icon{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+nav{gap:clamp(15px,3vw,45px)}
+nav button{padding:13px 0 16px;position:relative;font-size:14px;color:var(--gray);gap:8px}
+nav span{font-size:12px;background:#f1f2ef;border-radius:6px;padding:1px 7px;font-variant-numeric:tabular-nums}
+nav [aria-current]{color:var(--primary)}
+nav [aria-current] span{background:var(--soft)}
+nav [aria-current]:after{content:"";position:absolute;bottom:-1px;height:3px;left:0;right:0;background:var(--accent)}
+.hero{padding:30px 0 25px}
+h1,h2{font:normal 36px/1.1 Georgia,serif;letter-spacing:-1.4px;margin:0 0 12px}
+#intro{max-width:84ch;color:#455960;line-height:1.65;margin:0}
+#showPrompt{color:var(--primary);font-size:14px;gap:6px;margin-top:7px;padding:4px 0}
+#showPrompt:hover{text-decoration:underline;text-underline-offset:3px}
+#showPrompt svg{width:16px}
+#promptDialog{width:min(94%,760px);padding:0;max-height:88vh;max-height:88dvh}
+#promptDialog .flex{position:sticky;top:0;background:white;border-bottom:1px solid var(--line);padding:18px 24px;justify-content:space-between}
+#promptDialog h2{margin:0;font-size:27px}
+#promptText{white-space:pre-wrap;line-height:1.65;margin:0;padding:22px 24px 30px;tab-size:2}
+body:has(dialog[open]){overflow:hidden}
+.tools{font-size:14px}
+.control,.box{border:1px solid #d6d8d5;border-radius:8px;background:white;padding:0 14px;height:44px;gap:9px}
+.control{flex:1;min-width:0;color:var(--gray)}
+input{width:100%;border:none;background:none;color:var(--ink);height:100%}
+input:focus{outline:none}
+.control:focus-within{border-color:#3979b6}
+.sort{position:relative;display:flex;align-items:center}
+.sort svg{position:absolute;left:14px;pointer-events:none}
+.sort select{padding-left:42px}
+.box:hover{border-color:#939997}
+#toggle[aria-expanded=true]{background:#eeefec}
+#equality{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:14px;flex-wrap:wrap}
+#equality>div{min-width:0}
+#equality .caption{display:block;font-weight:600;font-size:16px;margin-bottom:6px}
+#equality select{width:100%;height:41px;border-color:#c7c9c5}
+#effects{display:flex;background:white;border-radius:8px;border:1px solid var(--line);padding:3px}
+#effects button{justify-content:center;padding:6px 12px;border-radius:5px;color:var(--gray)}
+#effects [aria-pressed=true]{background:var(--soft);color:var(--primary)}
+#filters{display:flex;flex-wrap:wrap;gap:14px;padding:16px 0 4px}
+#filters label{font-weight:550;display:grid;gap:5px;font-size:13px;max-width:100%}
+#filters select{height:39px;font-weight:400;font-size:14px}
+[hidden]{display:none!important}
+.bar{justify-content:space-between;font-size:13px;color:var(--gray);margin:18px 0 12px}
+#clear{color:var(--primary)}
+#list{background:white;border:1px solid var(--line);border-radius:12px}
+details+details{border-top:1px solid var(--line)}
+summary{display:flex;align-items:center;gap:28px;padding:22px 25px;list-style:none;cursor:pointer;border-radius:10px}
+summary::-webkit-details-marker{display:none}
+summary:hover,details[open] summary{background:#fafcfb}
+.copy{flex:1;min-width:0}
+.ref{font-size:13px;font-weight:620;color:var(--primary);margin-bottom:6px}
+.text,.question{line-height:1.55;color:var(--ink)}
+.secondary{margin-top:7px}
+.secondary strong{font-weight:630;color:var(--ink);margin-right:5px}
+.question{font-weight:620;margin:10px 0}
+.answers{display:flex;flex-wrap:wrap;gap:6px 24px;color:var(--gray);font-size:14px}
+.answers strong{color:var(--ink);margin-left:6px}
+.metrics{gap:20px;text-align:right;color:var(--gray);font-size:12px}
+.metric{min-width:74px}
+.metric b{font-weight:610;font-size:17px;color:var(--ink);display:block;font-variant-numeric:tabular-nums}
+.metric small{color:var(--gray);font-size:13px;font-weight:400}
+.meter{display:block;margin-top:5px;background:#eaeae6;height:4px;border-radius:4px}
+.meter i{display:block;background:var(--accent);height:100%;border-radius:inherit}
+.arrow{color:var(--gray)}
+[open] .arrow{transform:rotate(180deg)}
+.detail{padding:2px 25px 23px;background:#fafcfb;border-radius:0 0 12px 12px}
+dl{margin:0;border-top:1px solid var(--line);padding-top:3px}
+dt{margin:15px 0 3px;font-weight:650;font-size:14px}
+dd{margin:0;color:#394e56;max-width:82ch;line-height:1.65}
+dd+dd{margin-top:5px}
+details,dialog{overflow-wrap:anywhere}
+#pages{justify-content:center;gap:22px;margin:20px 0;font-size:14px}
+:disabled{opacity:.4;cursor:default}
+footer{padding:25px 0 38px;color:var(--gray);font-size:15px}
+dialog{width:min(92%,480px);padding:28px;border:0;border-radius:14px;color:inherit}
+dialog::backdrop{background:#181a2066}
+dialog button{float:right;padding:6px}
+h2{font-size:32px;letter-spacing:-.7px}
+.agent-picker{display:none}
+.empty{text-align:center;padding:42px 10px;color:var(--gray)}
+@media(max-width:850px){
+nav{justify-content:space-between;gap:6px}
+nav button{font-size:13px;gap:4px}
+summary{gap:15px;padding:18px}
+.metrics{gap:10px}
+.detail{padding:0 18px 20px}
+}
+@media(max-width:720px){
+nav{display:none}
+#equality{gap:12px}
+#equality>div{width:100%}
+#effects button{flex:auto;font-size:13px;padding:9px 3px}
+input{font-size:16px}
+.agent-picker{display:flex;position:relative;align-items:center;margin-bottom:15px;color:var(--primary)}
+.agent-picker span,.agent-picker svg{position:absolute;pointer-events:none}
+.agent-picker span{left:12px;padding-right:11px;border-right:1px solid #a1c9c3;font-size:13px;font-weight:550}
+.agent-picker svg.icon{right:12px;width:21px;height:21px;stroke-width:2.3}
+#mobile{appearance:none;width:100%;height:48px;padding:0 40px 0 76px;border:1px solid #86b8b2;
+  border-radius:9px;background:var(--soft);font-size:16px;font-weight:620}
+#mobile:hover,#mobile:active{border-color:var(--primary)}
+.brand{padding:14px 0 6px}
+.project{font-size:14px;margin-bottom:16px}
+.brand{font-size:18px}
+.logo{width:25px;height:30px}
+.hero{padding:24px 0 20px}
+h1{font-size:24px;letter-spacing:-1px}
+#promptDialog .flex{padding:12px 16px}
+#promptText{padding:16px;font-size:14px}
+#promptDialog h2{font-size:23px}
+#intro{max-width:none;font-size:14px;line-height:1.5}
+.tools{flex-wrap:wrap;gap:8px}
+.control{flex-basis:100%}
+.sort{flex:1;min-width:0}
+.sort select{width:100%;padding-left:9px}
+.sort svg{display:none}
+.box{padding:0 10px}
+summary{display:grid;grid-template-columns:1fr auto;gap:13px;padding:16px}
+.copy{grid-column:1/-1}
+.metrics{gap:18px;text-align:left}
+.metric{display:flex;gap:5px;align-items:center;min-width:0}
+.metric b{font-size:14px}
+.meter{display:none}
+#filters label{flex:1 1 145px}
+.bar{margin:14px 0 9px}
+#pages{gap:10px;font-size:13px}
+}
+@media(max-width:350px){#effects{display:grid;grid-template-columns:1fr 1fr;gap:2px}}
+@media(max-width:380px){.metrics{flex-wrap:wrap;gap:5px 12px}.tools{font-size:13px}}
+</style>
+<header><div class="wrap">
+<div class="brand flex"><span class="logo" aria-hidden="true">HEADER_ICON</span>Legal Emmental</div>
+<p class="project"><span>AI agents looking for holes in Swiss law.</span>
+<a href="https://github.com/JohannesDav/Legal-Emmental" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+<nav aria-label="Agents"></nav>
+<label class="agent-picker">
+<span>Agent</span>
+<select id="mobile"></select>
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+</label>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<h1></h1><p id="intro"></p>
+<button id="showPrompt" aria-haspopup="dialog">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></svg>View full prompt</button>
+</section>
+<div class="tools">
+<label class="control"><svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" id="search" placeholder="Search findings or laws" aria-label="Search findings or laws"></label>
+<button id="toggle" class="box" aria-controls="filters" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg><span>Filters</span></button>
+<div class="sort"><svg class="icon" viewBox="0 0 24 24"><path d="M6 4v16m-3-3 3 3 3-3M11 5h10m-10 5h7m-7 5h4"/></svg><select class="box" id="sort" aria-label="Sort findings"></select></div>
+</div>
+<div id="equality" hidden>
+<div>
+<label class="caption" for="characteristic">Treats people differently by</label>
+<select class="box" id="characteristic"></select>
+</div>
+<div>
+<span class="caption" id="effectLabel">Discrimination</span>
+<div id="effects" role="group" aria-labelledby="effectLabel"></div>
+</div>
+</div>
+<div id="filters" hidden></div>
+<div class="flex bar"><span id="count" role="status"></span><button id="clear" hidden>Clear filters</button></div>
+<section id="list" aria-label="Findings"></section>
+<div class="flex" id="pages"><button class="box" id="prev">Previous</button><span></span><button class="box" id="next">Next</button></div>
+<footer><strong>Disclaimer:</strong> DISCLAIMER_TEXT<br>Scores and percentages are only agent estimates.</footer>
+</main>
+<dialog id="promptDialog" aria-labelledby="promptTitle">
+<div class="flex"><h2 id="promptTitle"></h2><button aria-label="Close prompt" autofocus><svg class="icon" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+<div id="promptText"></div>
+</dialog>
+<script type="application/json" id="data">DATA_JSON</script>
+<script>
+const $=selector=>document.querySelector(selector);
+const {agents}=JSON.parse($('#data').textContent);
+const fmt=n=>n.toLocaleString('en-US');
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+function el(tag,cls='',text=''){
+  const node=document.createElement(tag);
+  node.className=cls;
+  node.textContent=text;
+  return node;
+}
+const labels={impact:'Impact',likelihood:'Likelihood',intensity:'Intensity',agreement:'Agreement',expected_support:'Support',
+ conflict_probability:'Conflict risk',effect:'Discrimination',instrument:'Instrument',characteristics:'Characteristic',
+ law:'Law',legal_outcome:'Likely ruling'};
+const config={
+ Fuzzer:['impact','likelihood','legal_outcome'],
+ Housekeeping:['impact','agreement'],
+ Opinion:['expected_support','intensity'],
+ Equality:['impact','effect','characteristics'],
+ Constitution:['conflict_probability','impact','instrument']
+};
+const max={impact:10,likelihood:10,intensity:10,agreement:100,expected_support:100,conflict_probability:100};
+const combinations={
+  Fuzzer:['impact','likelihood'],
+  Housekeeping:['impact','agreement'],
+  Opinion:['intensity','expected_support'],
+  Constitution:['impact','conflict_probability']
+};
+function combined(r){
+  const [score,weight]=combinations[agent];
+  return r[score]*r[weight]/(max[weight]===100?100:1);
+}
+function formula(){
+  const [score,weight]=combinations[agent];
+  return labels[score]+' × '+labels[weight].toLowerCase();
+}
+const notes={
+ agreement:'Estimated share of Swiss legal professionals who would agree the fix is an improvement.',
+ expected_support:'Estimated share of eligible voters who would vote for change.',
+ intensity:'How strongly voters would care.',
+ conflict_probability:'Estimated probability that the Federal Supreme Court would find a conflict if it could review the provision freely.'
+};
+const list=$('#list'),search=$('#search'),sort=$('#sort'),filters=$('#filters'),mobile=$('#mobile');
+const size=20, states={},collator=new Intl.Collator('en',{numeric:true});
+let agent,rows,fields,page,matched;
+const law=r=>r.law_id.split(' ')[0];
+function expand(r,body){
+  const dl=el('dl');
+  function add(title,value){
+    if(!value || !value.length)return;
+    dl.append(el('dt','',title));
+    for(const item of [value].flat()){
+      const dd=el('dd');
+      if(/^https?:\/\/\S+$/i.test(item)){
+        const a=el('a','',item);
+        a.href=item;a.target='_blank';a.rel='noopener noreferrer';dd.append(a);
+      }else dd.textContent=item;
+      dl.append(dd);
+    }
+  }
+  add('Provisions',r.provisions?.join(' · '));
+  if(r.question){
+    add('Intended outcome · '+cap(r.intended_outcome),r.intended_reasoning);
+    add('Likely court decision · '+cap(r.legal_outcome),r.legal_reasoning);
+    add('Impact',r.impact_reasoning);
+    add('Likelihood',r.likelihood_reasoning);
+  }
+  add('Purpose',r.purpose);
+
+  add('Objection',r.objection);
+
+  add('Constitutional basis',r.constitutional_basis);
+  add('Constitutional provisions',r.constitutional_provisions?.join(' · '));
+
+  add(({Equality:'Justification',Constitution:'Case for constitutionality'})[agent]||'Case for keeping the rule',r.rationale);
+  if(agent!=='Opinion')add('Proposed changes',r.fixes);
+  if(combinations[agent]){
+    const [score,weight]=combinations[agent];
+    const percentage=max[weight]===100;
+    add(formula(),r[score]+' × '+r[weight]+(percentage?'%':'')+' = '+combined(r)+(percentage?' / 10':' / 100'));
+  }
+  for(const key of fields)if(notes[key])add(labels[key],notes[key]);
+  add('Sources',r.sources);
+  body.append(dl);
+}
+function finding(r){
+  const item=el('details'),head=el('summary'),copy=el('div','copy'),metrics=el('div','metrics');
+  copy.append(el('div','ref','SR '+r.law_id+(r.instrument?' · '+cap(r.instrument):'')));
+  if(r.characteristics)copy.firstChild.textContent+=' · '+r.characteristics.map(cap).join(', ');
+  if(r.question){
+    const answers=el('div','answers');
+    for(const [label,value] of [['Intended outcome',r.intended_outcome],['Likely court decision',r.legal_outcome]]){
+      const answer=el('span','',label);
+      answer.append(el('strong','',cap(value)));
+      answers.append(answer);
+    }
+    copy.append(el('div','text',r.scenario),el('div','question',r.question),answers);
+  }else copy.append(el('div','text',r.summary));
+  function explain(label,text){
+    const line=el('div','secondary text');
+    line.append(el('strong','',label),text);
+    copy.append(line);
+  }
+  if(agent==='Opinion')for(const fix of r.fixes)explain('Proposed change',fix);
+  if(r.problem)explain('Problem',r.problem);
+  if(r.conflict)explain('Possible conflict',r.conflict);
+  for(const key of fields.slice(0,2)){
+    const metric=el('div','metric',labels[key]),value=r[key];
+    const score=el('b','',key==='effect'?effectLabels[value]:max[key]?value:cap(value));
+    metric.append(score);
+    if(max[key]){
+      metric.title=key==='likelihood'?'How often the situation arises in practice.':
+        notes[key]||'Practical impact on a scale of 1 to 10';
+      score.append(el('small','',max[key]===10?' / 10':'%'));
+      const meter=el('span','meter'),fill=el('i');
+      fill.style.width=value/max[key]*100+'%';meter.append(fill);metric.append(meter);
+    }
+    metrics.append(metric);
+  }
+  const arrow=el('span','arrow');
+  arrow.innerHTML='<svg class="icon" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
+  head.append(copy,metrics,arrow);
+  const body=el('div','detail');
+  item.append(head,body);
+  item.ontoggle=()=>{if(item.open&&!body.firstChild)expand(r,body)};
+  return item;
+}
+function render(){
+  const pages=Math.ceil(matched.length/size);
+  $('#pages').hidden=pages<2;
+  $('#pages span').textContent=(page+1)+' / '+pages;
+  $('#prev').disabled=!page;
+  $('#next').disabled=page+1>=pages;
+  list.replaceChildren(...matched.slice(page*size,(page+1)*size).map(finding));
+  if(!matched.length)list.append(el('div','empty','No matching findings'));
+}
+const index=new WeakMap();
+const normalize=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+const characteristic=$('#characteristic');
+let effect;
+function setEffect(value){
+  effect=value;
+  for(const b of $('#effects').children)b.setAttribute('aria-pressed',String(b.value===effect));
+}
+const effectLabels={'':'Any',negative:'Negative',positive:'Positive',mixed:'Mixed'};
+for(const [value,label] of Object.entries(effectLabels)){
+  const b=el('button','',label);
+  if(value==='mixed')b.title='Both favors and disadvantages the group singled out, or treats it differently without clearly doing either.';
+  b.value=value;
+  b.onclick=()=>{setEffect(value);update()};
+  $('#effects').append(b);
+}
+setEffect('negative');
+characteristic.add(new Option('Any characteristic',''));
+for(const value of agents.Equality.options){
+  characteristic.add(new Option(cap(value),value));
+}
+characteristic.onchange=update;
+function update(){
+  const terms=normalize(search.value.trim()).split(/\s+/).filter(Boolean);
+  const active=[...filters.querySelectorAll('select')].filter(s=>s.value);
+  $('#toggle span').textContent='Filters'+(active.length?' ('+active.length+')':'');
+  const equality=agent==='Equality';
+  $('#clear').hidden=!active.length&&!terms.length&&!(equality&&(effect||characteristic.value));
+  matched=rows.filter(r=>{
+    if(equality){
+      if(effect&&r.effect!==effect)return false;
+      if(characteristic.value&&!r.characteristics.includes(characteristic.value))return false;
+    }
+    for(const {name,value} of active){
+      if(name==='law'){if(law(r)!==value)return false}
+      else if(max[name]){if(r[name]<Number(value))return false}
+      else if(![r[name]].flat().includes(value))return false;
+    }
+    if(terms.length&&!index.has(r))index.set(r,normalize(Object.values(r).flat().join(' ')));
+    return terms.every(term=>index.get(r).includes(term));
+  });
+  const [key,dir]=sort.value.split(':');
+  if(key==='latest')matched.reverse();
+  else if(key==='combined')matched.sort((a,b)=>
+    combined(b)-combined(a) || (agent==='Fuzzer'?b.impact-a.impact:0));
+  else matched.sort((a,b)=>{
+    if(key==='law')return dir*collator.compare(a.law_id,b.law_id);
+    return dir*(a[key]-b[key]);
+  });
+  $('#count').textContent=fmt(matched.length)+(matched.length===rows.length?'':' of '+fmt(rows.length))+(rows.length===1?' finding':' findings');
+  page=0;render();
+}
+function showFilters(open){
+  filters.hidden=!open;
+  $('#toggle').setAttribute('aria-expanded',String(open));
+}
+function selectAgent(name){
+  if(agent)states[agent]={query:search.value,order:sort.value,open:!filters.hidden,page,
+    values:Object.fromEntries([...filters.querySelectorAll('select')].map(s=>[s.name,s.value]))};
+  agent=name;mobile.value=name;
+  const state=states[name]||{};
+  rows=agents[name].rows;fields=config[name];
+  for(const btn of $('nav').children){
+    if(btn.dataset.name===name)btn.setAttribute('aria-current','page');
+    else btn.removeAttribute('aria-current');
+  }
+  $('h1').textContent=name;
+  $('#intro').textContent=agents[name].description;
+  search.value=state.query||'';
+  filters.replaceChildren();sort.replaceChildren();
+  $('#equality').hidden=agent!=='Equality';
+  if(combinations[agent])sort.add(new Option(formula(),'combined'));
+  for(const key of ['law',...fields]){
+    if(key==='characteristics'||key==='effect')continue;
+    const label=el('label','',(max[key]?'Minimum ':'')+(max[key]?labels[key].toLowerCase():labels[key]));
+    const s=el('select','box');s.name=key;s.add(new Option('All',''));
+    if(max[key]){
+      const step=max[key]===10?1:5;
+      for(let n=step;n<=max[key];n+=step)s.add(new Option(n+(step===1?'/10':'%'),n));
+      sort.add(new Option('Highest '+labels[key].toLowerCase(),key+':-1'));
+      sort.add(new Option('Lowest '+labels[key].toLowerCase(),key+':1'));
+    }else{
+      const values=new Set(rows.flatMap(r=>key==='law'?law(r):r[key]));
+      for(const v of [...values].sort(collator.compare))s.add(new Option(key==='law'?'SR '+v:cap(v),v));
+    }
+    s.value=state.values?.[key]||'';
+    label.append(s);filters.append(label);
+  }
+  sort.add(new Option('Law number ↑','law:1'));
+  sort.add(new Option('Law number ↓','law:-1'));
+  sort.add(new Option('Latest added','latest'));
+  if(state.order)sort.value=state.order;
+  showFilters(!!state.open);update();
+  if(state.page){page=state.page;render()}
+}
+for(const [name,{rows}] of Object.entries(agents)){
+  const btn=el('button','',name);
+  btn.dataset.name=name;btn.append(el('span','',fmt(rows.length)));
+  btn.onclick=()=>selectAgent(name);
+  $('nav').append(btn);mobile.add(new Option(name+' ('+fmt(rows.length)+')',name));
+}
+mobile.onchange=()=>selectAgent(mobile.value);
+$('#toggle').onclick=()=>showFilters(filters.hidden);
+$('#clear').onclick=()=>{
+  if(agent==='Equality'){setEffect('');characteristic.value=''}
+  search.value='';
+  filters.querySelectorAll('select').forEach(s=>s.value='');
+  update();
+};
+search.oninput=sort.onchange=filters.onchange=update;
+function move(step){
+  page+=step;render();$('.tools').scrollIntoView();$('summary').focus({preventScroll:true});
+}
+$('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);
+const dialog=$('#promptDialog');
+$('#showPrompt').onclick=()=>{
+  $('#promptTitle').textContent=agent+' prompt';
+  $('#promptText').textContent=agents[agent].prompt;
+  dialog.showModal();
+  dialog.scrollTop=0;
+};
+dialog.querySelector('button').onclick=()=>dialog.close();
+dialog.setAttribute('closedby','any');
+if(!('closedBy' in dialog)){
+  // Older browsers send backdrop clicks to the dialog itself, as they do for padding.
+  function outside(event){
+    const box=dialog.getBoundingClientRect();
+    return event.target===dialog && (event.clientX<box.left || event.clientX>box.right ||
+      event.clientY<box.top || event.clientY>box.bottom);
+  }
+  let startedOutside=false;
+  dialog.addEventListener('pointerdown',event=>{startedOutside=outside(event)});
+  dialog.onclick=event=>{
+    if(startedOutside && outside(event))dialog.close();
+    startedOutside=false;
+  };
+}
+selectAgent('Fuzzer');
+</script>
+</html>"""
+
+if __name__ == "__main__":
+    build()

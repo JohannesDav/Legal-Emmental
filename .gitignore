@@ -1,0 +1,42 @@
+# Hidden files and directories at any depth, including .codex and .agents
+.*
+!/.gitignore
+!/.nojekyll
+!.env.example
+!.env.template
+
+# Codex session data copied outside hidden directories
+codex_sessions/
+codex-sessions/
+sessions/
+archived_sessions/
+rollout-*.jsonl
+session*.jsonl
+codex-session*.jsonl
+codex_session*.jsonl
+auth.json
+state_*.sqlite*
+logs_*.sqlite*
+
+# Local notes at any depth
+Notes*/
+
+# OS and editor files
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Python environments, caches and test output
+venv/
+__pycache__/
+*.py[cod]
+htmlcov/
+
+# Build output and temporary files
+build/
+dist/
+*.egg-info/
+*.log
+*.tmp
