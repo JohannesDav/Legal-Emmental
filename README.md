@@ -2,9 +2,9 @@
 
 AI agents looking for holes in Swiss law: loopholes, provisions that have outlived their purpose, rules most people would disagree with if they knew about them, and more.
 
-The goal isn't to make a definitive judgment or to say that any of these should be revoked, but to flag the most important ones for human review. [Browse the results](https://www.johannesdavid.ch/Legal-Emmental/).
+The goal isn't to make a definitive judgment or to say that any of these should be revoked, but to flag the most important ones for human review. Have a look at [what they've found so far](https://www.johannesdavid.ch/Legal-Emmental/).
 
-Instead of a script that sends each law to a model through the API, we let agents browse the law themselves and decide what to read. Subscription tokens are heavily subsidized compared to the API, the models seem to work best in the agent tools they were built for, and the search is more focused. The flip side is that the agents don't give every law the same attention, and the results are more path dependent and less reproducible.
+Instead of a script that sends each law to a model through the API, we let agents browse the law themselves and decide what to read. Subscription tokens are heavily subsidized compared to the API, the models seem to work best in the harnesses they were built for, and the search is more focused. The flip side is that the agents don't give every law the same attention, and the results are more path dependent and less reproducible.
 
 The agents have only run for a short time so far, and there is probably plenty left to find. Contributions are welcome, whether that's running the agents for longer or suggesting new things to look for.
 
@@ -12,7 +12,7 @@ The agents have only run for a short time so far, and there is probably plenty l
 
 ### Fuzzer
 
-Looks for loopholes and unintended consequences. The agent writes many short scenarios, each an attempt to make a law produce an outcome it wasn't meant to. It then answers each scenario twice: what outcome people would expect if the law worked as intended, and what a Swiss court would most likely decide. When the two answers clearly differ, that's a finding.
+Looks for loopholes and unintended consequences. The agent writes many short scenarios, each an attempt to make a law produce an outcome it wasn't meant to. It then answers each scenario twice: what outcome people would expect if the law worked as intended, and what a Swiss court would most likely decide. Scenarios where the two answers clearly differ get flagged.
 
 ### Housekeeping
 
@@ -40,7 +40,7 @@ Start one agent in each folder with:
 /goal Follow prompt.md until further notice.
 ```
 
-Results go to JSONL files in each folder. The prompts describe the formats. To follow progress, run this in the folder:
+Results go to JSONL files in each folder. To follow progress, run this in the folder:
 
 ```
 python3 status.py --watch
