@@ -90,16 +90,47 @@ HTML = r"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Legal Emmental</title>
+<script>
+// Apply a saved preference before the first paint. Storage may be blocked for local files.
+const themeKey='legal-emmental-theme';
+const root=document.documentElement;
+try{
+  if(localStorage.getItem(themeKey)==='light')root.dataset.theme='light';
+}catch{}
+</script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,ICON_URL">
 <style>
 *{box-sizing:border-box}
-:root{--ink:#182e37;--gray:#53636a;--line:#dce2e1;--primary:#14635f;--accent:#25857d;--soft:#e2f2ee;--paper:#f7f8f6}
-html{scrollbar-gutter:stable}
+:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --paper:#202121;--surface:#252726;--expanded:#2a2c2b;--chip:#323534;
+  --ink:#e5e4df;--gray:#b1b4b1;--intro:#c5c7c3;--body:#d2d3cf;
+  --primary:#a2bfb7;--accent:#789d94;--soft:#33423f;--focus:#a5c3c0;
+  --line:#393c3b;--border:#4b4f4e;--hover:#767c79;--track:#444947;
+  --header:#191b1b;--field:#1a1c1c;--divider:#536863;--outline:#526560;--overlay:#0c0d0dc2;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --filter-active:#eeefec;--select-border:#c7c9c5;
+  --paper:#f7f8f6;--surface:white;--expanded:#fafcfb;--chip:#f1f2ef;
+  --ink:#182e37;--gray:#53636a;--intro:#455960;--body:#394e56;
+  --primary:#14635f;--accent:#25857d;--soft:#e2f2ee;--focus:#3979b6;
+  --line:#dce2e1;--border:#d6d8d5;--hover:#939997;--track:#eaeae6;
+  --header:white;--field:white;--divider:#a1c9c3;--outline:#86b8b2;--overlay:#181a2066;
+}
+html{scrollbar-gutter:stable;background:var(--paper)}
+.logo path{fill:var(--ink)}
+#theme{position:absolute;right:0;justify-content:center;width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--line);color:var(--body);flex:none}
+#theme:hover{background:var(--soft);color:var(--primary)}
+#theme svg{width:20px;height:20px}
+[data-theme="light"] .sun,:root:not([data-theme="light"]) .moon{display:none}
+:root:not([data-theme="light"]) input::placeholder{color:var(--gray);opacity:1}
 body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
 .wrap{width:min(1100px,91%);margin:auto}
-header{background:white;border-bottom:1px solid var(--line)}
+header{background:var(--header);border-bottom:1px solid var(--line)}
 .flex,button,.control,nav,.metrics,.tools{display:flex;align-items:center;gap:10px}
-.brand{padding:23px 0 8px}
+.brand{position:relative;padding:23px 0 8px}
 .project{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px;color:var(--gray);font-size:15px}
 .project a{font-size:14px;font-weight:550;text-underline-offset:3px}
 .brand{font-size:21px;letter-spacing:-.8px;font-weight:710}
@@ -109,41 +140,41 @@ button,input,select{color:inherit;font:inherit;min-width:0}
 button,select{cursor:pointer}
 button{background:none;border:0;padding:0;font-weight:550}
 button:hover,a,summary:hover{color:var(--primary)}
-:focus-visible{outline:3px solid #3979b6;outline-offset:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 svg.icon{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 nav{gap:clamp(15px,3vw,45px)}
 nav button{padding:13px 0 16px;position:relative;font-size:14px;color:var(--gray);gap:8px}
-nav span{font-size:12px;background:#f1f2ef;border-radius:6px;padding:1px 7px;font-variant-numeric:tabular-nums}
+nav span{font-size:12px;background:var(--chip);border-radius:6px;padding:1px 7px;font-variant-numeric:tabular-nums}
 nav [aria-current]{color:var(--primary)}
 nav [aria-current] span{background:var(--soft)}
 nav [aria-current]:after{content:"";position:absolute;bottom:-1px;height:3px;left:0;right:0;background:var(--accent)}
 .hero{padding:30px 0 25px}
 h1,h2{font:normal 36px/1.1 Georgia,serif;letter-spacing:-1.4px;margin:0 0 12px}
-#intro{max-width:84ch;color:#455960;line-height:1.65;margin:0}
+#intro{max-width:84ch;color:var(--intro);line-height:1.65;margin:0}
 #showPrompt{color:var(--primary);font-size:14px;gap:6px;margin-top:7px;padding:4px 0}
 #showPrompt:hover{text-decoration:underline;text-underline-offset:3px}
 #showPrompt svg{width:16px}
 #promptDialog{width:min(94%,760px);padding:0;max-height:88vh;max-height:88dvh}
-#promptDialog .flex{position:sticky;top:0;background:white;border-bottom:1px solid var(--line);padding:18px 24px;justify-content:space-between}
+#promptDialog .flex{position:sticky;top:0;background:var(--surface);border-bottom:1px solid var(--line);padding:18px 24px;justify-content:space-between}
 #promptDialog h2{margin:0;font-size:27px}
 #promptText{white-space:pre-wrap;line-height:1.65;margin:0;padding:22px 24px 30px;tab-size:2}
 body:has(dialog[open]){overflow:hidden}
 .tools{font-size:14px}
-.control,.box{border:1px solid #d6d8d5;border-radius:8px;background:white;padding:0 14px;height:44px;gap:9px}
+.control,.box{border:1px solid var(--border);border-radius:8px;background:var(--field);padding:0 14px;height:44px;gap:9px}
 .control{flex:1;min-width:0;color:var(--gray)}
 input{width:100%;border:none;background:none;color:var(--ink);height:100%}
 input:focus{outline:none}
-.control:focus-within{border-color:#3979b6}
+.control:focus-within{border-color:var(--focus)}
 .sort{position:relative;display:flex;align-items:center}
 .sort svg{position:absolute;left:14px;pointer-events:none}
 .sort select{padding-left:42px}
-.box:hover{border-color:#939997}
-#toggle[aria-expanded=true]{background:#eeefec}
+.box:hover{border-color:var(--hover)}
+#toggle[aria-expanded=true]{background:var(--filter-active,var(--chip))}
 #equality{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:14px;flex-wrap:wrap}
 #equality>div{min-width:0}
 #equality .caption{display:block;font-weight:600;font-size:16px;margin-bottom:6px}
-#equality select{width:100%;height:41px;border-color:#c7c9c5}
-#effects{display:flex;background:white;border-radius:8px;border:1px solid var(--line);padding:3px}
+#equality select{width:100%;height:41px;border-color:var(--select-border,var(--border))}
+#effects{display:flex;background:var(--field);border-radius:8px;border:1px solid var(--line);padding:3px}
 #effects button{justify-content:center;padding:6px 12px;border-radius:5px;color:var(--gray)}
 #effects [aria-pressed=true]{background:var(--soft);color:var(--primary)}
 #filters{display:flex;flex-wrap:wrap;gap:14px;padding:16px 0 4px}
@@ -152,11 +183,11 @@ input:focus{outline:none}
 [hidden]{display:none!important}
 .bar{justify-content:space-between;font-size:13px;color:var(--gray);margin:18px 0 12px}
 #clear{color:var(--primary)}
-#list{background:white;border:1px solid var(--line);border-radius:12px}
+#list{background:var(--surface);border:1px solid var(--line);border-radius:12px}
 details+details{border-top:1px solid var(--line)}
 summary{display:flex;align-items:center;gap:28px;padding:22px 25px;list-style:none;cursor:pointer;border-radius:10px}
 summary::-webkit-details-marker{display:none}
-summary:hover,details[open] summary{background:#fafcfb}
+summary:hover,details[open] summary{background:var(--expanded)}
 .copy{flex:1;min-width:0}
 .ref{font-size:13px;font-weight:620;color:var(--primary);margin-bottom:6px}
 .text,.question{line-height:1.55;color:var(--ink)}
@@ -169,21 +200,21 @@ summary:hover,details[open] summary{background:#fafcfb}
 .metric{min-width:74px}
 .metric b{font-weight:610;font-size:17px;color:var(--ink);display:block;font-variant-numeric:tabular-nums}
 .metric small{color:var(--gray);font-size:13px;font-weight:400}
-.meter{display:block;margin-top:5px;background:#eaeae6;height:4px;border-radius:4px}
+.meter{display:block;margin-top:5px;background:var(--track);height:4px;border-radius:4px}
 .meter i{display:block;background:var(--accent);height:100%;border-radius:inherit}
 .arrow{color:var(--gray)}
 [open] .arrow{transform:rotate(180deg)}
-.detail{padding:2px 25px 23px;background:#fafcfb;border-radius:0 0 12px 12px}
+.detail{padding:2px 25px 23px;background:var(--expanded);border-radius:0 0 12px 12px}
 dl{margin:0;border-top:1px solid var(--line);padding-top:3px}
 dt{margin:15px 0 3px;font-weight:650;font-size:14px}
-dd{margin:0;color:#394e56;max-width:82ch;line-height:1.65}
+dd{margin:0;color:var(--body);max-width:82ch;line-height:1.65}
 dd+dd{margin-top:5px}
 details,dialog{overflow-wrap:anywhere}
 #pages{justify-content:center;gap:22px;margin:20px 0;font-size:14px}
 :disabled{opacity:.4;cursor:default}
 footer{padding:25px 0 38px;color:var(--gray);font-size:15px}
-dialog{width:min(92%,480px);padding:28px;border:0;border-radius:14px;color:inherit}
-dialog::backdrop{background:#181a2066}
+dialog{background:var(--surface);width:min(92%,480px);padding:28px;border:0;border-radius:14px;color:inherit}
+dialog::backdrop{background:var(--overlay)}
 dialog button{float:right;padding:6px}
 h2{font-size:32px;letter-spacing:-.7px}
 .agent-picker{display:none}
@@ -203,9 +234,9 @@ nav{display:none}
 input{font-size:16px}
 .agent-picker{display:flex;position:relative;align-items:center;margin-bottom:15px;color:var(--primary)}
 .agent-picker span,.agent-picker svg{position:absolute;pointer-events:none}
-.agent-picker span{left:12px;padding-right:11px;border-right:1px solid #a1c9c3;font-size:13px;font-weight:550}
+.agent-picker span{left:12px;padding-right:11px;border-right:1px solid var(--divider);font-size:13px;font-weight:550}
 .agent-picker svg.icon{right:12px;width:21px;height:21px;stroke-width:2.3}
-#mobile{appearance:none;width:100%;height:48px;padding:0 40px 0 76px;border:1px solid #86b8b2;
+#mobile{appearance:none;width:100%;height:48px;padding:0 40px 0 76px;border:1px solid var(--outline);
   border-radius:9px;background:var(--soft);font-size:16px;font-weight:620}
 #mobile:hover,#mobile:active{border-color:var(--primary)}
 .brand{padding:14px 0 6px}
@@ -238,7 +269,11 @@ summary{display:grid;grid-template-columns:1fr auto;gap:13px;padding:16px}
 @media(max-width:380px){.metrics{flex-wrap:wrap;gap:5px 12px}.tools{font-size:13px}}
 </style>
 <header><div class="wrap">
-<div class="brand flex"><span class="logo" aria-hidden="true">HEADER_ICON</span>Legal Emmental</div>
+<div class="brand flex"><span class="logo" aria-hidden="true">HEADER_ICON</span>Legal Emmental
+<button id="theme" type="button" aria-label="Switch to light mode">
+<svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+<svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>
+</button></div>
 <p class="project"><span>AI agents looking for holes in Swiss law.</span>
 <a href="https://github.com/JohannesDav/Legal-Emmental" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
 <nav aria-label="Agents"></nav>
@@ -283,6 +318,18 @@ summary{display:grid;grid-template-columns:1fr auto;gap:13px;padding:16px}
 <script type="application/json" id="data">DATA_JSON</script>
 <script>
 const $=selector=>document.querySelector(selector);
+const themeButton=$('#theme');
+function labelThemeButton(){
+  const next=root.dataset.theme==='light'?'dark':'light';
+  themeButton.title='Switch to '+next+' mode';
+  themeButton.setAttribute('aria-label',themeButton.title);
+}
+labelThemeButton();
+themeButton.onclick=()=>{
+  root.dataset.theme=root.dataset.theme==='light'?'dark':'light';
+  labelThemeButton();
+  try{localStorage.setItem(themeKey,root.dataset.theme)}catch{}
+};
 const {agents}=JSON.parse($('#data').textContent);
 const fmt=n=>n.toLocaleString('en-US');
 const cap=s=>s[0].toUpperCase()+s.slice(1);
