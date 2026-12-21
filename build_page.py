@@ -1,4 +1,5 @@
-"""Run python3 build_page.py to rebuild the standalone index.html beside this file."""
+"""Run python3 build_page.py to rebuild index.html and its data/ files."""
+import hashlib
 import json
 import re
 from html import escape
@@ -62,26 +63,50 @@ def characteristic_options(prompt, results):
     return [tag for tag in allowed if tag in present]
 
 
+PAGE_SIZE = 20
+
+
+def encode(value):
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+
 def build():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     sections = re.split(r"(?m)^#{1,3} +(.+?) *$", readme)
     md = dict(zip(sections[1::2], map(str.strip, sections[2::2])))
     agents = {}
+    files = {}
+    data_dir = ROOT / "data"
+    data_dir.mkdir(exist_ok=True)
     for name in ("Fuzzer", "Housekeeping", "Opinion", "Equality", "Constitution"):
         results = findings(name)
         prompt = (ROOT / name / "prompt.md").read_text(encoding="utf-8")
-        agents[name] = dict(description=md[name], prompt=prompt, rows=results)
+        path = data_dir / (name.lower() + ".json")
+        files[path] = (encode(results) + "\n").encode("utf-8")
+        version = hashlib.sha256(files[path]).hexdigest()[:12]
+        # Small option lists keep the controls usable while the findings load.
+        options = {"law": sorted({row["law_id"].split()[0] for row in results})}
         if name == "Equality":
-            agents[name]["options"] = characteristic_options(prompt, results)
+            options["characteristics"] = characteristic_options(prompt, results)
+        elif name == "Constitution":
+            options["instrument"] = sorted({row["instrument"] for row in results})
+        elif name == "Fuzzer":
+            options["legal_outcome"] = sorted({row["legal_outcome"] for row in results})
+            preview = sorted(results, key=lambda r: (r["impact"] * r["likelihood"],
+                                                     r["impact"]), reverse=True)[:PAGE_SIZE]
+        agents[name] = dict(description=md[name], prompt=prompt, count=len(results),
+                            url=f"data/{path.name}?v={version}", options=options)
         print(f"{name}: {len(results):,}")
-    data = dict(agents=agents)
-    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    payload = encode(dict(agents=agents, preview=preview, size=PAGE_SIZE)).replace("<", r"\u003c")
     output = ROOT / "index.html"
-    temp = output.with_suffix(".html.tmp")
     page = HTML.replace("ICON_URL", quote(LOGO)).replace("HEADER_ICON", LOGO)
     page = page.replace("DISCLAIMER_TEXT", escape(md["Disclaimer"], quote=False))
-    temp.write_text(page.replace("DATA_JSON", payload), encoding="utf-8")
-    temp.replace(output)
+    files[output] = page.replace("DATA_JSON", payload).encode("utf-8")
+    # Publish the index last, replacing the old page only after all data is ready.
+    for path, content in files.items():
+        temp = path.with_suffix(path.suffix + ".tmp")
+        temp.write_bytes(content)
+        temp.replace(path)
     print(output)
 
 
@@ -90,6 +115,7 @@ HTML = r"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Legal Emmental</title>
+<meta name="description" content="AI agents looking for holes in Swiss law. Explore potential loopholes, outdated rules, unequal treatment and possible constitutional conflicts.">
 <script>
 // Apply a saved preference before the first paint. Storage may be blocked for local files.
 const themeKey='legal-emmental-theme';
@@ -330,7 +356,7 @@ themeButton.onclick=()=>{
   labelThemeButton();
   try{localStorage.setItem(themeKey,root.dataset.theme)}catch{}
 };
-const {agents}=JSON.parse($('#data').textContent);
+const {agents,preview,size}=JSON.parse($('#data').textContent);
 const fmt=n=>n.toLocaleString('en-US');
 const cap=s=>s[0].toUpperCase()+s.slice(1);
 function el(tag,cls='',text=''){
@@ -371,7 +397,7 @@ const notes={
  conflict_probability:'Estimated probability that the Federal Supreme Court would find a conflict if it could review the provision freely.'
 };
 const list=$('#list'),search=$('#search'),sort=$('#sort'),filters=$('#filters'),mobile=$('#mobile');
-const size=20, states={},collator=new Intl.Collator('en',{numeric:true});
+const states={},collator=new Intl.Collator('en',{numeric:true});
 let agent,rows,fields,page,matched;
 const law=r=>r.law_id.split(' ')[0];
 function expand(r,body){
@@ -455,12 +481,13 @@ function finding(r){
   item.ontoggle=()=>{if(item.open&&!body.firstChild)expand(r,body)};
   return item;
 }
-function render(){
+function render(keepPreview=false){
   const pages=Math.ceil(matched.length/size);
   $('#pages').hidden=pages<2;
   $('#pages span').textContent=(page+1)+' / '+pages;
   $('#prev').disabled=!page;
   $('#next').disabled=page+1>=pages;
+  if(keepPreview)return;
   list.replaceChildren(...matched.slice(page*size,(page+1)*size).map(finding));
   if(!matched.length)list.append(el('div','empty','No matching findings'));
 }
@@ -482,16 +509,65 @@ for(const [value,label] of Object.entries(effectLabels)){
 }
 setEffect('negative');
 characteristic.add(new Option('Any characteristic',''));
-for(const value of agents.Equality.options){
+for(const value of agents.Equality.options.characteristics){
   characteristic.add(new Option(cap(value),value));
 }
 characteristic.onchange=update;
+// Share in-flight requests. A late response can populate its cache but never another tab.
+async function loadFindings(name){
+  const data=agents[name];
+  if(data.loading || data.rows)return;
+  data.loading=true;
+  try{
+    const response=await fetch(data.url);
+    if(!response.ok)throw new Error('HTTP '+response.status);
+    const results=await response.json();
+    if(!Array.isArray(results)||results.length!==data.count)throw new Error('Unexpected findings file');
+    data.rows=results;
+  }catch(error){
+    data.failed=true;
+    console.error(name,error);
+  }finally{
+    data.loading=false;
+  }
+  if(agent===name){
+    rows=data.rows;
+    update();
+  }
+}
+function waiting(showPreview){
+  const data=agents[agent];
+  page=0;
+  $('#pages').hidden=true;
+  $('#count').textContent=showPreview?fmt(data.count)+' findings':'';
+  list.dataset.preview=String(showPreview && !data.failed && preview.length>0);
+  list.replaceChildren();
+  if(showPreview && preview.length)list.append(...preview.map(finding));
+  if(!data.failed){
+    if(!showPreview)$('#count').textContent='Loading findings…';
+    loadFindings(agent);
+    return;
+  }
+  const message=el('div','empty',location.protocol==='file:'?
+    'Open this page through a web server to load the full results.':'Could not load findings.');
+  message.setAttribute('role','alert');
+  const retry=el('button','box','Retry');
+  retry.style.margin='12px auto 0';
+  retry.onclick=()=>{data.failed=false;update()};
+  message.append(retry);
+  list.append(message);
+}
 function update(){
   const terms=normalize(search.value.trim()).split(/\s+/).filter(Boolean);
   const active=[...filters.querySelectorAll('select')].filter(s=>s.value);
   $('#toggle span').textContent='Filters'+(active.length?' ('+active.length+')':'');
   const equality=agent==='Equality';
   $('#clear').hidden=!active.length&&!terms.length&&!(equality&&(effect||characteristic.value));
+  const initial=agent==='Fuzzer' && !terms.length && !active.length && sort.value==='combined';
+  if(!rows){
+    waiting(initial);
+    return;
+  }
   matched=rows.filter(r=>{
     if(equality){
       if(effect&&r.effect!==effect)return false;
@@ -514,7 +590,8 @@ function update(){
     return dir*(a[key]-b[key]);
   });
   $('#count').textContent=fmt(matched.length)+(matched.length===rows.length?'':' of '+fmt(rows.length))+(rows.length===1?' finding':' findings');
-  page=0;render();
+  page=0;render(initial && list.dataset.preview==='true');
+  delete list.dataset.preview;
 }
 function showFilters(open){
   filters.hidden=!open;
@@ -546,7 +623,7 @@ function selectAgent(name){
       sort.add(new Option('Highest '+labels[key].toLowerCase(),key+':-1'));
       sort.add(new Option('Lowest '+labels[key].toLowerCase(),key+':1'));
     }else{
-      const values=new Set(rows.flatMap(r=>key==='law'?law(r):r[key]));
+      const values=agents[name].options[key];
       for(const v of [...values].sort(collator.compare))s.add(new Option(key==='law'?'SR '+v:cap(v),v));
     }
     s.value=state.values?.[key]||'';
@@ -559,11 +636,11 @@ function selectAgent(name){
   showFilters(!!state.open);update();
   if(state.page){page=state.page;render()}
 }
-for(const [name,{rows}] of Object.entries(agents)){
+for(const [name,{count}] of Object.entries(agents)){
   const btn=el('button','',name);
-  btn.dataset.name=name;btn.append(el('span','',fmt(rows.length)));
+  btn.dataset.name=name;btn.append(el('span','',fmt(count)));
   btn.onclick=()=>selectAgent(name);
-  $('nav').append(btn);mobile.add(new Option(name+' ('+fmt(rows.length)+')',name));
+  $('nav').append(btn);mobile.add(new Option(name+' ('+fmt(count)+')',name));
 }
 mobile.onchange=()=>selectAgent(mobile.value);
 $('#toggle').onclick=()=>showFilters(filters.hidden);
