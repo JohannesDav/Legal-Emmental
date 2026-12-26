@@ -579,3 +579,141 @@
 {"id": "641.81 Arts. 1-4, 6, 9", "title": "SVAG – Abgabeobjekt, Ausnahmen und Pauschalierung", "findings": 2}
 {"id": "641.811 Arts. 2-3", "title": "SVAV – Befreite Fahrzeuge und pauschal erhobene Abgabe", "findings": 3}
 {"id": "641.311 Arts. 26-32", "title": "TStV – Aufsicht über den Handel und Vertriebsbeschränkungen", "findings": 2}
+{"id": "810.12 Arts. 1-15, 54-61", "title": "GUMG – Geltungsbereich, Zustimmung, Aufbewahrung, Weiterverwendung und Strafbestimmungen", "findings": 5}
+{"id": "810.12 Arts. 16-30", "title": "GUMG – Genetische Untersuchungen im medizinischen Bereich und Mitteilung der Ergebnisse", "findings": 6}
+{"id": "810.12 Arts. 31-46", "title": "GUMG – Nichtmedizinische Untersuchungen, Arbeits- und Versicherungsverhältnisse sowie Haftpflicht", "findings": 4}
+{"id": "810.12 Arts. 47-53", "title": "GUMG – DNA-Profile zur Klärung der Abstammung oder zur Identifizierung", "findings": 4}
+{"id": "211.111.1", "title": "Sterilisationsgesetz – Voraussetzungen und Verfahren bei Sterilisationen", "findings": 5}
+{"id": "814.01 Arts. 32b-32eter, 59b", "title": "USG – Deponiesicherheit, belastete Standorte und Finanzierung der Sanierung", "findings": 9}
+{"id": "814.01 Arts. 32abis-32aocties", "title": "USG – Vorgezogene Entsorgungsgebühr, Onlinehandel, Plattformen und administrative Massnahmen", "findings": 9}
+{"id": "814.01 Arts. 30-30h, 58", "title": "USG – Abfallvermeidung, Verwertung, Anlagen und Enteignung", "findings": 5}
+{"id": "814.01 Arts. 31-32a", "title": "USG – Abfallplanung, Einzugsgebiete, Entsorgungspflichten und Kosten", "findings": 6}
+{"id": "814.600 Arts. 3-5, 13", "title": "VVEA – Siedlungsabfälle, Abfallplanung und getrennte Sammlung", "findings": 4}
+{"id": "814.01 Arts. 1-9", "title": "USG – Allgemeine Grundsätze und Ausnahmen für die Gesamtverteidigung", "findings": 1}
+{"id": "314.1", "title": "Ordnungsbussengesetz (OBG)", "findings": 10}
+{"id": "312.0 Arts. 213-218", "title": "StPO – Betreten von Räumlichkeiten, Benachrichtigung, Anhaltung, Nacheile und vorläufige Festnahme", "findings": 10}
+{"id": "312.0 Arts. 196-211", "title": "StPO – Allgemeines zu Zwangsmassnahmen, Vorladung, Vorführung und Fahndung", "findings": 4}
+{"id": "312.0 Arts. 241-247", "title": "StPO – Durchsuchungsbefehle, Durchsuchung von Räumen und Aufzeichnungen sowie Zufallsfunde", "findings": 5}
+{"id": "312.0 Arts. 249-254", "title": "StPO – Personendurchsuchung, körperliche Untersuchung, Fahrfähigkeit und aussergewöhnliche Todesfälle", "findings": 7}
+{"id": "211.412.11 Arts. 1-27", "title": "BGBB – Geltungsbereich, Selbstbewirtschaftung und erbrechtliche Zuweisung", "findings": 9}
+{"id": "211.412.11 Arts. 28-41", "title": "BGBB – Gewinnanspruch, Auflösung gemeinschaftlichen Eigentums und Veräusserungsverträge", "findings": 6}
+{"id": "211.412.11 Arts. 42-57", "title": "BGBB – Vorkaufsrechte, Rückkauf und Grenzverbesserungen", "findings": 7}
+{"id": "211.412.11 Arts. 58-72", "title": "BGBB – Realteilung, Erwerbsbewilligung, Preiskontrolle und Nichtigkeit", "findings": 9}
+{"id": "211.412.11 Arts. 73-96", "title": "BGBB – Belastungsgrenze, Verfahren, Rechtsschutz und Übergangsrecht", "findings": 6}
+{"id": "211.412.41 Arts. 1-14", "title": "BewG – Persönlicher und sachlicher Geltungsbereich, Bewilligungsgründe und Auflagen", "findings": 10}
+{"id": "211.412.41 Arts. 15-24", "title": "BewG – Behörden, Register, Rechtsmittel, Beweis und Amtshilfe", "findings": 7}
+{"id": "211.412.41 Arts. 25-40", "title": "BewG – Widerruf, zivilrechtliche Folgen, Strafbestimmungen und Übergangsrecht", "findings": 10}
+{"id": "211.412.411", "title": "Verordnung über den Erwerb von Grundstücken durch Personen im Ausland (BewV)", "findings": 10}
+{"id": "941.10", "title": "Bundesgesetz über die Währung und die Zahlungsmittel (WZG)", "findings": 8}
+{"id": "951.11 Arts. 1-13", "title": "NBG – Verfassungsauftrag, Unabhängigkeit, Rechenschaft und Bankgeschäfte", "findings": 6}
+{"id": "951.11 Arts. 14-24", "title": "NBG – Statistik, Finanzstabilität, Mindestreserven, Überwachung und Sanktionen", "findings": 8}
+{"id": "951.11 Arts. 25-59", "title": "NBG – Aktien, Reserven, Gewinnverwendung, Organisation, Informationsaustausch und Rechtsschutz", "findings": 11}
+{"id": "951.131 Arts. 1-17 and Annex", "title": "NBV – Statistische Erhebungen und Mindestreserven einschliesslich Erhebungsverzeichnis", "findings": 9}
+{"id": "812.121 Arts. 1-3l", "title": "BetmG – Geltungsbereich, Prävention, Behandlung und Schadenminderung", "findings": 8}
+{"id": "812.121 Arts. 4-8b", "title": "BetmG – Produktions- und Verkehrsverbote, Ausnahmebewilligungen, Pilotversuche und Arzneimitteldaten", "findings": 8}
+{"id": "812.121.5", "title": "BetmPV – Verordnung über Pilotversuche nach dem Betäubungsmittelgesetz einschliesslich Anhang", "findings": 11}
+{"id": "812.121 Arts. 9-15a", "title": "BetmG – Befugnisse der Medizinalpersonen, Krankenanstalten, Forschungsinstitute, Organisationen und Behörden", "findings": 8}
+{"id": "812.121 Arts. 16-18f", "title": "BetmG – Lieferscheine, Kontrollen, Mitwirkung und Datenbearbeitung", "findings": 7}
+{"id": "812.121 Arts. 19-19c", "title": "BetmG – Straftaten, qualifizierte Fälle, Eigenkonsum und Behandlungsmassnahmen", "findings": 13}
+{"id": "812.121 Arts. 20-24", "title": "BetmG – Besondere Strafbestimmungen, Vollzugsbeamte und Einziehung", "findings": 6}
+{"id": "812.121 Arts. 25-37", "title": "BetmG – Strafverfolgung, behördlicher Informationsaustausch, Vollzug und Schlussbestimmungen", "findings": 8}
+{"id": "812.121.1 Arts. 80-89", "title": "BetmKV – Gebühren, humanitäre Organisationen, Strafbestimmungen, Verwertung und Schlussbestimmungen", "findings": 5}
+{"id": "812.121.1 Arts. 66-79b", "title": "BetmKV – Kontrollen, Entsorgung, Behördenzusammenarbeit und Bewilligungsdaten", "findings": 10}
+{"id": "812.121.1 Arts. 65a-65f", "title": "BetmKV – Informationssystem für ärztliche Behandlungen mit Cannabisarzneimitteln", "findings": 5}
+{"id": "812.121.6 Arts. 1-25", "title": "BetmSV – Prävention, Substitution und Bewilligungen für die diacetylmorphingestützte Behandlung", "findings": 11}
+{"id": "812.121.6 Arts. 26-48", "title": "BetmSV – Schadenminderung, Ausnahmebewilligungen, Qualität, Gebühren und Datenschutz", "findings": 6}
+{"id": "360", "title": "ZentG – Bundesgesetz über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten", "findings": 11}
+{"id": "360.1", "title": "Verordnung über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei", "findings": 10}
+{"id": "210 Arts. 699-703", "title": "ZGB – Zutritt, Notstand, öffentlich-rechtliche Beschränkungen und Bodenverbesserungen", "findings": 5}
+{"id": "210 Arts. 704-712", "title": "ZGB – Quellen, Grundwasser, interkantonale Ableitung und Abtretungsrechte", "findings": 6}
+{"id": "210 Arts. 684-698", "title": "ZGB – Nachbarrecht, Grabungen, Pflanzen, Wasserablauf, Leitungs- und Wegrechte", "findings": 6}
+{"id": "210 Arts. 655-666b", "title": "ZGB – Grundstücke, Erwerb, Ersitzung, Bodenverschiebungen und Vertretung abwesender Eigentümer", "findings": 5}
+{"id": "210 Arts. 667-683", "title": "ZGB – Umfang des Grundeigentums, Bauten, Grundeigentümerhaftung und gesetzliche Vorkaufsrechte", "findings": 9}
+{"id": "312.4", "title": "TEVG – Bundesgesetz über die Teilung eingezogener Vermögenswerte", "findings": 6}
+{"id": "311.0 Arts. 69-73", "title": "StGB – Sicherungseinziehung, Vermögenseinziehung, Ersatzforderungen, Organisationsvermögen und Geschädigte", "findings": 11}
+{"id": "312.0 Arts. 376-378", "title": "StPO – Selbstständige Einziehung, Einsprache und Zuweisung an Geschädigte", "findings": 3}
+{"id": "312.0 Arts. 263, 265-268", "title": "StPO – Sicherstellung, Herausgabe, Verwertung und Freigabe beschlagnahmter Werte", "findings": 8}
+{"id": "312.057", "title": "Verordnung über die Anlage beschlagnahmter Vermögenswerte", "findings": 1}
+{"id": "173.32 Arts. 36a-36c", "title": "VGG – Innerstaatliche Amts- und Rechtshilfe sowie Genehmigungen nach NDG und FPG", "findings": 2}
+{"id": "173.32 Arts. 37-48", "title": "VGG – Instruktion, Verhandlung, Urteilsöffentlichkeit, Vollstreckung und Revision", "findings": 6}
+{"id": "312.0 Arts. 22-30", "title": "StPO – Bundesgerichtsbarkeit, Delegation, Zuständigkeitskonflikte und Verfahrenseinheit", "findings": 6}
+{"id": "121 Arts. 19-22", "title": "NDG – Auskunfts- und Meldepflichten von Behörden und Organisationen, Berufsgeheimnis und Streitentscheidung", "findings": 5}
+{"id": "121 Arts. 23-25", "title": "NDG – Auskünfte Dritter, Identitätskontrollen, Transportdaten, Aufzeichnungen und Telekommunikationsauskünfte", "findings": 6}
+{"id": "121 Arts. 13-15", "title": "NDG – Öffentliche Quellen, Beobachtung, menschliche Quellen und Entschädigungen", "findings": 6}
+{"id": "121 Arts. 17-18", "title": "NDG – Legendierungen und Tarnidentitäten", "findings": 4}
+{"id": "121 Arts. 26-33", "title": "NDG – Genehmigungspflichtige Beschaffung im Inland, Drittpersonen, Dringlichkeit und Mitteilung", "findings": 8}
+{"id": "741.013 Arts. 10-18", "title": "SKV – Voruntersuchungen, Atemalkohol, Blut- und Urinproben, ärztliche Untersuchung und Nachweis der Fahrunfähigkeit", "findings": 8}
+{"id": "741.013.1 Arts. 19-26, Annexes 2-3", "title": "VSKV-ASTRA – Atemalkoholmessung, Laborauftrag, Gegenexpertise, Aufbewahrung und Untersuchungsprotokolle", "findings": 6}
+{"id": "741.013.1 Arts. 27-34", "title": "VSKV-ASTRA – Laboranerkennung, Qualitätssicherung und Nachweisgrenzen", "findings": 5}
+{"id": "741.11 Arts. 2-2a", "title": "VRV – Fahrunfähigkeit, ärztliche Verschreibung und besonderes Alkoholverbot", "findings": 5}
+{"id": "814.20 Arts. 80-83b", "title": "GSchG – Bestehende und bereits konzessionierte Wasserentnahmen, Sanierungsumfang, Fristen und Planung", "findings": 5}
+{"id": "730.0 Arts. 34-38", "title": "EnG – Sanierungsentschädigungen, Netzzuschlag, Mittelverwendung, Fonds, Tresoreriedarlehen und Auslaufen der Förderung", "findings": 6}
+{"id": "730.0 Arts. 39-43, 75", "title": "EnG – Rückerstattung des Netzzuschlags, Zielvereinbarungen, Kontrolle und Härtefälle", "findings": 5}
+{"id": "730.01 Arts. 28-36a", "title": "EnV – Entschädigungsverfahren für Wasserkraft, Erhebung und Verwendung des Netzzuschlags, Darlehen", "findings": 3}
+{"id": "730.01 Arts. 37-49", "title": "EnV – Rückerstattungsberechtigung, Zielvereinbarung, Fristen, Bemessung, Rückforderung und Beizug Dritter", "findings": 6}
+{"id": "730.0 Arts. 1-5", "title": "EnG – Produktions- und Verbrauchsziele, Restwasser bei drohender Mangellage und Grundsätze", "findings": 4}
+{"id": "730.0 Arts. 10-13", "title": "EnG – Richtplanung, nationales Interesse an erneuerbaren Energien und Schutzinventare", "findings": 6}
+{"id": "730.0 Arts. 14-14b, 75d", "title": "EnG – Begutachtung, konzentrierte kantonale Plangenehmigung, Verfahrenswahl und hängige Gesuche", "findings": 6}
+{"id": "730.0 Art. 14c", "title": "EnG – Gerichtlicher Rechtsschutz bei Solar-, Windenergie- und Wasserkraftanlagen von nationalem Interesse", "findings": 4}
+{"id": "730.0 Arts. 71a-71c", "title": "EnG – Solarexpress, ausgelaufener Art. 71b und Windexpress", "findings": 6}
+{"id": "730.01 Arts. 8-9k", "title": "EnV – Nationales Interesse, Ausgleich, Testanlagen, Solarexpress und Windexpress", "findings": 8}
+{"id": "734.7 Art. 9a, Annex 2", "title": "StromVG – Winterproduktion, gesetzliche Projektliste, Ersatzsicherheiten und Zugang zu Projektunterlagen", "findings": 5}
+{"id": "531 Arts. 1-4, 31-34", "title": "LVG – Schwere Mangellage, wirtschaftliche Interventionen, Preisvorschriften und vorübergehende Nichtanwendbarkeit anderer Erlasse", "findings": 5}
+{"id": "531 Arts. 45-48", "title": "LVG – Einsprache, Beschwerde, Klage und Rechtsschutz bei wirtschaftlichen Interventionen", "findings": 3}
+{"id": "531 Arts. 49-56", "title": "LVG – Strafbare Pflichtverletzungen, Gerüchte, Zuständigkeit und Parteistellung des BWL", "findings": 9}
+{"id": "531 Arts. 40-44", "title": "LVG – Zwangsmittel, Verfall, Ansprüche Dritter, Konventionalstrafen und Verjährung", "findings": 6}
+{"id": "531.84", "title": "Verordnung über die Vorbereitung von Solidaritätsmassnahmen zur Gewährleistung der Gasversorgung in einer schweren Mangellage", "findings": 7}
+{"id": "531 Arts. 57-66", "title": "LVG – Vollzug, Fachbereiche, Wirtschaftsorganisationen, internationale Zusammenarbeit und Auskunftspflicht", "findings": 9}
+{"id": "531 Arts. 5-15", "title": "LVG – Vorbereitung, Allgemeinverbindlichkeit, Pflichtlagerverträge und Enteignung", "findings": 6}
+{"id": "531 Arts. 16-22", "title": "LVG – Garantiefonds, Mitgliedschaft, Grenzbelastung, Finanzierung und steuerliche Wertberichtigungen", "findings": 6}
+{"id": "531 Arts. 23-26", "title": "LVG – Umfang und Rang der Sicherheiten, Übergang im Insolvenzfall, Ausfall und Anfechtung", "findings": 5}
+{"id": "531 Arts. 27-30", "title": "LVG – Transport und Kommunikation, Waldnutzung, Trinkwasserversorgung und Kulturland", "findings": 5}
+{"id": "531 Arts. 35-39", "title": "LVG – Finanzhilfen, Transportgarantien, Sicherheiten, Abgeltungen und Bundesversicherung", "findings": 5}
+{"id": "196.1 Arts. 1-6, 20-21", "title": "SRVG – Persönlicher Geltungsbereich, Sperrgründe, Publikation, Dauer und Rechtsschutz", "findings": 9}
+{"id": "196.1 Arts. 7-10", "title": "SRVG – Meldungen, Auskünfte, Verwaltung, vorzeitige Verwertung, Freigabe und Einigung", "findings": 5}
+{"id": "196.1 Arts. 11-13, 22-24", "title": "SRVG – Unterstützung des Herkunftsstaats, Informationsübermittlung, Datenbearbeitung und Berichte", "findings": 3}
+{"id": "196.1 Arts. 14-19", "title": "SRVG – Verwaltungseinziehung, Herkunftsvermutung, Drittrechte und Rückerstattung", "findings": 6}
+{"id": "196.1 Arts. 25-33", "title": "SRVG – Strafbestimmungen, gerichtliche Beurteilung, Vollzug und Übergangsrecht", "findings": 4}
+{"id": "196.127.27 Arts. 1-4", "title": "Syrien-Verordnung – Sperrung, Vollzugsmodalitäten, Mitteilungen und Geltungsdauer", "findings": 4}
+{"id": "196.127.85 Arts. 1-4", "title": "Venezuela-Verordnung – Gegenstand und Dauer der Sperre, Sicherung und Behördenmeldungen", "findings": 3}
+{"id": "330 Arts. 16-19, 24", "title": "StReG – Erfasste Personen, Identifikatoren, schweizerische und ausländische Grundurteile sowie hängige Strafverfahren", "findings": 7}
+{"id": "330 Arts. 20-23", "title": "StReG – Inhalt der Urteile, nachträgliche Entscheide, Volltextkopien und Systemdaten", "findings": 4}
+{"id": "331 Arts. 15-23", "title": "StReV – Eintragung gemischter und ausländischer Urteile, Sanktionen, Folgeentscheide und ungeschwärzte Kopien", "findings": 5}
+{"id": "330 Arts. 25-28, 33, 57", "title": "StReG – Abfrageprotokolle, Bestelldaten, Fristen und Auskunft über eigene Daten", "findings": 5}
+{"id": "331 Arts. 5-10, 13", "title": "StReV – Eintragungsrechte, Benutzerverwaltung, Kontrolle, Schnittstellen und Protokollierung", "findings": 4}
+{"id": "330 Arts. 29-32, 34, 70", "title": "StReG – Entfernung, Vernichtung, hängige Verfahren und zeitliche Anwendung", "findings": 7}
+{"id": "331 Arts. 38-44", "title": "StReV – Fristen ohne Zusatzstrafe, Altersgrenze, Meldungslöschung und fiktives Vollzugsende", "findings": 5}
+{"id": "811.11 Arts. 33a-39", "title": "MedBG – Registrierung, Sprachkenntnisse, Meldung, Bewilligung und Berufsbezeichnung", "findings": 5}
+{"id": "811.112.0 Arts. 11a-14", "title": "MedBV – Sprachnachweis, ausländische Diplome, Berufsbezeichnung und örtliche Bindung", "findings": 5}
+{"id": "811.11 Arts. 40-46", "title": "MedBG – Berufspflichten, Aufsicht, Amtshilfe, Disziplinarmassnahmen und Verjährung", "findings": 8}
+{"id": "811.11 Arts. 51-54", "title": "MedBG – Zweck, Meldungen, Öffentlichkeit und Entfernung von Registerdaten", "findings": 4}
+{"id": "811.117.3 Arts. 1-22", "title": "Registerverordnung MedBG – Einträge, Zugänge, Berichtigung, Kosten und Datensicherheit", "findings": 4}
+{"id": "811.11 Arts. 47-50, 55-58", "title": "MedBG – Zuständigkeiten, Medizinalberufekommission, Prüfungsverfahren und Strafbestimmungen", "findings": 4}
+{"id": "811.11 Arts. 54a-54b, 59-68", "title": "MedBG – Projektförderung, Vollzug, Staatsverträge und Übergangsrecht", "findings": 3}
+{"id": "173.110 Art. 120", "title": "BGG – Klagezuständigkeit und Vorrang des Beschwerdewegs bei Streitigkeiten zwischen Gemeinwesen und Staatshaftung", "findings": 0}
+{"id": "173.110 Arts. 121-124", "title": "BGG – Revisionsgründe, Umsetzung von Strassburger Entscheiden und Revisionsfristen", "findings": 8}
+{"id": "173.110 Arts. 125-130", "title": "BGG – Verwirkung, vorsorglicher Schutz, Schriftenwechsel, Erläuterung und kantonale Ausführung", "findings": 5}
+{"id": "312.0 Arts. 282-283", "title": "StPO – Verdeckte Observation an zugänglichen Orten, Dokumentation und Benachrichtigung", "findings": 4}
+{"id": "312.0 Arts. 284-285", "title": "StPO – Überwachung von Bankbeziehungen, gerichtliche Weisungen und nachträglicher Rechtsschutz", "findings": 3}
+{"id": "312.0 Arts. 280-281", "title": "StPO – Einsatz technischer Überwachungsgeräte in Privaträumen, im Haftumfeld und zur Standortbestimmung", "findings": 5}
+{"id": "312.0 Arts. 293, 298c(2)", "title": "StPO – Grenzen der Einwirkung verdeckter Ermittler und Fahnder, Folgen der Tatprovokation", "findings": 2}
+{"id": "312.0 Arts. 285a-292", "title": "StPO – Verdeckte Ermittlung, Einsatzpersonen, Legende, Anonymität, Genehmigung und Führung", "findings": 7}
+{"id": "312.0 Arts. 294-298", "title": "StPO – Straflosigkeit, Vorzeigegeld, Zufallsfunde, Beendigung und Mitteilung der verdeckten Ermittlung", "findings": 5}
+{"id": "312.0 Arts. 298a-298b, 298c(1), 298d", "title": "StPO – Verdeckte Fahndung, Anordnung, Personal, Beendigung und Offenlegung", "findings": 4}
+{"id": "121 Art. 67", "title": "NDG – Ausschluss des Öffentlichkeitsgesetzes für Informationen zur Beschaffung", "findings": 1}
+{"id": "152.11 Annex 3 (periods over 50 years)", "title": "VBGA – Durch das EDI festgelegte Schutzfristen von 80 bis 120 Jahren in Anhang 3", "findings": 9}
+{"id": "121 Arts. 68-69", "title": "NDG – Archivierung, erneute Einsicht und Dienstleistungen für andere Behörden und Dritte", "findings": 4}
+{"id": "121 Art. 5", "title": "NDG – Verdeckte Beschaffung, politische Betätigung, Daten Dritter und Löschung", "findings": 4}
+{"id": "121.1 Arts. 37-39", "title": "NDV – Vorprüfung, Aufnahme in die Beobachtungsliste, Dauer und Informationsumfang", "findings": 3}
+{"id": "121 Arts. 44-45", "title": "NDG – Gefährlichkeitsbeurteilung, Falschinformationen, Mehrfachablage und Qualitätssicherung", "findings": 4}
+{"id": "121 Arts. 46-48, 57", "title": "NDG – Kantonale Datenhaltung und Weitergabe, Regelungsauftrag, Zuweisung und Restdatenspeicher", "findings": 4}
+{"id": "121.2 Arts. 7-11", "title": "VIS-NDB – Getrennte Quellendaten, Löschfristen, Archivierung, Auskunft und Prüfumfang", "findings": 5}
+{"id": "121.2 Arts. 61-65", "title": "VIS-NDB – Zweckbindung, Kontrolle und Verwertung von Originaldokumenten im Restdatenspeicher", "findings": 2}
+{"id": "121.2 Arts. 12-14", "title": "VIS-NDB – Bearbeitungsreglemente, Nachvollziehbarkeit der Überwachung und Netzwerkberechtigungen", "findings": 2}
+{"id": "121.2 Arts. 1-6", "title": "VIS-NDB – Eingangskontrolle, Digitalisierung, Zugriffsvergabe, systemübergreifende Suche und Auswertung", "findings": 6}
+{"id": "121 Art. 52", "title": "NDG – Geschäftsverwaltung und Zugriff auf nachrichtendienstliche Produkte und Grundlagen", "findings": 1}
+{"id": "121.2 Arts. 35-40", "title": "VIS-NDB – Volltextsuche, Schutz klassifizierter Informationen und Aufbewahrung in GEVER NDB", "findings": 3}
+{"id": "814.41 Art. 31", "title": "LSV – Baubewilligung, Ausnahmevoraussetzungen und Kostentragung in lärmbelasteten Gebieten", "findings": 3}
+{"id": "814.41 Art. 7", "title": "LSV – Neue ortsfeste Anlagen, Vorsorge und Sonderregel für Luft/Wasser-Wärmepumpen", "findings": 2}
+{"id": "814.41 Arts. 8-9", "title": "LSV – Wesentliche Änderung ortsfester Anlagen und zusätzlicher Verkehrslärm", "findings": 2}
+{"id": "814.01 Arts. 19-21", "title": "USG – Alarmwerte, Schallschutz bei bestehenden Gebäuden und baulicher Mindestschutz", "findings": 3}

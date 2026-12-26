@@ -1143,3 +1143,580 @@
 {"id": "418.013", "title": "Verordnung des EDI vom 2. Dezember 2014 über die Beitragssätze für Finanzhilfen an Schweizerschulen im Ausland (SSchV-EDI)", "findings": 4}
 {"id": "818.102", "title": "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)", "findings": 2}
 {"id": "642.119.2", "title": "Verordnung des EFD vom 10. September 2025 über den Ausgleich der Folgen der kalten Progression für die natürlichen Personen bei der direkten Bundessteuer (Verordnung über die kalte Progression, VKP)", "findings": 5}
+{"id": "642.121", "title": "Verordnung des EFD vom 12. Juni 2015 über die Behandlung von Gesuchen um Erlass der direkten Bundessteuer (Steuererlassverordnung)", "findings": 10}
+{"id": "642.11 Arts. 160–173", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 160–173)", "findings": 8}
+{"id": "172.041.1", "title": "Allgemeine Gebührenverordnung vom 8. September 2004 (AllgGebV)", "findings": 2}
+{"id": "742.101 Arts. 17–17c", "title": "Eisenbahngesetz vom 20. Dezember 1957 (EBG) (Arts. 17–17c)", "findings": 1}
+{"id": "742.101 Arts. 80–85", "title": "Eisenbahngesetz vom 20. Dezember 1957 (EBG) (Arts. 80–85)", "findings": 3}
+{"id": "519.2", "title": "Verordnung vom 22. November 2017 über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten (VMob)", "findings": 3}
+{"id": "510.911 Arts. 1–6", "title": "Verordnung vom 16. Dezember 2009 über militärische und andere Informationssysteme im VBS (MIV) (Arts. 1–6)", "findings": 5}
+{"id": "935.61", "title": "Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)", "findings": 18}
+{"id": "811.214", "title": "Verordnung vom 13. Dezember 2019 über die Anerkennung ausländischer und die Gleichstellung inländischer Bildungsabschlüsse nach bisherigem Recht in den Gesundheitsberufen nach dem GesBG (Gesundheitsberufeanerkennungsverordnung, GesBAV)", "findings": 6}
+{"id": "935.01", "title": "Bundesgesetz vom 14. Dezember 2012 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD)", "findings": 2}
+{"id": "935.011", "title": "Verordnung vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (VMD)", "findings": 6}
+{"id": "510.32", "title": "Verordnung vom 26. Oktober 1994 über die Polizeibefugnisse der Armee (VPA)", "findings": 4}
+{"id": "312.0 Arts. 263–268", "title": "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) (Arts. 263–268)", "findings": 14}
+{"id": "172.220.113.40", "title": "Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH)", "findings": 27}
+{"id": "510.301 Arts. 65–81", "title": "Verordnung vom 21. Februar 2018 über die Verwaltung der Armee (VVA) (Arts. 65–81)", "findings": 4}
+{"id": "510.301 Arts. 82–89", "title": "Verordnung vom 21. Februar 2018 über die Verwaltung der Armee (VVA) (Arts. 82–89)", "findings": 3}
+{"id": "510.301 Arts. 91–98b", "title": "Verordnung vom 21. Februar 2018 über die Verwaltung der Armee (VVA) (Arts. 91–98b)", "findings": 2}
+{"id": "641.201 Arts. 34–43", "title": "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV) (Arts. 34–43)", "findings": 3}
+{"id": "641.201 Arts. 48–52", "title": "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV) (Arts. 48–52)", "findings": 0}
+{"id": "641.201 Arts. 97–99", "title": "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV) (Arts. 97–99)", "findings": 2}
+{"id": "822.21", "title": "Bundesgesetz vom 8. Oktober 1971 über die Arbeit in Unternehmen des öffentlichen Verkehrs (Arbeitszeitgesetz, AZG)", "findings": 4}
+{"id": "822.211 Arts. 1–30", "title": "Verordnung vom 29. August 2018 über die Arbeit in Unternehmen des öffentlichen Verkehrs (Verordnung zum Arbeitszeitgesetz, AZGV) (Arts. 1–30)", "findings": 12}
+{"id": "822.31", "title": "Bundesgesetz vom 20. März 1981 über die Heimarbeit (Heimarbeitsgesetz, HArG)", "findings": 2}
+{"id": "822.311", "title": "Verordnung vom 20. Dezember 1982 über die Heimarbeit (Heimarbeitsverordnung, HArGV)", "findings": 0}
+{"id": "221.215.329.3", "title": "Verordnung vom 3. Dezember 1979 über den Normalarbeitsvertrag für Privatgärtner", "findings": 12}
+{"id": "172.220.111.31 Arts. 24–27", "title": "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) (Arts. 24–27)", "findings": 5}
+{"id": "172.220.111.31 Arts. 28–40a", "title": "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) (Arts. 28–40a)", "findings": 9}
+{"id": "172.220.111.31 Arts. 41–53", "title": "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) (Arts. 41–53)", "findings": 6}
+{"id": "514.54 Arts. 18–25b", "title": "Bundesgesetz vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) (Arts. 18–25b)", "findings": 3}
+{"id": "514.54 Arts. 26–28e", "title": "Bundesgesetz vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) (Arts. 26–28e)", "findings": 7}
+{"id": "514.54 Arts. 29–32k", "title": "Bundesgesetz vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) (Arts. 29–32k)", "findings": 4}
+{"id": "514.541 Arts. 39–50", "title": "Verordnung vom 2. Juli 2008 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) (Arts. 39–50)", "findings": 6}
+{"id": "514.541 Art. 68", "title": "Verordnung vom 2. Juli 2008 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) (Art. 68)", "findings": 1}
+{"id": "311.039.1", "title": "Verordnung vom 11. Juni 2010 über Massnahmen zum Schutz von Kindern und Jugendlichen sowie zur Stärkung der Kinderrechte", "findings": 3}
+{"id": "311.039.3", "title": "Verordnung vom 23. Oktober 2013 über Massnahmen zur Verhütung von Straftaten im Zusammenhang mit Menschenhandel (Verordnung gegen Menschenhandel)", "findings": 1}
+{"id": "311.039.4", "title": "Verordnung vom 18. November 2015 über Massnahmen zur Verhütung von Straftaten im Zusammenhang mit Prostitution", "findings": 1}
+{"id": "311.039.5", "title": "Verordnung vom 16. Mai 2018 über Massnahmen zur Verhinderung und Bekämpfung von Radikalisierung und gewalttätigem Extremismus (Verordnung gegen Radikalisierung und Extremismus)", "findings": 0}
+{"id": "362.0 Arts. 28–30", "title": "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) (Arts. 28–30)", "findings": 6}
+{"id": "362.0 Arts. 19a–22", "title": "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) (Arts. 19a–22)", "findings": 4}
+{"id": "362.0 Arts. 34c–34e", "title": "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) (Arts. 34c–34e)", "findings": 1}
+{"id": "362.0 Art. 43", "title": "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) (Art. 43)", "findings": 1}
+{"id": "362.0 Arts. 50–51", "title": "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) (Arts. 50–51)", "findings": 1}
+{"id": "312.0 Arts. 197–200", "title": "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) (Arts. 197–200)", "findings": 1}
+{"id": "741.013 Arts. 10–19", "title": "Verordnung vom 28. März 2007 über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV) (Arts. 10–19)", "findings": 3}
+{"id": "312.0 Arts. 255–259", "title": "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) (Arts. 255–259)", "findings": 5}
+{"id": "741.013 Arts. 29–39", "title": "Verordnung vom 28. März 2007 über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV) (Arts. 29–39)", "findings": 6}
+{"id": "363", "title": "Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz)", "findings": 10}
+{"id": "442.133", "title": "Verordnung des EDI vom 15. Juni 2022 über das Förderungskonzept zum Programm «Junge Talente Musik»", "findings": 4}
+{"id": "611.0 Arts. 60a–60b", "title": "Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG) (Arts. 60a–60b)", "findings": 2}
+{"id": "611.015.3", "title": "Verordnung des EFD vom 18. Dezember 2015 über die Sparkasse Bundespersonal (SKB-Verordnung)", "findings": 7}
+{"id": "611.021", "title": "Verordnung vom 30. November 2018 über den Sozialfonds für Verteidigung und Bevölkerungsschutz (VSVB)", "findings": 4}
+{"id": "631.051", "title": "Verordnung vom 18. Oktober 2006 über die Wohlfahrtskasse des Zollpersonals", "findings": 4}
+{"id": "211.222.32", "title": "Bundesgesetz vom 21. Dezember 2007 über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)", "findings": 13}
+{"id": "195.11 Arts. 1–15", "title": "Verordnung vom 7. Oktober 2015 über Schweizer Personen und Institutionen im Ausland (Auslandschweizerverordnung, V-ASG) (Arts. 1–15)", "findings": 8}
+{"id": "195.11 Arts. 16–29", "title": "Verordnung vom 7. Oktober 2015 über Schweizer Personen und Institutionen im Ausland (Auslandschweizerverordnung, V-ASG) (Arts. 16–29)", "findings": 16}
+{"id": "195.11 Arts. 30–46", "title": "Verordnung vom 7. Oktober 2015 über Schweizer Personen und Institutionen im Ausland (Auslandschweizerverordnung, V-ASG) (Arts. 30–46)", "findings": 9}
+{"id": "195.11 Arts. 47–65", "title": "Verordnung vom 7. Oktober 2015 über Schweizer Personen und Institutionen im Ausland (Auslandschweizerverordnung, V-ASG) (Arts. 47–65)", "findings": 10}
+{"id": "195.11 Arts. 66–78", "title": "Verordnung vom 7. Oktober 2015 über Schweizer Personen und Institutionen im Ausland (Auslandschweizerverordnung, V-ASG) (Arts. 66–78)", "findings": 2}
+{"id": "221.215.328.6", "title": "Bundesratsbeschluss vom 22. April 1966 betreffend den Normalarbeitsvertrag über Versicherungsleistungen für das beruflich strahlenexponierte Personal", "findings": 3}
+{"id": "221.215.328.1", "title": "Bundesratsbeschluss vom 5. Mai 1971 über den Normalarbeitsvertrag für Assistenzärzte", "findings": 4}
+{"id": "832.20 Arts. 116–120", "title": "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) (Arts. 116–120)", "findings": 3}
+{"id": "510.10 Arts. 28–40c", "title": "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG) (Arts. 28–40c)", "findings": 3}
+{"id": "511.12", "title": "Verordnung vom 24. November 2004 über die medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit (VMBM)", "findings": 4}
+{"id": "510.10 Arts. 41–51", "title": "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG) (Arts. 41–51)", "findings": 2}
+{"id": "510.10 Arts. 52–60", "title": "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG) (Arts. 52–60)", "findings": 1}
+{"id": "510.10 Art. 113", "title": "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG) (Art. 113)", "findings": 1}
+{"id": "510.10 Art. 151a", "title": "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG) (Art. 151a)", "findings": 1}
+{"id": "512.21 Arts. 13–18", "title": "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) (Arts. 13–18)", "findings": 1}
+{"id": "512.21 Arts. 25–31", "title": "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) (Arts. 25–31)", "findings": 6}
+{"id": "512.21 Arts. 32–38", "title": "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) (Arts. 32–38)", "findings": 4}
+{"id": "512.21 Arts. 39–45a", "title": "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) (Arts. 39–45a)", "findings": 4}
+{"id": "512.21 Arts. 46–55", "title": "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) (Arts. 46–55)", "findings": 3}
+{"id": "512.21 Arts. 56–58", "title": "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) (Arts. 56–58)", "findings": 3}
+{"id": "512.21 Arts. 71–74", "title": "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) (Arts. 71–74)", "findings": 2}
+{"id": "512.21 Arts. 85–91", "title": "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) (Arts. 85–91)", "findings": 2}
+{"id": "512.21 Arts. 95–102", "title": "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) (Arts. 95–102)", "findings": 4}
+{"id": "747.30 Arts. 1–16", "title": "Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz)  (Arts. 1–16)", "findings": 0}
+{"id": "747.30 Arts. 17–30a", "title": "Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz)  (Arts. 17–30a)", "findings": 2}
+{"id": "747.30 Arts. 31–50", "title": "Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz) (Arts. 31–50)", "findings": 2}
+{"id": "747.30 Arts. 51–59", "title": "Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz) (Arts. 51–59)", "findings": 1}
+{"id": "747.30 Arts. 60–67", "title": "Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz) (Arts. 60–67)", "findings": 4}
+{"id": "747.30 Arts. 68–86", "title": "Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz) (Arts. 68–86)", "findings": 6}
+{"id": "747.301 Arts. 1–7", "title": "Seeschifffahrtsverordnung vom 20. November 1956 (Arts. 1–7)", "findings": 1}
+{"id": "747.301 Arts. 16–22", "title": "Seeschifffahrtsverordnung vom 20. November 1956 (Arts. 16–22)", "findings": 8}
+{"id": "747.301 Arts. 23–31", "title": "Seeschifffahrtsverordnung vom 20. November 1956 (Arts. 23–31)", "findings": 1}
+{"id": "747.301 Arts. 32–37", "title": "Seeschifffahrtsverordnung vom 20. November 1956 (Arts. 32–37)", "findings": 1}
+{"id": "747.301 Arts. 38–40", "title": "Seeschifffahrtsverordnung vom 20. November 1956 (Arts. 38–40)", "findings": 4}
+{"id": "747.301 Arts. 8–15a", "title": "Seeschifffahrtsverordnung vom 20. November 1956 (Arts. 8–15a)", "findings": 6}
+{"id": "747.301 Arts. 41–42 and Annex III", "title": "Seeschifffahrtsverordnung vom 20. November 1956 (Arts. 41–42 and Annex III)", "findings": 12}
+{"id": "747.201 Arts. 16–21a", "title": "Bundesgesetz vom 3. Oktober 1975 über die Binnenschifffahrt (BSG) (Arts. 16–21a)", "findings": 9}
+{"id": "747.201 Arts. 22–24b", "title": "Bundesgesetz vom 3. Oktober 1975 über die Binnenschifffahrt (BSG) (Arts. 22–24b)", "findings": 2}
+{"id": "747.201 Arts. 30–37", "title": "Bundesgesetz vom 3. Oktober 1975 über die Binnenschifffahrt (BSG) (Arts. 30–37)", "findings": 1}
+{"id": "747.201.1 Art. 7", "title": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) (Art. 7)", "findings": 1}
+{"id": "747.201.1 Arts. 40a–40p", "title": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) (Arts. 40a–40p)", "findings": 3}
+{"id": "747.201.1 Arts. 78–83", "title": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) (Arts. 78–83)", "findings": 7}
+{"id": "747.201.1 Arts. 84–91b", "title": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) (Arts. 84–91b)", "findings": 6}
+{"id": "747.201.1 Arts. 92–96a", "title": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) (Arts. 92–96a)", "findings": 2}
+{"id": "747.201.1 Art. 134", "title": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) (Art. 134)", "findings": 1}
+{"id": "747.201.1 Arts. 148g–148k", "title": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) (Arts. 148g–148k)", "findings": 1}
+{"id": "747.201.1 Arts. 149–152", "title": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) (Arts. 149–152)", "findings": 1}
+{"id": "747.201.1 Arts. 158–159", "title": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) (Arts. 158–159)", "findings": 1}
+{"id": "747.201.7 Arts. 1–7", "title": "Verordnung vom 14. März 1994 über Bau und Betrieb von Schiffen und Anlagen für den gewerbsmässigen Personentransport (Schiffbauverordnung, SBV) (Arts. 1–7)", "findings": 1}
+{"id": "747.201.7 Arts. 21–25", "title": "Verordnung vom 14. März 1994 über Bau und Betrieb von Schiffen und Anlagen für den gewerbsmässigen Personentransport (Schiffbauverordnung, SBV) (Arts. 21–25)", "findings": 1}
+{"id": "747.201.7 Arts. 33–35", "title": "Verordnung vom 14. März 1994 über Bau und Betrieb von Schiffen und Anlagen für den gewerbsmässigen Personentransport (Schiffbauverordnung, SBV) (Arts. 33–35)", "findings": 1}
+{"id": "747.321.71", "title": "Verordnung vom 20. Dezember 2006 des SSA über den schweizerischen Fähigkeitsausweis zum Führen von Jachten zur See (Hochseeausweis-Verordnung)", "findings": 5}
+{"id": "642.21 Arts. 21–28", "title": "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG) (Arts. 21–28)", "findings": 5}
+{"id": "642.21 Arts. 29–33", "title": "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG) (Arts. 29–33)", "findings": 2}
+{"id": "642.21 Art. 47", "title": "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG) (Art. 47)", "findings": 1}
+{"id": "642.21 Art. 69", "title": "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG) (Art. 69)", "findings": 1}
+{"id": "642.21 Arts. 1–9", "title": "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG) (Arts. 1–9)", "findings": 3}
+{"id": "642.21 Arts. 10–20a", "title": "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG) (Arts. 10–20a)", "findings": 4}
+{"id": "642.211 Arts. 8–10", "title": "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV) (Arts. 8–10)", "findings": 1}
+{"id": "642.211 Arts. 24–27", "title": "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV) (Arts. 24–27)", "findings": 1}
+{"id": "642.211 Arts. 34–38a", "title": "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV) (Arts. 34–38a)", "findings": 1}
+{"id": "642.211 Arts. 43–50", "title": "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV) (Arts. 43–50)", "findings": 3}
+{"id": "642.211 Arts. 51–59", "title": "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV) (Arts. 51–59)", "findings": 8}
+{"id": "642.211 Arts. 60–65a", "title": "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV) (Arts. 60–65a)", "findings": 2}
+{"id": "641.10 Arts. 1–6", "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG) (Arts. 1–6)", "findings": 3}
+{"id": "641.10 Arts. 13–19a", "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG) (Arts. 13–19a)", "findings": 4}
+{"id": "641.10 Arts. 21–26", "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG) (Arts. 21–26)", "findings": 3}
+{"id": "641.10 Arts. 29–30", "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG) (Arts. 29–30)", "findings": 1}
+{"id": "641.10 Art. 43", "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG) (Art. 43)", "findings": 1}
+{"id": "641.101 Arts. 26–28", "title": "Verordnung vom 3. Dezember 1973 über die Stempelabgaben (StV) (Arts. 26–28)", "findings": 2}
+{"id": "642.11 Arts. 49–56", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 49–56)", "findings": 8}
+{"id": "642.11 Arts. 57–60", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 57–60)", "findings": 1}
+{"id": "642.11 Arts. 66–66a", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 66–66a)", "findings": 1}
+{"id": "642.14 Arts. 19–23", "title": "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) (Arts. 19–23)", "findings": 5}
+{"id": "642.14 Arts. 24–26a", "title": "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) (Arts. 24–26a)", "findings": 2}
+{"id": "172.220.111.9", "title": "Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH)", "findings": 18}
+{"id": "510.10 Arts. 61–64a", "title": "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG) (Arts. 61–64a)", "findings": 0}
+{"id": "510.10 Arts. 65–66b", "title": "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG) (Arts. 65–66b)", "findings": 1}
+{"id": "172.220.111.91", "title": "Verordnung des VBS vom 30. November 2017 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH-VBS)", "findings": 6}
+{"id": "172.220.111.343.3 Arts. 1–12", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 1–12)", "findings": 2}
+{"id": "172.220.111.343.3 Arts. 13–22", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 13–22)", "findings": 4}
+{"id": "172.220.111.343.3 Arts. 23–41", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 23–41)", "findings": 5}
+{"id": "172.220.111.343.3 Arts. 47–60", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 47–60)", "findings": 3}
+{"id": "172.220.111.343.3 Arts. 159–162", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 159–162)", "findings": 2}
+{"id": "172.220.111.343.3 Arts. 61–73", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 61–73)", "findings": 2}
+{"id": "172.220.111.343.3 Arts. 74–79a", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 74–79a)", "findings": 2}
+{"id": "172.220.111.343.3 Arts. 80–89", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 80–89)", "findings": 3}
+{"id": "172.220.111.343.3 Arts. 90–95", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 90–95)", "findings": 4}
+{"id": "172.220.111.343.3 Arts. 96–100", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 96–100)", "findings": 4}
+{"id": "172.220.111.343.3 Arts. 101–115", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 101–115)", "findings": 2}
+{"id": "172.220.111.343.3 Arts. 116–126", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 116–126)", "findings": 10}
+{"id": "172.220.111.343.3 Arts. 127–131", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 127–131)", "findings": 6}
+{"id": "172.220.111.343.3 Arts. 132–158", "title": "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) (Arts. 132–158)", "findings": 6}
+{"id": "235.1 Arts. 25–29", "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG) (Arts. 25–29)", "findings": 0}
+{"id": "741.51 Arts. 122–130", "title": "Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV) (Arts. 122–130)", "findings": 1}
+{"id": "312.0 Arts. 260–262", "title": "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) (Arts. 260–262)", "findings": 8}
+{"id": "311.0 Arts. 350–354", "title": "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (Arts. 350–354)", "findings": 5}
+{"id": "361", "title": "Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI)", "findings": 10}
+{"id": "361.0", "title": "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)", "findings": 6}
+{"id": "361.4", "title": "Verordnung vom 15. Oktober 2008 über den Nationalen Polizeiindex (Polizeiindex-Verordnung)", "findings": 1}
+{"id": "361.2", "title": "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)", "findings": 4}
+{"id": "361.3", "title": "Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten", "findings": 5}
+{"id": "361.6", "title": "Verordnung vom 18. September 2026 über das Geschäfts- und Aktenverwaltungssystem von fedpol (GuAV)", "findings": 1}
+{"id": "935.62", "title": "Bundesgesetz vom 20. März 2009 über die Patentanwältinnen und Patentanwälte (Patentanwaltsgesetz, PAG)", "findings": 4}
+{"id": "935.621", "title": "Patentanwaltsverordnung vom 11. Mai 2011 (PAV)", "findings": 6}
+{"id": "142.201 Arts. 82–82g", "title": "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) (Arts. 82–82g)", "findings": 13}
+{"id": "142.20 Arts. 87–88a", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 87–88a)", "findings": 4}
+{"id": "142.201 Arts. 78–81", "title": "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) (Arts. 78–81)", "findings": 4}
+{"id": "142.20 Arts. 89–95a", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 89–95a)", "findings": 3}
+{"id": "142.20 Arts. 96–100b", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 96–100b)", "findings": 6}
+{"id": "142.201 Arts. 83–86", "title": "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) (Arts. 83–86)", "findings": 3}
+{"id": "142.20 Arts. 109k–109lquinquies", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 109k–109lquinquies)", "findings": 7}
+{"id": "142.20 Arts. 103–103g", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 103–103g)", "findings": 4}
+{"id": "142.206", "title": "Verordnung vom 10. November 2021 über das Einreise- und Ausreisesystem (EESV)", "findings": 5}
+{"id": "142.201 Arts. 87–89a", "title": "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) (Arts. 87–89a)", "findings": 10}
+{"id": "142.201 Arts. 90–92", "title": "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) (Arts. 90–92)", "findings": 3}
+{"id": "142.20 Arts. 101–102e", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 101–102e)", "findings": 6}
+{"id": "142.201 Arts. 1–8", "title": "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) (Arts. 1–8)", "findings": 9}
+{"id": "142.201 Arts. 9–18", "title": "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) (Arts. 9–18)", "findings": 7}
+{"id": "142.201 Arts. 18a–22a", "title": "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) (Arts. 18a–22a)", "findings": 6}
+{"id": "732.2", "title": "Bundesgesetz vom 22. Juni 2007 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIG)", "findings": 1}
+{"id": "732.21", "title": "Verordnung vom 12. November 2008 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIV)", "findings": 2}
+{"id": "732.221", "title": "Personalreglement vom 17. Oktober 2008 des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI-Personalreglement)", "findings": 17}
+{"id": "941.27", "title": "Bundesgesetz vom 17. Juni 2011 über das Eidgenössische Institut für Metrologie (EIMG)", "findings": 1}
+{"id": "941.273", "title": "Verordnung des METAS vom 24. Oktober 2012 über sein Personal (PV-METAS)", "findings": 19}
+{"id": "956.121", "title": "Verordnung der FINMA vom 11. August 2008 über ihr Personal (FINMA-Personalverordnung)", "findings": 17}
+{"id": "172.220.115", "title": "Reglement der Kassenkommission PUBLICA vom 6. November 2009 für das Personal der Pensionskasse des Bundes PUBLICA (PUBLICA-Personalreglement)", "findings": 20}
+{"id": "413.12", "title": "Verordnung vom 7. Dezember 1998 über die schweizerische Maturitätsprüfung", "findings": 6}
+{"id": "413.14", "title": "Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen", "findings": 3}
+{"id": "413.16 (expired 31 December 2022)", "title": "Verordnung vom 18. März 2022 über die kantonalen gymnasialen Maturitätsprüfungen 2022 im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung gymnasiale Maturitätsprüfungen 2022) ((expired 31 December 2022))", "findings": 0}
+{"id": "413.17 (expired 31 December 2022)", "title": "Verordnung vom 18. März 2022 über die schweizerische Maturitätsprüfung 2022 im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung schweizerische Maturitätsprüfung 2022) ((expired 31 December 2022))", "findings": 0}
+{"id": "413.11", "title": "Verordnung vom 28. Juni 2023 über die Anerkennung von gymnasialen Maturitätszeugnissen (Maturitätsanerkennungsverordnung, MAV)", "findings": 5}
+{"id": "413.18", "title": "Verwaltungsvereinbarung vom 28. Juni 2023 zwischen dem Schweizerischen Bundesrat und der Konferenz der kantonalen Erziehungsdirektorinnen und -direktoren über die Zusammenarbeit im Bereich der gymnasialen Maturität", "findings": 2}
+{"id": "414.131.55", "title": "Verordnung vom 22. Oktober 2024 über die Zulassungsbeschränkung an der Eidgenössischen Technischen Hochschule Lausanne", "findings": 4}
+{"id": "414.131.53 Arts. 8–23", "title": "Verordnung der Schulleitung der ETHL vom 14. Oktober 2025 über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne (Zulassungsverordnung ETHL) (Arts. 8–23)", "findings": 5}
+{"id": "414.135.1", "title": "Verordnung der ETH Zürich vom 22. Mai 2012 über Lerneinheiten und Leistungskontrollen an der ETH Zürich (Leistungskontrollenverordnung ETH Zürich)", "findings": 3}
+{"id": "414.132.2", "title": "Verordnung der ETH Lausanne vom 30. Juni 2015 über die Kontrolle des Bachelor- und des Masterstudiums (Studienkontrollverordnung ETHL)", "findings": 3}
+{"id": "414.132.3", "title": "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)", "findings": 2}
+{"id": "414.131.52 Arts. 1–21", "title": "Verordnung der ETH Zürich vom 30. November 2010 über die Zulassung zu den Studien an der ETH Zürich (Zulassungsverordnung ETH Zürich) (Arts. 1–21)", "findings": 3}
+{"id": "414.131.52 Arts. 22–30", "title": "Verordnung der ETH Zürich vom 30. November 2010 über die Zulassung zu den Studien an der ETH Zürich (Zulassungsverordnung ETH Zürich) (Arts. 22–30)", "findings": 4}
+{"id": "414.131.52 Arts. 31–49", "title": "Verordnung der ETH Zürich vom 30. November 2010 über die Zulassung zu den Studien an der ETH Zürich (Zulassungsverordnung ETH Zürich) (Arts. 31–49)", "findings": 3}
+{"id": "414.131.1", "title": "Verordnung vom 6. September 2017 über die Militärakademie an der ETH Zürich und über die Ausbildung der Berufsoffiziere (VMILAK)", "findings": 2}
+{"id": "171.21", "title": "Bundesgesetz vom 18. März 1988 über Bezüge und Infrastruktur der Mitglieder der eidgenössischen Räte und über die Beiträge an die Fraktionen (Parlamentsressourcengesetz, PRG)", "findings": 10}
+{"id": "171.211", "title": "Verordnung der Bundesversammlung vom 18. März 1988 zum Parlamentsressourcengesetz (VPRG)", "findings": 14}
+{"id": "171.115 Arts. 24–38", "title": "Verordnung der Bundesversammlung vom 3. Oktober 2003 zum Parlamentsgesetz und über die Parlamentsverwaltung (Parlamentsverwaltungsverordnung, ParlVV) (Arts. 24–38)", "findings": 4}
+{"id": "171.10 Arts. 132–140a", "title": "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) (Arts. 132–140a)", "findings": 1}
+{"id": "171.10 Art. 141", "title": "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) (Art. 141)", "findings": 2}
+{"id": "171.10 Arts. 89–94a", "title": "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) (Arts. 89–94a)", "findings": 1}
+{"id": "171.10 Arts. 44–49", "title": "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) (Arts. 44–49)", "findings": 1}
+{"id": "171.10 Arts. 55–59", "title": "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) (Arts. 55–59)", "findings": 1}
+{"id": "171.10 Arts. 4–13", "title": "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) (Arts. 4–13)", "findings": 2}
+{"id": "171.10 Arts. 14–15", "title": "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) (Arts. 14–15)", "findings": 1}
+{"id": "171.10 Arts. 16–21a", "title": "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) (Arts. 16–21a)", "findings": 4}
+{"id": "173.110.210.2", "title": "Reglement vom 31. März 2006 über die Verwaltungsgebühren des Bundesgerichts", "findings": 4}
+{"id": "173.320.3", "title": "Reglement vom 21. Februar 2008 über die Verwaltungsgebühren des Bundesverwaltungsgerichts (GebR-BVGer)", "findings": 4}
+{"id": "172.058.41", "title": "Verordnung vom 20. Mai 1992 über die Zuteilung von Parkplätzen in der Bundesverwaltung", "findings": 4}
+{"id": "172.010.21 Arts. 1–6", "title": "Verordnung vom 5. Dezember 2008 über das Immobilienmanagement und die Logistik des Bundes (VILB) (Arts. 1–6)", "findings": 1}
+{"id": "935.12", "title": "Bundesgesetz vom 20. Juni 2003 über die Förderung der Beherbergungswirtschaft", "findings": 1}
+{"id": "935.121", "title": "Verordnung vom 18. Februar 2015 über die Förderung der Beherbergungswirtschaft", "findings": 1}
+{"id": "414.20 Arts. 54–58", "title": "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) (Arts. 54–58)", "findings": 1}
+{"id": "414.201.1", "title": "Verordnung des WBF vom 23. November 2016 über die Bauinvestitions- und Baunutzungsbeiträge für Hochschulbauten (Hochschulbauten-Beitrags-Verordnung, HSBBV)", "findings": 2}
+{"id": "831.201.7", "title": "Verordnung des BSV vom 9. Juni 2008 über Pilotversuche nach dem Bundesgesetz über die Invalidenversicherung", "findings": 1}
+{"id": "414.20 Arts. 19–22", "title": "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) (Arts. 19–22)", "findings": 2}
+{"id": "414.20 Arts. 23–26", "title": "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) (Arts. 23–26)", "findings": 1}
+{"id": "414.20 Arts. 27–35", "title": "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) (Arts. 27–35)", "findings": 1}
+{"id": "414.20 Arts. 49–53", "title": "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) (Arts. 49–53)", "findings": 1}
+{"id": "414.20 Arts. 59–61", "title": "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) (Arts. 59–61)", "findings": 2}
+{"id": "414.20 Art. 70", "title": "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) (Art. 70)", "findings": 1}
+{"id": "414.201 Arts. 7–11", "title": "Verordnung vom 23. November 2016 zum Hochschulförderungs- und -koordinationsgesetz (V-HFKG) (Arts. 7–11)", "findings": 3}
+{"id": "414.201 Arts. 55–56", "title": "Verordnung vom 23. November 2016 zum Hochschulförderungs- und -koordinationsgesetz (V-HFKG) (Arts. 55–56)", "findings": 4}
+{"id": "812.121 Arts. 1–3", "title": "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) (Arts. 1–3)", "findings": 2}
+{"id": "812.121 Arts. 3e–3l", "title": "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) (Arts. 3e–3l)", "findings": 4}
+{"id": "812.121 Arts. 4–8", "title": "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) (Arts. 4–8)", "findings": 2}
+{"id": "812.121 Art. 8b", "title": "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) (Art. 8b)", "findings": 1}
+{"id": "812.121 Arts. 9–18", "title": "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) (Arts. 9–18)", "findings": 2}
+{"id": "812.121 Arts. 18a–18f", "title": "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) (Arts. 18a–18f)", "findings": 3}
+{"id": "812.121 Arts. 20–28b", "title": "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) (Arts. 20–28b)", "findings": 1}
+{"id": "812.121 Arts. 29–37", "title": "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) (Arts. 29–37)", "findings": 2}
+{"id": "812.121.6 Arts. 1–9", "title": "Verordnung vom 25. Mai 2011 über Betäubungsmittelsucht und andere suchtbedingte Störungen (Betäubungsmittelsuchtverordnung, BetmSV) (Arts. 1–9)", "findings": 2}
+{"id": "812.121.6 Arts. 10–13", "title": "Verordnung vom 25. Mai 2011 über Betäubungsmittelsucht und andere suchtbedingte Störungen (Betäubungsmittelsuchtverordnung, BetmSV) (Arts. 10–13)", "findings": 7}
+{"id": "812.121.6 Arts. 14–27", "title": "Verordnung vom 25. Mai 2011 über Betäubungsmittelsucht und andere suchtbedingte Störungen (Betäubungsmittelsuchtverordnung, BetmSV) (Arts. 14–27)", "findings": 4}
+{"id": "812.121.6 Arts. 28–48", "title": "Verordnung vom 25. Mai 2011 über Betäubungsmittelsucht und andere suchtbedingte Störungen (Betäubungsmittelsuchtverordnung, BetmSV) (Arts. 28–48)", "findings": 4}
+{"id": "812.121.5 Arts. 1–12", "title": "Verordnung vom 31. März 2021 über Pilotversuche nach dem Betäubungsmittelgesetz (BetmPV) (Arts. 1–12)", "findings": 2}
+{"id": "812.121.5 Arts. 17–35", "title": "Verordnung vom 31. März 2021 über Pilotversuche nach dem Betäubungsmittelgesetz (BetmPV) (Arts. 17–35)", "findings": 2}
+{"id": "812.121.1 Arts. 41–43", "title": "Verordnung vom 25. Mai 2011 über die Betäubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV) (Arts. 41–43)", "findings": 3}
+{"id": "812.121.1 Arts. 44–52", "title": "Verordnung vom 25. Mai 2011 über die Betäubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV) (Arts. 44–52)", "findings": 2}
+{"id": "812.121.1 Arts. 65a–65f", "title": "Verordnung vom 25. Mai 2011 über die Betäubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV) (Arts. 65a–65f)", "findings": 2}
+{"id": "812.121.1 Arts. 79a–79b", "title": "Verordnung vom 25. Mai 2011 über die Betäubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV) (Arts. 79a–79b)", "findings": 1}
+{"id": "812.215.4 Arts. 1–15", "title": "Verordnung vom 4. Mai 2018 des Schweizerischen Heilmittelinstituts über sein Personal (Swissmedic-Personalverordnung) (Arts. 1–15)", "findings": 12}
+{"id": "812.215.4 Arts. 16–31", "title": "Verordnung vom 4. Mai 2018 des Schweizerischen Heilmittelinstituts über sein Personal (Swissmedic-Personalverordnung) (Arts. 16–31)", "findings": 8}
+{"id": "812.215.4 Arts. 32–52", "title": "Verordnung vom 4. Mai 2018 des Schweizerischen Heilmittelinstituts über sein Personal (Swissmedic-Personalverordnung) (Arts. 32–52)", "findings": 5}
+{"id": "812.21 Arts. 33a–41", "title": "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) (Arts. 33a–41)", "findings": 2}
+{"id": "812.212.1 Arts. 28–38", "title": "Verordnung vom 14. November 2018 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung; AMBV) (Arts. 28–38)", "findings": 5}
+{"id": "812.212.5 Arts. 20–22", "title": "Verordnung vom 17. Oktober 2001 über die Arzneimittelwerbung (Arzneimittel-Werbeverordnung, AWV) (Arts. 20–22)", "findings": 2}
+{"id": "812.21 Art. 4", "title": "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) (Art. 4)", "findings": 1}
+{"id": "812.21 Arts. 9–16c", "title": "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) (Arts. 9–16c)", "findings": 9}
+{"id": "812.21 Arts. 53–54b", "title": "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) (Arts. 53–54b)", "findings": 1}
+{"id": "812.21 Arts. 67–67b", "title": "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) (Arts. 67–67b)", "findings": 2}
+{"id": "812.212.1 Arts. 52–55", "title": "Verordnung vom 14. November 2018 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung; AMBV) (Arts. 52–55)", "findings": 1}
+{"id": "812.212.21 Arts. 5–16", "title": "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM) (Arts. 5–16)", "findings": 5}
+{"id": "812.212.21 Arts. 26–30", "title": "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM) (Arts. 26–30)", "findings": 3}
+{"id": "812.212.21 Arts. 45–50", "title": "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM) (Arts. 45–50)", "findings": 2}
+{"id": "812.212.21 Arts. 67–73", "title": "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM) (Arts. 67–73)", "findings": 1}
+{"id": "812.212.21 Art. 84", "title": "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM) (Art. 84)", "findings": 1}
+{"id": "812.212.23 Arts. 4–7", "title": "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) (Arts. 4–7)", "findings": 1}
+{"id": "812.212.23 Art. 17b", "title": "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) (Art. 17b)", "findings": 1}
+{"id": "812.212.23 Arts. 18–23", "title": "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) (Arts. 18–23)", "findings": 1}
+{"id": "812.212.23 Arts. 24–27a", "title": "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) (Arts. 24–27a)", "findings": 2}
+{"id": "812.212.23 Arts. 28–29", "title": "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) (Arts. 28–29)", "findings": 1}
+{"id": "232.14 Art. 13", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Art. 13)", "findings": 1}
+{"id": "232.14 Arts. 36–40e", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Arts. 36–40e)", "findings": 3}
+{"id": "232.14 Arts. 48a–51", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Arts. 48a–51)", "findings": 2}
+{"id": "232.14 Arts. 81–82", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Arts. 81–82)", "findings": 1}
+{"id": "232.14 Arts. 121–123", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Arts. 121–123)", "findings": 2}
+{"id": "232.14 Arts. 131–140", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Arts. 131–140)", "findings": 3}
+{"id": "232.14 Arts. 140n–140s", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Arts. 140n–140s)", "findings": 1}
+{"id": "232.14 Arts. 140t–140y", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Arts. 140t–140y)", "findings": 1}
+{"id": "232.14 Art. 149", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Art. 149)", "findings": 0}
+{"id": "232.141 Arts. 1–6", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 1–6)", "findings": 2}
+{"id": "232.141 Arts. 37–45a", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 37–45a)", "findings": 2}
+{"id": "232.141 Arts. 46–50", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 46–50)", "findings": 3}
+{"id": "232.141 Art. 54", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Art. 54)", "findings": 1}
+{"id": "232.141 Art. 75", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Art. 75)", "findings": 1}
+{"id": "232.141 Arts. 117–118", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 117–118)", "findings": 2}
+{"id": "232.141 Arts. 119–127", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 119–127)", "findings": 5}
+{"id": "232.141 Arts. 127a–127m", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 127a–127m)", "findings": 1}
+{"id": "232.141 Arts. 127n–127t", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 127n–127t)", "findings": 1}
+{"id": "232.141 Arts. 127u–127zquinquies", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 127u–127zquinquies)", "findings": 1}
+{"id": "232.141 Arts. 127zsexies–127zocties", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 127zsexies–127zocties)", "findings": 0}
+{"id": "451 Arts. 23n–23q", "title": "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) (Arts. 23n–23q)", "findings": 2}
+{"id": "451 Art. 24a", "title": "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) (Art. 24a)", "findings": 1}
+{"id": "451 Art. 25d", "title": "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) (Art. 25d)", "findings": 1}
+{"id": "451.61", "title": "Verordnung vom 11. Dezember 2015 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile (Nagoya-Verordnung, NagV)", "findings": 3}
+{"id": "231.1 Arts. 9–18", "title": "Bundesgesetz vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz, URG) (Arts. 9–18)", "findings": 2}
+{"id": "231.1 Arts. 55–59", "title": "Bundesgesetz vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz, URG) (Arts. 55–59)", "findings": 0}
+{"id": "231.11 Arts. 1–8", "title": "Verordnung vom 26. April 1993 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsverordnung, URV) (Arts. 1–8)", "findings": 1}
+{"id": "232.14 Arts. 14–21", "title": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) (Arts. 14–21)", "findings": 1}
+{"id": "232.141 Art. 24", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Art. 24)", "findings": 1}
+{"id": "232.141 Arts. 73–74", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 73–74)", "findings": 1}
+{"id": "232.141 Arts. 76–78", "title": "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) (Arts. 76–78)", "findings": 1}
+{"id": "232.11 Arts. 7–9", "title": "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG) (Arts. 7–9)", "findings": 0}
+{"id": "232.11 Arts. 17–20", "title": "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG) (Arts. 17–20)", "findings": 1}
+{"id": "232.11 Art. 42", "title": "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG) (Art. 42)", "findings": 1}
+{"id": "232.111 Arts. 1–3", "title": "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV) (Arts. 1–3)", "findings": 2}
+{"id": "232.111 Arts. 8–16", "title": "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV) (Arts. 8–16)", "findings": 2}
+{"id": "232.111 Arts. 20–24", "title": "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV) (Arts. 20–24)", "findings": 1}
+{"id": "232.111 Arts. 24a–24e", "title": "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV) (Arts. 24a–24e)", "findings": 1}
+{"id": "232.111 Art. 25", "title": "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV) (Art. 25)", "findings": 0}
+{"id": "232.111 Art. 28", "title": "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV) (Art. 28)", "findings": 1}
+{"id": "232.111 Art. 47", "title": "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV) (Art. 47)", "findings": 1}
+{"id": "232.111 Art. 52p", "title": "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV) (Art. 52p)", "findings": 1}
+{"id": "232.12 Arts. 18–23", "title": "Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG) (Arts. 18–23)", "findings": 1}
+{"id": "232.121 Arts. 1–3", "title": "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV) (Arts. 1–3)", "findings": 1}
+{"id": "232.121 Arts. 8–17", "title": "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV) (Arts. 8–17)", "findings": 2}
+{"id": "232.121 Art. 20", "title": "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV) (Art. 20)", "findings": 0}
+{"id": "232.121 Art. 27", "title": "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV) (Art. 27)", "findings": 1}
+{"id": "232.16 Arts. 1–5", "title": "Bundesgesetz vom 20. März 1975 über den Schutz von Pflanzenzüchtungen (Sortenschutzgesetz) (Arts. 1–5)", "findings": 1}
+{"id": "232.161", "title": "Verordnung vom 25. Juni 2008 über den Schutz von Pflanzenzüchtungen (Sortenschutzverordnung)", "findings": 2}
+{"id": "232.11 Arts. 1–6", "title": "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG) (Arts. 1–6)", "findings": 0}
+{"id": "784.10 Arts. 1–3", "title": "Fernmeldegesetz vom 30. April 1997 (FMG) (Arts. 1–3)", "findings": 1}
+{"id": "784.104 Arts. 25–34", "title": "Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV) (Arts. 25–34)", "findings": 4}
+{"id": "784.101.1 Arts. 14a–22a", "title": "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) (Arts. 14a–22a)", "findings": 5}
+{"id": "784.101.1 Arts. 27–33", "title": "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) (Arts. 27–33)", "findings": 3}
+{"id": "784.101.1 Arts. 35–41", "title": "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) (Arts. 35–41)", "findings": 3}
+{"id": "784.101.1 Arts. 42–50", "title": "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) (Arts. 42–50)", "findings": 1}
+{"id": "784.101.1 Art. 84", "title": "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) (Art. 84)", "findings": 2}
+{"id": "784.101.1 Arts. 89–89b", "title": "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) (Arts. 89–89b)", "findings": 2}
+{"id": "784.101.1 Arts. 94a–94b", "title": "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) (Arts. 94a–94b)", "findings": 1}
+{"id": "784.101.1 Arts. 96h–96j", "title": "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) (Arts. 96h–96j)", "findings": 1}
+{"id": "784.101.1 Arts. 108d–108e", "title": "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) (Arts. 108d–108e)", "findings": 2}
+{"id": "220 Arts. 964j–964l", "title": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) (Arts. 964j–964l)", "findings": 2}
+{"id": "221.433", "title": "Verordnung vom 3. Dezember 2021 über Sorgfaltspflichten und Transparenz bezüglich Mineralien und Metallen aus Konfliktgebieten und Kinderarbeit (VSoTr)", "findings": 5}
+{"id": "220 Arts. 957–958f", "title": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) (Arts. 957–958f)", "findings": 1}
+{"id": "220 Arts. 964a–964i", "title": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) (Arts. 964a–964i)", "findings": 1}
+{"id": "742.141.2", "title": "Verordnung vom 4. November 2009 über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich (STEBV)", "findings": 14}
+{"id": "742.141.21 Arts. 1–10", "title": "Verordnung des UVEK vom 27. November 2009 über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen (VTE) (Arts. 1–10)", "findings": 1}
+{"id": "742.141.21 Arts. 11–21", "title": "Verordnung des UVEK vom 27. November 2009 über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen (VTE) (Arts. 11–21)", "findings": 10}
+{"id": "742.141.21 Arts. 22–32", "title": "Verordnung des UVEK vom 27. November 2009 über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen (VTE) (Arts. 22–32)", "findings": 0}
+{"id": "742.141.21 Arts. 33–43", "title": "Verordnung des UVEK vom 27. November 2009 über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen (VTE) (Arts. 33–43)", "findings": 6}
+{"id": "742.141.21 Arts. 44–55", "title": "Verordnung des UVEK vom 27. November 2009 über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen (VTE) (Arts. 44–55)", "findings": 3}
+{"id": "742.141.21 Arts. 56–73", "title": "Verordnung des UVEK vom 27. November 2009 über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen (VTE) (Arts. 56–73)", "findings": 2}
+{"id": "742.141.22 Arts. 1–14", "title": "Verordnung des UVEK vom 18. Dezember 2013 über die Zulassung zu sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich (ZSTEBV) (Arts. 1–14)", "findings": 8}
+{"id": "742.141.22 Arts. 15–27", "title": "Verordnung des UVEK vom 18. Dezember 2013 über die Zulassung zu sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich (ZSTEBV) (Arts. 15–27)", "findings": 5}
+{"id": "742.141.22 Arts. 28–38", "title": "Verordnung des UVEK vom 18. Dezember 2013 über die Zulassung zu sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich (ZSTEBV) (Arts. 28–38)", "findings": 3}
+{"id": "512.271", "title": "Verordnung vom 18. März 2022 über den militärischen Flugdienst (Militärflugdienstverordnung, MFV)", "findings": 9}
+{"id": "512.271.5", "title": "Verordnung des VBS vom 21. November 2018 über das Fliegerärztliche Institut (VFAI)", "findings": 2}
+{"id": "512.271.1 Arts. 1–15", "title": "Verordnung des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes (VAmFD) (Arts. 1–15)", "findings": 5}
+{"id": "512.271.1 Arts. 16–30", "title": "Verordnung des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes (VAmFD) (Arts. 16–30)", "findings": 8}
+{"id": "512.271.1 Arts. 31–54", "title": "Verordnung des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes (VAmFD) (Arts. 31–54)", "findings": 6}
+{"id": "748.03", "title": "Verordnung vom 31. Oktober 2018 über die Finanzhilfen für Ausbildungen im Bereich der Luftfahrt (VFAL)", "findings": 2}
+{"id": "748.0 Art. 103a", "title": "Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) (Art. 103a)", "findings": 0}
+{"id": "748.01 Arts. 28–28a", "title": "Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) (Arts. 28–28a)", "findings": 0}
+{"id": "748.222.3", "title": "Verordnung des UVEK vom 2. November 2016 über die Ausweise für bestimmte Personalkategorien der Flugsicherungsdienste (VAPF)", "findings": 2}
+{"id": "748.222.5", "title": "Verordnung des UVEK vom 18. Dezember 1975 über den fliegerärztlichen Dienst der Zivilluftfahrt (VFD)", "findings": 6}
+{"id": "748.0 Arts. 8–12", "title": "Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) (Arts. 8–12)", "findings": 3}
+{"id": "748.132.1 Arts. 1–6", "title": "Verordnung vom 18. Dezember 1995 über den Flugsicherungsdienst (VFSD) (Arts. 1–6)", "findings": 2}
+{"id": "748.222.1 Arts. 1–13", "title": "Verordnung des UVEK vom 14. Januar 2021 über die nicht europaweit geregelten Ausweise und Berechtigungen des Flugpersonals (VABFP) (Arts. 1–13)", "findings": 3}
+{"id": "748.222.1 Arts. 14–24", "title": "Verordnung des UVEK vom 14. Januar 2021 über die nicht europaweit geregelten Ausweise und Berechtigungen des Flugpersonals (VABFP) (Arts. 14–24)", "findings": 1}
+{"id": "748.222.1 Arts. 25–42", "title": "Verordnung des UVEK vom 14. Januar 2021 über die nicht europaweit geregelten Ausweise und Berechtigungen des Flugpersonals (VABFP) (Arts. 25–42)", "findings": 2}
+{"id": "748.222.1 Arts. 43–46", "title": "Verordnung des UVEK vom 14. Januar 2021 über die nicht europaweit geregelten Ausweise und Berechtigungen des Flugpersonals (VABFP) (Arts. 43–46)", "findings": 1}
+{"id": "748.222.1 Arts. 56–59", "title": "Verordnung des UVEK vom 14. Januar 2021 über die nicht europaweit geregelten Ausweise und Berechtigungen des Flugpersonals (VABFP) (Arts. 56–59)", "findings": 2}
+{"id": "748.222.1 Art. 68", "title": "Verordnung des UVEK vom 14. Januar 2021 über die nicht europaweit geregelten Ausweise und Berechtigungen des Flugpersonals (VABFP) (Art. 68)", "findings": 1}
+{"id": "748.941 Arts. 7–10", "title": "Verordnung des UVEK vom 24. November 2022 über Luftfahrzeuge besonderer Kategorien (VLK) (Arts. 7–10)", "findings": 2}
+{"id": "748.941 Arts. 22–26", "title": "Verordnung des UVEK vom 24. November 2022 über Luftfahrzeuge besonderer Kategorien (VLK) (Arts. 22–26)", "findings": 1}
+{"id": "748.941 Arts. 30–34", "title": "Verordnung des UVEK vom 24. November 2022 über Luftfahrzeuge besonderer Kategorien (VLK) (Arts. 30–34)", "findings": 1}
+{"id": "748.222.0", "title": "Verordnung des UVEK vom 18. Dezember 2020 über die europaweit geregelten Ausweise und Berechtigungen für Flugpersonal (VEAF)", "findings": 3}
+{"id": "172.220.111.310.2 Arts. 1–15", "title": "Verordnung des VBS vom 26. November 2024 über das militärische Personal (V Mil Pers) (Arts. 1–15)", "findings": 6}
+{"id": "172.220.111.310.2 Arts. 16–24", "title": "Verordnung des VBS vom 26. November 2024 über das militärische Personal (V Mil Pers) (Arts. 16–24)", "findings": 5}
+{"id": "172.220.111.310.2 Arts. 25–33", "title": "Verordnung des VBS vom 26. November 2024 über das militärische Personal (V Mil Pers) (Arts. 25–33)", "findings": 3}
+{"id": "172.220.111.310.2 Arts. 34–49", "title": "Verordnung des VBS vom 26. November 2024 über das militärische Personal (V Mil Pers) (Arts. 34–49)", "findings": 2}
+{"id": "512.413", "title": "Verordnung des VBS vom 7. Dezember 2015 über die Ausbildung der Berufsunteroffiziere der Armee (VABUA)", "findings": 1}
+{"id": "512.15", "title": "Verordnung vom 26. November 2003 über die vordienstliche Ausbildung (VAusb)", "findings": 2}
+{"id": "512.151", "title": "Verordnung des VBS vom 28. November 2003 über die vordienstliche Ausbildung (VAusb-VBS)", "findings": 0}
+{"id": "172.220.111.35", "title": "Verordnung vom 20. Februar 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien (VPABP)", "findings": 11}
+{"id": "512.31 Arts. 1–17", "title": "Verordnung vom 5. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung) (Arts. 1–17)", "findings": 10}
+{"id": "512.31 Arts. 18–36", "title": "Verordnung vom 5. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung) (Arts. 18–36)", "findings": 2}
+{"id": "512.31 Arts. 37–58", "title": "Verordnung vom 5. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung) (Arts. 37–58)", "findings": 2}
+{"id": "512.311 Arts. 1–16", "title": "Verordnung des VBS vom 11. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung des VBS) (Arts. 1–16)", "findings": 6}
+{"id": "512.311 Arts. 17–32", "title": "Verordnung des VBS vom 11. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung des VBS) (Arts. 17–32)", "findings": 4}
+{"id": "512.311 Arts. 33–52", "title": "Verordnung des VBS vom 11. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung des VBS) (Arts. 33–52)", "findings": 5}
+{"id": "512.311 Arts. 53–80", "title": "Verordnung des VBS vom 11. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung des VBS) (Arts. 53–80)", "findings": 1}
+{"id": "512.312", "title": "Verordnung des VBS vom 11. Dezember 2003 über die Schiesskurse (Schiesskursverordnung)", "findings": 2}
+{"id": "512.38", "title": "Verordnung vom 29. Oktober 2003 über den Militärsport", "findings": 5}
+{"id": "512.30", "title": "Verordnung vom 26. November 2003 über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden (VATV)", "findings": 5}
+{"id": "512.43", "title": "Verordnung vom 22. November 2017 über die Ausbildungsgutschrift für Milizkader der Armee (VAK)", "findings": 5}
+{"id": "822.11 Arts. 37–58", "title": "Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) (Arts. 37–58)", "findings": 1}
+{"id": "822.11 Arts. 59–74", "title": "Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) (Arts. 59–74)", "findings": 3}
+{"id": "832.321 Arts. 11–16", "title": "Verordnung vom 25. August 1999 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV) (Arts. 11–16)", "findings": 5}
+{"id": "810.122.2", "title": "Verordnung vom 14. Februar 2007 über die Erstellung von DNA-Profilen im Zivil- und im Verwaltungsbereich (VDZV)", "findings": 4}
+{"id": "832.20 Arts. 42–51", "title": "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) (Arts. 42–51)", "findings": 4}
+{"id": "832.202 Arts. 53–67", "title": "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV) (Arts. 53–67)", "findings": 7}
+{"id": "832.20 Arts. 53–67b", "title": "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) (Arts. 53–67b)", "findings": 10}
+{"id": "832.207", "title": "Reglement vom 10. Juni 2016 über die Organisation der Schweizerischen Unfallversicherungsanstalt (Organisationsreglement Suva)", "findings": 3}
+{"id": "832.20 Arts. 68–80", "title": "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) (Arts. 68–80)", "findings": 4}
+{"id": "832.20 Arts. 81–88", "title": "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) (Arts. 81–88)", "findings": 3}
+{"id": "832.20 Arts. 89–95", "title": "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) (Arts. 89–95)", "findings": 5}
+{"id": "832.20 Arts. 96–115a", "title": "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) (Arts. 96–115a)", "findings": 5}
+{"id": "832.202 Arts. 68–98", "title": "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV) (Arts. 68–98)", "findings": 2}
+{"id": "832.202 Arts. 99–113", "title": "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV) (Arts. 99–113)", "findings": 4}
+{"id": "832.202 Arts. 114–126", "title": "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV) (Arts. 114–126)", "findings": 8}
+{"id": "832.208", "title": "Verordnung vom 6. Juli 1983 über die Festsetzung der Prämienzuschläge für die Unfallverhütung", "findings": 0}
+{"id": "832.30 Arts. 70–89", "title": "Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV) (Arts. 70–89)", "findings": 12}
+{"id": "172.081", "title": "Verordnung vom 14. November 2012 über die Sprachdienste der Bundesverwaltung (Sprachdiensteverordnung, SpDV)", "findings": 5}
+{"id": "173.110.131 Arts. 18–26", "title": "Reglement vom 20. November 2006 für das Bundesgericht (BGerR) (Arts. 18–26)", "findings": 2}
+{"id": "170.512", "title": "Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)", "findings": 6}
+{"id": "170.512.1 Arts. 1–16", "title": "Verordnung vom 7. Oktober 2015 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsverordnung, PublV) (Arts. 1–16)", "findings": 1}
+{"id": "170.512.1 Arts. 17–33a", "title": "Verordnung vom 7. Oktober 2015 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsverordnung, PublV) (Arts. 17–33a)", "findings": 3}
+{"id": "170.512.1 Arts. 34–54", "title": "Verordnung vom 7. Oktober 2015 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsverordnung, PublV) (Arts. 34–54)", "findings": 3}
+{"id": "172.061", "title": "Bundesgesetz vom 18. März 2005 über das Vernehmlassungsverfahren (Vernehmlassungsgesetz, VlG)", "findings": 3}
+{"id": "172.061.1", "title": "Verordnung vom 17. August 2005 über das Vernehmlassungsverfahren (Vernehmlassungsverordnung, VlV)", "findings": 3}
+{"id": "173.41 Arts. 1–15", "title": "Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG) (Arts. 1–15)", "findings": 6}
+{"id": "173.41 Arts. 16–25", "title": "Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG) (Arts. 16–25)", "findings": 0}
+{"id": "173.41 Arts. 26–42", "title": "Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG) (Arts. 26–42)", "findings": 5}
+{"id": "822.111 Arts. 75–94", "title": "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1) (Arts. 75–94)", "findings": 3}
+{"id": "783.1", "title": "Bundesgesetz vom 17. Dezember 2010 über die Organisation der Schweizerischen Post (Postorganisationsgesetz, POG)", "findings": 1}
+{"id": "150.1", "title": "Bundesgesetz vom 20. März 2009 über die Kommission zur Verhütung von Folter", "findings": 2}
+{"id": "642.14 Arts. 39–46", "title": "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) (Arts. 39–46)", "findings": 2}
+{"id": "173.71 Arts. 1–6", "title": "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG) (Arts. 1–6)", "findings": 3}
+{"id": "173.71 Arts. 32–51", "title": "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG) (Arts. 32–51)", "findings": 5}
+{"id": "173.71 Arts. 52–62a", "title": "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG) (Arts. 52–62a)", "findings": 1}
+{"id": "642.11 Arts. 102–108", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 102–108)", "findings": 3}
+{"id": "642.11 Arts. 109–112a", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 109–112a)", "findings": 1}
+{"id": "642.11 Arts. 113–121", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 113–121)", "findings": 8}
+{"id": "173.71 Arts. 7–22", "title": "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG) (Arts. 7–22)", "findings": 3}
+{"id": "173.71 Arts. 23–31", "title": "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG) (Arts. 23–31)", "findings": 2}
+{"id": "172.056.15 Arts. 31–45", "title": "Verordnung vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB) (Arts. 31–45)", "findings": 1}
+{"id": "173.71 Arts. 63–79", "title": "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG) (Arts. 63–79)", "findings": 1}
+{"id": "420.1 Arts. 1–8", "title": "Bundesgesetz vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG) (Arts. 1–8)", "findings": 2}
+{"id": "420.1 Arts. 9–18", "title": "Bundesgesetz vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG) (Arts. 9–18)", "findings": 2}
+{"id": "420.231 Arts. 47–49", "title": "Verordnung des Verwaltungsrats der Innosuisse vom 4. Juli 2022 über ihre Fördermassnahmen (Beitragsverordnung Innosuisse) (Arts. 47–49)", "findings": 1}
+{"id": "642.11 Arts. 122–135", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 122–135)", "findings": 3}
+{"id": "642.11 Arts. 136–139", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 136–139)", "findings": 2}
+{"id": "642.11 Arts. 140–150", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 140–150)", "findings": 1}
+{"id": "642.11 Arts. 151–159", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 151–159)", "findings": 4}
+{"id": "642.14 Arts. 47–54", "title": "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) (Arts. 47–54)", "findings": 2}
+{"id": "642.14 Arts. 55–57", "title": "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) (Arts. 55–57)", "findings": 1}
+{"id": "642.11 Arts. 174–185", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 174–185)", "findings": 2}
+{"id": "414.205.3 Arts. 1–13", "title": "Verordnung des Hochschulrates vom 28. Mai 2015 für die Akkreditierung im Hochschulbereich (Akkreditierungsverordnung HFKG) (Arts. 1–13)", "findings": 4}
+{"id": "414.205.3 Arts. 14–25", "title": "Verordnung des Hochschulrates vom 28. Mai 2015 für die Akkreditierung im Hochschulbereich (Akkreditierungsverordnung HFKG) (Arts. 14–25)", "findings": 1}
+{"id": "414.110.37 Arts. 1–14", "title": "Verordnung des ETH-Rates vom 13. November 2003 über die Eidgenössischen Technischen Hochschulen Zürich und Lausanne (ETHZ-ETHL-Verordnung) (Arts. 1–14)", "findings": 2}
+{"id": "414.110.37 Arts. 15–27", "title": "Verordnung des ETH-Rates vom 13. November 2003 über die Eidgenössischen Technischen Hochschulen Zürich und Lausanne (ETHZ-ETHL-Verordnung) (Arts. 15–27)", "findings": 2}
+{"id": "414.110.373.1", "title": "Verordnung vom 2. Juni 2004 über die Habilitation an der Eidgenössischen Technischen Hochschule Zürich (Habilitationsverordnung ETH Zürich)", "findings": 3}
+{"id": "414.146", "title": "Verordnung vom 19. November 2003 betreffend die Überführung der Ruhegehaltsordnung der vor 1995 gewählten ETH-Professorinnen und -Professoren in die Pensionskasse des Bundes Publica", "findings": 3}
+{"id": "414.110.3", "title": "Verordnung vom 19. November 2003 über den Bereich der Eidgenössischen Technischen Hochschulen (Verordnung ETH-Bereich)", "findings": 3}
+{"id": "414.205.1", "title": "Verordnung des Hochschulrates vom 29. November 2019 über die Koordination der Lehre an den Schweizer Hochschulen", "findings": 3}
+{"id": "414.51", "title": "Bundesgesetz vom 25. September 2020 über die internationale Zusammenarbeit und Mobilität in der Bildung (BIZMB)", "findings": 2}
+{"id": "414.513 Arts. 1–16", "title": "Verordnung vom 23. Februar 2022 über die internationale Zusammenarbeit und Mobilität in der Bildung (VIZMB) (Arts. 1–16)", "findings": 2}
+{"id": "414.513 Arts. 17–24", "title": "Verordnung vom 23. Februar 2022 über die internationale Zusammenarbeit und Mobilität in der Bildung (VIZMB) (Arts. 17–24)", "findings": 3}
+{"id": "414.513 Arts. 25–37", "title": "Verordnung vom 23. Februar 2022 über die internationale Zusammenarbeit und Mobilität in der Bildung (VIZMB) (Arts. 25–37)", "findings": 1}
+{"id": "172.220.113 Arts. 42–49", "title": "Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH) (Arts. 42–49)", "findings": 4}
+{"id": "172.220.113 Arts. 50–55", "title": "Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH) (Arts. 50–55)", "findings": 9}
+{"id": "172.220.113 Arts. 56–66", "title": "Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH) (Arts. 56–66)", "findings": 1}
+{"id": "172.220.113 Arts. 16–22b", "title": "Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH) (Arts. 16–22b)", "findings": 7}
+{"id": "172.220.113 Arts. 23–36c", "title": "Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH) (Arts. 23–36c)", "findings": 3}
+{"id": "221.411 Arts. 90–97", "title": "Handelsregisterverordnung vom 17. Oktober 2007 (HRegV) (Arts. 90–97)", "findings": 3}
+{"id": "221.411 Arts. 174–182", "title": "Handelsregisterverordnung vom 17. Oktober 2007 (HRegV) (Arts. 174–182)", "findings": 1}
+{"id": "221.301 Arts. 78–87", "title": "Bundesgesetz vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG) (Arts. 78–87)", "findings": 2}
+{"id": "642.113 Arts. 1–15", "title": "Verordnung vom 16. November 1994 über die Errichtung des Nachlassinventars für die direkte Bundessteuer (InvV) (Arts. 1–15)", "findings": 3}
+{"id": "642.113 Arts. 16–22", "title": "Verordnung vom 16. November 1994 über die Errichtung des Nachlassinventars für die direkte Bundessteuer (InvV) (Arts. 16–22)", "findings": 1}
+{"id": "642.113 Arts. 23–38", "title": "Verordnung vom 16. November 1994 über die Errichtung des Nachlassinventars für die direkte Bundessteuer (InvV) (Arts. 23–38)", "findings": 1}
+{"id": "642.11 Arts. 61–65", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 61–65)", "findings": 0}
+{"id": "642.11 Arts. 67–82", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 67–82)", "findings": 0}
+{"id": "642.11 Arts. 186–195", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 186–195)", "findings": 3}
+{"id": "642.11 Arts. 196–203", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 196–203)", "findings": 0}
+{"id": "642.11 Arts. 204–222", "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) (Arts. 204–222)", "findings": 3}
+{"id": "642.14 Arts. 27–31", "title": "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) (Arts. 27–31)", "findings": 0}
+{"id": "642.14 Arts. 58–72zbis", "title": "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) (Arts. 58–72zbis)", "findings": 0}
+{"id": "642.14 Arts. 73–79", "title": "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) (Arts. 73–79)", "findings": 3}
+{"id": "672.201", "title": "Verordnung vom 22. August 1967 über die Anrechnung ausländischer Quellensteuern", "findings": 2}
+{"id": "235.2 Arts. 1–10", "title": "Bundesgesetz vom 18. Dezember 2020 über die Bearbeitung von Personendaten durch das Eidgenössische Departement für auswärtige Angelegenheiten (Arts. 1–10)", "findings": 6}
+{"id": "235.2 Arts. 11–20", "title": "Bundesgesetz vom 18. Dezember 2020 über die Bearbeitung von Personendaten durch das Eidgenössische Departement für auswärtige Angelegenheiten (Arts. 11–20)", "findings": 3}
+{"id": "235.22", "title": "Verordnung vom 17. August 2016 über das Informationssystem E-VERA (Verordnung E-VERA, VEVERA)", "findings": 4}
+{"id": "235.2 Arts. 21–31", "title": "Bundesgesetz vom 18. Dezember 2020 über die Bearbeitung von Personendaten durch das Eidgenössische Departement für auswärtige Angelegenheiten (Arts. 21–31)", "findings": 3}
+{"id": "235.21", "title": "Verordnung vom 22. März 2019 über das Informationssystem Ordipro (Ordipro-Verordnung)", "findings": 2}
+{"id": "955.31 Arts. 1–14", "title": "Verordnung vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPV) (Arts. 1–14)", "findings": 2}
+{"id": "955.31 Arts. 15–25", "title": "Verordnung vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPV) (Arts. 15–25)", "findings": 0}
+{"id": "955.31 Arts. 26–42", "title": "Verordnung vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPV) (Arts. 26–42)", "findings": 3}
+{"id": "955.31 Arts. 43–58", "title": "Verordnung vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPV) (Arts. 43–58)", "findings": 1}
+{"id": "955.31 Arts. 59–71", "title": "Verordnung vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPV) (Arts. 59–71)", "findings": 3}
+{"id": "955.3 Arts. 1–19", "title": "Bundesgesetz vom 26. September 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG) (Arts. 1–19)", "findings": 1}
+{"id": "955.3 Arts. 20–34", "title": "Bundesgesetz vom 26. September 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG) (Arts. 20–34)", "findings": 0}
+{"id": "955.3 Arts. 35–46", "title": "Bundesgesetz vom 26. September 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG) (Arts. 35–46)", "findings": 2}
+{"id": "955.3 Arts. 47–56", "title": "Bundesgesetz vom 26. September 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG) (Arts. 47–56)", "findings": 0}
+{"id": "956.1 Arts. 1–14", "title": "Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG) (Arts. 1–14)", "findings": 2}
+{"id": "956.1 Arts. 15–23a", "title": "Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG) (Arts. 15–23a)", "findings": 0}
+{"id": "956.1 Arts. 24–37", "title": "Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG) (Arts. 24–37)", "findings": 0}
+{"id": "956.1 Arts. 38–43l", "title": "Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG) (Arts. 38–43l)", "findings": 0}
+{"id": "956.1 Arts. 44–61", "title": "Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG) (Arts. 44–61)", "findings": 0}
+{"id": "956.124", "title": "Verordnung der FINMA vom 4. Mai 2023 über die Bearbeitung von Personendaten im Rahmen der Aufsicht (Datenverordnung FINMA)", "findings": 1}
+{"id": "172.220.141", "title": "Verordnung vom 2. Mai 2007 über das paritätische Organ des Vorsorgewerks Bund (VPOB)", "findings": 1}
+{"id": "172.220.142", "title": "Verordnung vom 4. Juli 2007 über das paritätische Organ des Vorsorgewerks ETH-Bereich (VPO-ETH)", "findings": 1}
+{"id": "412.106.41", "title": "Verordnung des EHB-Rates vom 23. November 2023 über die Mitwirkung der Hochschulangehörigen (EHB-Mitwirkungsverordnung)", "findings": 1}
+{"id": "810.113", "title": "Verordnung vom 4. Dezember 2000 über die nationale Ethikkommission im Bereich der Humanmedizin (VNEK)", "findings": 2}
+{"id": "420.231 Arts. 50–65", "title": "Verordnung des Verwaltungsrats der Innosuisse vom 4. Juli 2022 über ihre Fördermassnahmen (Beitragsverordnung Innosuisse) (Arts. 50–65)", "findings": 1}
+{"id": "732.17 Arts. 20–24", "title": "Verordnung vom 7. Dezember 2007 über den Stilllegungsfonds und den Entsorgungsfonds für Kernanlagen (Stilllegungs- und Entsorgungsfondsverordnung, SEFV) (Arts. 20–24)", "findings": 2}
+{"id": "935.211 Arts. 1–15", "title": "Verordnung vom 2. Dezember 2016 über Schweiz Tourismus (Arts. 1–15)", "findings": 2}
+{"id": "935.211 Arts. 16–25", "title": "Verordnung vom 2. Dezember 2016 über Schweiz Tourismus (Arts. 16–25)", "findings": 1}
+{"id": "172.222.023", "title": "Verordnung vom 18. Dezember 2002 über den Unterstützungsfonds für das Bundespersonal (VUFB)", "findings": 3}
+{"id": "613.21 Arts. 43–50", "title": "Verordnung vom 7. November 2007 über den Finanz- und Lastenausgleich (FiLaV) (Arts. 43–50)", "findings": 2}
+{"id": "613.2 Arts. 1–9a", "title": "Bundesgesetz vom 3. Oktober 2003 über den Finanz- und Lastenausgleich (FiLaG) (Arts. 1–9a)", "findings": 1}
+{"id": "613.2 Arts. 10–24", "title": "Bundesgesetz vom 3. Oktober 2003 über den Finanz- und Lastenausgleich (FiLaG) (Arts. 10–24)", "findings": 0}
+{"id": "613.21 Arts. 1–15", "title": "Verordnung vom 7. November 2007 über den Finanz- und Lastenausgleich (FiLaV) (Arts. 1–15)", "findings": 2}
+{"id": "613.21 Arts. 20a–33", "title": "Verordnung vom 7. November 2007 über den Finanz- und Lastenausgleich (FiLaV) (Arts. 20a–33)", "findings": 0}
+{"id": "613.21 Arts. 34–42a", "title": "Verordnung vom 7. November 2007 über den Finanz- und Lastenausgleich (FiLaV) (Arts. 34–42a)", "findings": 3}
+{"id": "613.21 Arts. 51–59", "title": "Verordnung vom 7. November 2007 über den Finanz- und Lastenausgleich (FiLaV) (Arts. 51–59)", "findings": 0}
+{"id": "935.21", "title": "Bundesgesetz vom 21. Dezember 1955 über Schweiz Tourismus", "findings": 1}
+{"id": "221.302 Arts. 1–9a", "title": "Bundesgesetz vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) (Arts. 1–9a)", "findings": 1}
+{"id": "221.302 Arts. 10–21", "title": "Bundesgesetz vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) (Arts. 10–21)", "findings": 0}
+{"id": "221.302 Arts. 22–27", "title": "Bundesgesetz vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) (Arts. 22–27)", "findings": 0}
+{"id": "221.302 Arts. 28–38", "title": "Bundesgesetz vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) (Arts. 28–38)", "findings": 0}
+{"id": "221.302 Arts. 39–45", "title": "Bundesgesetz vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) (Arts. 39–45)", "findings": 0}
+{"id": "221.302.3 Arts. 1–11", "title": "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV) (Arts. 1–11)", "findings": 2}
+{"id": "221.302.3 Arts. 11a–11q", "title": "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV) (Arts. 11a–11q)", "findings": 0}
+{"id": "221.302.3 Arts. 12–29", "title": "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV) (Arts. 12–29)", "findings": 0}
+{"id": "221.302.3 Arts. 30–36", "title": "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV) (Arts. 30–36)", "findings": 2}
+{"id": "221.302.3 Arts. 37–45", "title": "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV) (Arts. 37–45)", "findings": 0}
+{"id": "221.302.3 Arts. 46–52", "title": "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV) (Arts. 46–52)", "findings": 1}
+{"id": "121 Arts. 6–18", "title": "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) (Arts. 6–18)", "findings": 1}
+{"id": "121 Arts. 19–25", "title": "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) (Arts. 19–25)", "findings": 3}
+{"id": "121 Arts. 26–35", "title": "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) (Arts. 26–35)", "findings": 2}
+{"id": "121 Arts. 36–43", "title": "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) (Arts. 36–43)", "findings": 3}
+{"id": "121 Arts. 44–58", "title": "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) (Arts. 44–58)", "findings": 2}
+{"id": "121 Arts. 59–69", "title": "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) (Arts. 59–69)", "findings": 0}
+{"id": "121 Arts. 70–74", "title": "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) (Arts. 70–74)", "findings": 2}
+{"id": "121 Arts. 75–88", "title": "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) (Arts. 75–88)", "findings": 0}
+{"id": "121.1 Arts. 1–19", "title": "Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV) (Arts. 1–19)", "findings": 1}
+{"id": "121.1 Arts. 20–31", "title": "Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV) (Arts. 20–31)", "findings": 1}
+{"id": "121.1 Arts. 32–41", "title": "Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV) (Arts. 32–41)", "findings": 2}
+{"id": "121.1 Arts. 42–58", "title": "Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV) (Arts. 42–58)", "findings": 0}
+{"id": "121.3", "title": "Verordnung vom 16. August 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten (VAND)", "findings": 0}
+{"id": "121.2 Arts. 1–15", "title": "Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) (Arts. 1–15)", "findings": 2}
+{"id": "121.2 Arts. 16–21", "title": "Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) (Arts. 16–21)", "findings": 2}
+{"id": "121.2 Arts. 22–28", "title": "Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) (Arts. 22–28)", "findings": 3}
+{"id": "121.2 Arts. 29–34", "title": "Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) (Arts. 29–34)", "findings": 1}
+{"id": "121.2 Arts. 35–50", "title": "Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) (Arts. 35–50)", "findings": 0}
+{"id": "121.2 Arts. 51–65", "title": "Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) (Arts. 51–65)", "findings": 0}
+{"id": "121.2 Arts. 66–75", "title": "Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) (Arts. 66–75)", "findings": 0}
+{"id": "120 Arts. 1–19", "title": "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) (Arts. 1–19)", "findings": 0}
+{"id": "120 Arts. 22–23d", "title": "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) (Arts. 22–23d)", "findings": 2}
+{"id": "120 Arts. 25–32", "title": "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) (Arts. 25–32)", "findings": 0}
+{"id": "120.52", "title": "Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH)", "findings": 1}
+{"id": "128 Arts. 1–10a", "title": "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) (Arts. 1–10a)", "findings": 1}
+{"id": "128 Arts. 11–26", "title": "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) (Arts. 11–26)", "findings": 0}
+{"id": "128 Arts. 27–37", "title": "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) (Arts. 27–37)", "findings": 3}
+{"id": "128 Arts. 38–47", "title": "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) (Arts. 38–47)", "findings": 3}
+{"id": "128 Arts. 48–61", "title": "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) (Arts. 48–61)", "findings": 0}
+{"id": "128 Arts. 62–73d", "title": "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) (Arts. 62–73d)", "findings": 1}
+{"id": "128 Arts. 74–79", "title": "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) (Arts. 74–79)", "findings": 1}
+{"id": "128 Arts. 80–92", "title": "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) (Arts. 80–92)", "findings": 0}
+{"id": "128.31 Arts. 1–14", "title": "Verordnung vom 8. November 2023 über die Personensicherheitsprüfungen (VPSP) (Arts. 1–14)", "findings": 1}
+{"id": "128.31 Arts. 15–24", "title": "Verordnung vom 8. November 2023 über die Personensicherheitsprüfungen (VPSP) (Arts. 15–24)", "findings": 2}
+{"id": "128.31 Arts. 25–38", "title": "Verordnung vom 8. November 2023 über die Personensicherheitsprüfungen (VPSP) (Arts. 25–38)", "findings": 0}
+{"id": "128.1 Arts. 1–16", "title": "Verordnung vom 8. November 2023 über die Informationssicherheit in der Bundesverwaltung und der Armee (Informationssicherheitsverordnung, ISV) (Arts. 1–16)", "findings": 0}
+{"id": "128.1 Arts. 17–33", "title": "Verordnung vom 8. November 2023 über die Informationssicherheit in der Bundesverwaltung und der Armee (Informationssicherheitsverordnung, ISV) (Arts. 17–33)", "findings": 0}
+{"id": "128.1 Arts. 34–52", "title": "Verordnung vom 8. November 2023 über die Informationssicherheit in der Bundesverwaltung und der Armee (Informationssicherheitsverordnung, ISV) (Arts. 34–52)", "findings": 2}
+{"id": "142.51", "title": "Bundesgesetz vom 20. Juni 2003 über das Informationssystem für den Ausländer- und den Asylbereich (BGIAA)", "findings": 10}
+{"id": "142.513", "title": "Verordnung vom 12. April 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)", "findings": 13}
+{"id": "142.20 Arts. 104–108k", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 104–108k)", "findings": 6}
+{"id": "142.20 Arts. 109–109j", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 109–109j)", "findings": 4}
+{"id": "142.20 Arts. 109m–113", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 109m–113)", "findings": 6}
+{"id": "142.20 Arts. 115–120e", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 115–120e)", "findings": 11}
+{"id": "142.20 Arts. 121–128", "title": "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Arts. 121–128)", "findings": 10}
+{"id": "142.205", "title": "Verordnung vom 15. August 2018 über die Integration von Ausländerinnen und Ausländern (VIntA)", "findings": 13}
+{"id": "142.512", "title": "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)", "findings": 11}
+{"id": "173.413.4", "title": "Informationsreglement vom 28. September 2011 für das Bundespatentgericht (IR-PatGer)", "findings": 1}
+{"id": "173.320.4", "title": "Informationsreglement vom 21. Februar 2008 für das Bundesverwaltungsgericht", "findings": 2}
+{"id": "173.711.33", "title": "Reglement des Bundesstrafgerichts vom 24. Januar 2012 über die Grundsätze der Information", "findings": 1}
+{"id": "172.212.1 Arts. 1–2", "title": "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI) (Arts. 1–2)", "findings": 2}
+{"id": "172.212.1 Arts. 6–20", "title": "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI) (Arts. 6–20)", "findings": 6}
+{"id": "172.222.1", "title": "Bundesgesetz vom 20. Dezember 2006 über die Pensionskasse des Bundes (Publica-Gesetz)", "findings": 9}
+{"id": "172.121", "title": "Bundesgesetz vom 6. Oktober 1989 über Besoldung und berufliche Vorsorge der Magistratspersonen", "findings": 1}
+{"id": "172.121.1", "title": "Verordnung  vom 6. Oktober 1989 über Besoldung und berufliche Vorsorge der Magistratspersonen", "findings": 7}
+{"id": "172.213.1", "title": "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)", "findings": 5}
+{"id": "811.212", "title": "Verordnung vom 13. Dezember 2019 über die berufsspezifischen Kompetenzen für Gesundheitsberufe nach GesBG (Gesundheitsberufekompetenzverordnung, GesBKV)", "findings": 3}
+{"id": "321.0 Arts. 1–10", "title": "Militärstrafgesetz vom 13. Juni 1927 (MStG) (Arts. 1–10)", "findings": 7}
+{"id": "321.0 Arts. 11–27a", "title": "Militärstrafgesetz vom 13. Juni 1927 (MStG) (Arts. 11–27a)", "findings": 1}
+{"id": "321.0 Arts. 28–46b", "title": "Militärstrafgesetz vom 13. Juni 1927 (MStG) (Arts. 28–46b)", "findings": 6}
+{"id": "321.1", "title": "Bundesgesetz vom 20. März 2009 über die Rehabilitierung der Freiwilligen im Spanischen Bürgerkrieg", "findings": 1}
+{"id": "321.0 Arts. 47–49c", "title": "Militärstrafgesetz vom 13. Juni 1927 (MStG) (Arts. 47–49c)", "findings": 7}
+{"id": "321.0 Arts. 50–54", "title": "Militärstrafgesetz vom 13. Juni 1927 (MStG) (Arts. 50–54)", "findings": 6}
+{"id": "321.0 Arts. 55–60e", "title": "Militärstrafgesetz vom 13. Juni 1927 (MStG) (Arts. 55–60e)", "findings": 3}
+{"id": "322.1 Arts. 1–17", "title": "Militärstrafprozess vom 23. März 1979 (MStP) (Arts. 1–17)", "findings": 3}
+{"id": "322.1 Arts. 18–37", "title": "Militärstrafprozess vom 23. März 1979 (MStP) (Arts. 18–37)", "findings": 3}
+{"id": "322.1 Arts. 38–61", "title": "Militärstrafprozess vom 23. März 1979 (MStP) (Arts. 38–61)", "findings": 3}

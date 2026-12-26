@@ -1,10 +1,13 @@
-"""Run python3 build_page.py to rebuild index.html and its data/ files."""
+"""Run python3 build.py to refresh the results page and README usage estimates."""
 import hashlib
 import json
+import os
 import re
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
+
+import codex_usage
 
 # Vector trace of Swiss cheese book icon.png. Keep the builder self-contained.
 LOGO = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="78 48 457 548">
@@ -70,10 +73,80 @@ def encode(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
 
 
+def token_label(count):
+    if count >= 1_000_000_000:
+        return f"{count / 1e9:.2f}B"
+    if count >= 1_000_000:
+        return f"{count / 1e6:.0f}M"
+    return f"{count:,}"
+
+
+def usage_blocks(readme):
+    """Locate only the managed values, regardless of surrounding prose or order."""
+    blocks = {}
+    for key in ("hours", "tokens", "table"):
+        start, end = f"<!-- usage:{key} -->", f"<!-- /usage:{key} -->"
+        if readme.count(start) != 1 or readme.count(end) != 1:
+            return None
+        left, right = readme.index(start) + len(start), readme.index(end)
+        content = readme[left:right].strip()
+        if right < left or "<!--" in content:
+            return None
+        if key == "table":
+            if any(not line.strip().startswith("|") for line in content.splitlines() if line.strip()):
+                return None
+        elif not re.fullmatch(r"\d+(?:\.\d+)?", content):
+            return None
+        blocks[key] = (left, right)
+    return blocks
+
+
+def update_usage(readme, agents):
+    """Refresh the summary and table together, or preserve both."""
+    blocks = usage_blocks(readme)
+    if not blocks:
+        print("Keeping README estimates: check the usage markers.")
+        return readme
+    home = Path(os.environ.get("CODEX_HOME") or "~/.codex").expanduser()
+    try:
+        totals = codex_usage.collect(home, ROOT)
+    except OSError as exc:
+        print(f"Keeping README estimates: {exc}")
+        return readme
+    if not all(totals.get(name, {}).get("total_tokens") for name in agents):
+        print("Keeping README estimates: missing agent logs.")
+        return readme
+
+    hours = sum(totals[name]["active"] for name in agents) / 3600
+    tokens = sum(totals[name]["total_tokens"] for name in agents)
+    values = {"hours": f"{hours:.0f}", "tokens": f"{tokens / 1e9:.2f}"}
+    for key, value in values.items():
+        left, right = blocks[key]
+        if float(value) < float(readme[left:right]):
+            print("Keeping README estimates: lower local totals.")
+            return readme
+
+    reviewed = {name: len({r["id"] for r in rows(name, "history")}) for name in agents}
+    table = ["| Agent | Laws or parts of laws reviewed | Estimated active hours | Tokens |",
+             "|---|---:|---:|---:|"]
+    for name in agents:
+        row = totals[name]
+        table.append(f"| {name} | {reviewed[name]:,} | {row['active'] / 3600:.1f} | {token_label(row['total_tokens'])} |")
+    table.append(f"| **Total** | **{sum(reviewed.values()):,}** | **{hours:.1f}** | **{token_label(tokens)}** |")
+    newline = "\r\n" if "\r\n" in readme else "\n"
+    values["table"] = newline.join(["", "", *table, "", ""])
+    # Work backwards so earlier offsets remain valid.
+    for key in sorted(blocks, key=blocks.get, reverse=True):
+        left, right = blocks[key]
+        readme = readme[:left] + values[key] + readme[right:]
+    return readme
+
+
 def build():
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    sections = re.split(r"(?m)^#{1,3} +(.+?) *$", readme)
-    md = dict(zip(sections[1::2], map(str.strip, sections[2::2])))
+    readme_path = ROOT / "README.md"
+    readme = readme_path.read_bytes().decode("utf-8")
+    sections = re.split(r"(?m)^#{1,6}[ \t]+(.+?)\s*?$", readme)
+    md = {title.strip().casefold(): body.strip() for title, body in zip(sections[1::2], sections[2::2])}
     agents = {}
     files = {}
     data_dir = ROOT / "data"
@@ -94,13 +167,16 @@ def build():
             options["legal_outcome"] = sorted({row["legal_outcome"] for row in results})
             preview = sorted(results, key=lambda r: (r["impact"] * r["likelihood"],
                                                      r["impact"]), reverse=True)[:PAGE_SIZE]
-        agents[name] = dict(description=md[name], prompt=prompt, count=len(results),
+        agents[name] = dict(description=md[name.casefold()], prompt=prompt, count=len(results),
                             url=f"data/{path.name}?v={version}", options=options)
         print(f"{name}: {len(results):,}")
     payload = encode(dict(agents=agents, preview=preview, size=PAGE_SIZE)).replace("<", r"\u003c")
+    updated = update_usage(readme, agents)
+    if updated != readme:
+        files[readme_path] = updated.encode("utf-8")
     output = ROOT / "index.html"
     page = HTML.replace("ICON_URL", quote(LOGO)).replace("HEADER_ICON", LOGO)
-    page = page.replace("DISCLAIMER_TEXT", escape(md["Disclaimer"], quote=False))
+    page = page.replace("DISCLAIMER_TEXT", escape(md["disclaimer"], quote=False))
     files[output] = page.replace("DATA_JSON", payload).encode("utf-8")
     # Publish the index last, replacing the old page only after all data is ready.
     for path, content in files.items():
