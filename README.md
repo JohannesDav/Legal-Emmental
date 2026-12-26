@@ -6,7 +6,9 @@ The goal isn't to make a definitive judgment or to say that any of these should 
 
 Instead of a script that sends each law to a model through the API, we let agents browse the law themselves and decide what to read. Subscription tokens are heavily subsidized compared to the API, the models seem to work best in the harnesses they were built for, and the search is more focused. The flip side is that the agents don't give every law the same attention, and the results are more path dependent and less reproducible.
 
-Together, the agents have logged about <!-- usage:hours -->91<!-- /usage:hours --> hours of active work and processed <!-- usage:tokens -->4.39<!-- /usage:tokens --> billion tokens, including cached input. Contributions are welcome, whether that's running the agents for longer or suggesting new things to look for.
+Together, the agents have logged about <!-- usage:hours -->122<!-- /usage:hours --> hours of active work and processed <!-- usage:tokens -->5.65<!-- /usage:tokens --> billion tokens, including cached input.
+
+Contributions are welcome, whether that's running the agents for longer, adapting them to other jurisdictions, or suggesting new things to look for.
 
 ## What they look for
 
@@ -60,12 +62,12 @@ This table shows how much work each agent has done so far.
 
 | Agent | Laws or parts of laws reviewed | Estimated active hours | Tokens |
 |---|---:|---:|---:|
-| Fuzzer | 85 | 23.2 | 1.02B |
-| Housekeeping | 702 | 18.2 | 961M |
-| Opinion | 2,079 | 18.7 | 704M |
-| Equality | 1,722 | 15.9 | 883M |
-| Constitution | 719 | 15.1 | 818M |
-| **Total** | **5,307** | **91.1** | **4.39B** |
+| Fuzzer | 93 | 29.4 | 1.28B |
+| Housekeeping | 763 | 24.4 | 1.24B |
+| Opinion | 2,267 | 24.9 | 913M |
+| Equality | 2,084 | 22.1 | 1.10B |
+| Constitution | 787 | 21.2 | 1.12B |
+| **Total** | **5,994** | **122.1** | **5.65B** |
 
 <!-- /usage:table -->
 
