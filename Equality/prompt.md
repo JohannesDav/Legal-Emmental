@@ -32,7 +32,7 @@ Append one JSON object per finding to findings.jsonl:
   7  — Significant consequences for many people.
   10 — Shapes the lives of a large part of the population.
 
-Keep the language of every finding clear. The text should be clean, understandable without looking up the law, and no more verbose than needed, without ever compromising clarity for extra conciseness.
+Keep the language of every finding clear. The text should be clean, understandable without looking up the law, and no more verbose than needed, without ever compromising clarity for extra conciseness. The findings should be easy to read and make sense on their own.
 
 Once you have finished a law, append it to history.jsonl, even if you found nothing. Use the same ID as in law_id.
 
