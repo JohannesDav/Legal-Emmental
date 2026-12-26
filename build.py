@@ -3,6 +3,7 @@ import hashlib
 import json
 import os
 import re
+import unicodedata
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
@@ -67,6 +68,63 @@ def characteristic_options(prompt, results):
 
 
 PAGE_SIZE = 20
+CHUNK_SIZE = 100
+SEARCH_SIZE = 20 * CHUNK_SIZE
+FIELDS = {
+    "Fuzzer": ["impact", "likelihood", "legal_outcome"],
+    "Housekeeping": ["impact", "agreement"],
+    "Opinion": ["expected_support", "intensity"],
+    "Equality": ["impact", "effect", "characteristics"],
+    "Constitution": ["conflict_probability", "impact", "instrument"],
+}
+
+
+def default_rank(name, row):
+    if name == "Equality":
+        # Negative findings come first so the default filter needs no index.
+        return row["effect"] == "negative", row["impact"]
+    first, second = FIELDS[name][:2]
+    return row[first] * row[second], row["impact"] if name == "Fuzzer" else 0
+
+
+def search_index(results):
+    # Search matches substrings within whitespace-separated terms, including
+    # citations and URLs. Store each word once, with gaps between its row numbers.
+    words = {}
+    for i, row in enumerate(results):
+        values = (item for value in row.values()
+                  for item in (value if isinstance(value, list) else [value]))
+        text = " ".join(str(item) for item in values if item is not None)
+        text = "".join(c for c in unicodedata.normalize("NFD", text)
+                       if not unicodedata.category(c).startswith("M")).lower()
+        for word in set(text.split()):
+            words.setdefault(word, []).append(i)
+    index = []
+    for word, positions in sorted(words.items()):
+        gaps = [i - j for i, j in zip(positions, [0] + positions)]
+        index.append([word, *gaps])
+    return index
+
+
+def result_files(directory, name, results, files):
+    def store(filename, values):
+        content = (encode(values) + "\n").encode("utf-8")
+        files[directory / filename] = content
+        return hashlib.sha256(content).hexdigest()[:12]
+
+    # Store details in browsing order, but retain input order in the index
+    # for "Latest added" and stable ties under every other sort.
+    order = sorted(range(len(results)), key=lambda i: default_rank(name, results[i]), reverse=True)
+    ranked = [results[i] for i in order]
+    index = [None] * len(results)
+    for position, i in enumerate(order):
+        row = results[i]
+        index[i] = [position, row["law_id"], *(row[k] for k in FIELDS[name])]
+    chunks = [store(f"{i // CHUNK_SIZE}.json", ranked[i:i + CHUNK_SIZE])
+              for i in range(0, len(ranked), CHUNK_SIZE)]
+    searches = [store(f"search-{i // SEARCH_SIZE}.json", search_index(ranked[i:i + SEARCH_SIZE]))
+                for i in range(0, len(ranked), SEARCH_SIZE)]
+    return chunks, searches, store("index.json", index), ranked[:PAGE_SIZE]
 
 
 def encode(value):
@@ -151,26 +209,32 @@ def build():
     files = {}
     data_dir = ROOT / "data"
     data_dir.mkdir(exist_ok=True)
-    for name in ("Fuzzer", "Housekeeping", "Opinion", "Equality", "Constitution"):
+    obsolete = set()
+    for name, fields in FIELDS.items():
         results = findings(name)
         prompt = (ROOT / name / "prompt.md").read_text(encoding="utf-8")
-        path = data_dir / (name.lower() + ".json")
-        files[path] = (encode(results) + "\n").encode("utf-8")
-        version = hashlib.sha256(files[path]).hexdigest()[:12]
+        directory = data_dir / name.lower()
+        directory.mkdir(exist_ok=True)
+        chunks, searches, version, first_page = result_files(directory, name, results, files)
+        obsolete.add(data_dir / (name.lower() + ".json"))
+        obsolete.update(path for path in directory.glob("*.json") if re.fullmatch(r"(search-)?[0-9]+", path.stem))
+        initial = len(results)
         # Small option lists keep the controls usable while the findings load.
         options = {"law": sorted({row["law_id"].split()[0] for row in results})}
         if name == "Equality":
+            initial = sum(row["effect"] == "negative" for row in results)
             options["characteristics"] = characteristic_options(prompt, results)
         elif name == "Constitution":
             options["instrument"] = sorted({row["instrument"] for row in results})
         elif name == "Fuzzer":
             options["legal_outcome"] = sorted({row["legal_outcome"] for row in results})
-            preview = sorted(results, key=lambda r: (r["impact"] * r["likelihood"],
-                                                     r["impact"]), reverse=True)[:PAGE_SIZE]
+            preview = first_page
         agents[name] = dict(description=md[name.casefold()], prompt=prompt, count=len(results),
-                            url=f"data/{path.name}?v={version}", options=options)
+                            initial=initial, fields=fields, options=options, chunks=chunks, searches=searches,
+                            base=f"data/{directory.name}/", version=version)
         print(f"{name}: {len(results):,}")
-    payload = encode(dict(agents=agents, preview=preview, size=PAGE_SIZE)).replace("<", r"\u003c")
+    payload = encode(dict(agents=agents, preview=preview, size=PAGE_SIZE, chunkSize=CHUNK_SIZE,
+                          searchSize=SEARCH_SIZE)).replace("<", r"\u003c")
     updated = update_usage(readme, agents)
     if updated != readme:
         files[readme_path] = updated.encode("utf-8")
@@ -183,6 +247,9 @@ def build():
         temp = path.with_suffix(path.suffix + ".tmp")
         temp.write_bytes(content)
         temp.replace(path)
+    for path in obsolete.difference(files):
+        if path.is_file():
+            path.unlink()
     print(output)
 
 
@@ -432,7 +499,7 @@ themeButton.onclick=()=>{
   labelThemeButton();
   try{localStorage.setItem(themeKey,root.dataset.theme)}catch{}
 };
-const {agents,preview,size}=JSON.parse($('#data').textContent);
+const {agents,preview,size,chunkSize,searchSize}=JSON.parse($('#data').textContent);
 const fmt=n=>n.toLocaleString('en-US');
 const cap=s=>s[0].toUpperCase()+s.slice(1);
 function el(tag,cls='',text=''){
@@ -444,13 +511,6 @@ function el(tag,cls='',text=''){
 const labels={impact:'Impact',likelihood:'Likelihood',intensity:'Intensity',agreement:'Agreement',expected_support:'Support',
  conflict_probability:'Conflict risk',effect:'Discrimination',instrument:'Instrument',characteristics:'Characteristic',
  law:'Law',legal_outcome:'Likely ruling'};
-const config={
- Fuzzer:['impact','likelihood','legal_outcome'],
- Housekeeping:['impact','agreement'],
- Opinion:['expected_support','intensity'],
- Equality:['impact','effect','characteristics'],
- Constitution:['conflict_probability','impact','instrument']
-};
 const max={impact:10,likelihood:10,intensity:10,agreement:100,expected_support:100,conflict_probability:100};
 const combinations={
   Fuzzer:['impact','likelihood'],
@@ -474,7 +534,7 @@ const notes={
 };
 const list=$('#list'),search=$('#search'),sort=$('#sort'),filters=$('#filters'),mobile=$('#mobile');
 const states={},collator=new Intl.Collator('en',{numeric:true});
-let agent,rows,fields,page,matched;
+let agent,fields,page,matched,revision=0,searchTimer;
 const law=r=>r.law_id.split(' ')[0];
 function expand(r,body){
   const dl=el('dl');
@@ -557,17 +617,6 @@ function finding(r){
   item.ontoggle=()=>{if(item.open&&!body.firstChild)expand(r,body)};
   return item;
 }
-function render(keepPreview=false){
-  const pages=Math.ceil(matched.length/size);
-  $('#pages').hidden=pages<2;
-  $('#pages span').textContent=(page+1)+' / '+pages;
-  $('#prev').disabled=!page;
-  $('#next').disabled=page+1>=pages;
-  if(keepPreview)return;
-  list.replaceChildren(...matched.slice(page*size,(page+1)*size).map(finding));
-  if(!matched.length)list.append(el('div','empty','No matching findings'));
-}
-const index=new WeakMap();
 const normalize=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
 const characteristic=$('#characteristic');
 let effect;
@@ -588,86 +637,170 @@ characteristic.add(new Option('Any characteristic',''));
 for(const value of agents.Equality.options.characteristics){
   characteristic.add(new Option(cap(value),value));
 }
-characteristic.onchange=update;
-// Share in-flight requests. A late response can populate its cache but never another tab.
-async function loadFindings(name){
-  const data=agents[name];
-  if(data.loading || data.rows)return;
-  data.loading=true;
-  try{
-    const response=await fetch(data.url);
-    if(!response.ok)throw new Error('HTTP '+response.status);
-    const results=await response.json();
-    if(!Array.isArray(results)||results.length!==data.count)throw new Error('Unexpected findings file');
-    data.rows=results;
-  }catch(error){
-    data.failed=true;
-    console.error(name,error);
-  }finally{
-    data.loading=false;
+characteristic.onchange=()=>update();
+// Share pending downloads. Keep recently viewed chunks and release older details.
+const pending=new Map(),cache=new Map();
+async function load(url,count){
+  if(cache.has(url)){
+    const rows=cache.get(url);
+    cache.delete(url);cache.set(url,rows);
+    return rows;
   }
-  if(agent===name){
-    rows=data.rows;
-    update();
+  if(!pending.has(url)){
+    const request=fetch(url).then(async response=>{
+      if(!response.ok)throw new Error('HTTP '+response.status);
+      const rows=await response.json();
+      if(!Array.isArray(rows)||(count!==undefined&&rows.length!==count))throw new Error('Unexpected findings file');
+      cache.set(url,rows);
+      if(cache.size>40)cache.delete(cache.keys().next().value);
+      return rows;
+    }).finally(()=>pending.delete(url));
+    pending.set(url,request);
+  }
+  return pending.get(url);
+}
+function chunk(data,n){
+  return load(data.base+n+'.json?v='+data.chunks[n],Math.min(chunkSize,data.count-n*chunkSize));
+}
+async function metadata(data){
+  if(!data.rows){
+    const rows=await load(data.base+'index.json?v='+data.version,data.count);
+    data.rows=rows.map(([position,law_id,...values])=>{
+      const row={position,law_id};
+      data.fields.forEach((key,i)=>row[key]=values[i]);
+      return row;
+    });
+  }
+  return data.rows;
+}
+// A superseded search stops scheduling work. Already requested chunks remain reusable.
+async function fetchGroups(numbers,token,fetchOne,consume){
+  const queue=numbers.values();
+  async function worker(){
+    for(const n of queue){
+      if(token!==revision)return;
+      const rows=await fetchOne(n);
+      if(token===revision)consume(n,rows);
+    }
+  }
+  await Promise.all(Array.from({length:Math.min(6,numbers.length)},worker));
+}
+async function searchRows(data,rows,terms,token){
+  const blocks=[...new Set(rows.map(r=>Math.floor(r.position/searchSize)))];
+  // Each row advances at most once per term, even if several words match.
+  const hits=new Uint32Array(data.count);
+  let done=0;
+  const words=n=>load(data.base+'search-'+n+'.json?v='+data.searches[n]);
+  await fetchGroups(blocks,token,words,(n,entries)=>{
+    for(let t=0;t<terms.length;t++){
+      for(const entry of entries){
+        if(!entry[0].includes(terms[t]))continue;
+        let pos=n*searchSize;
+        for(let i=1;i<entry.length;i++){
+          pos+=entry[i];
+          if(hits[pos]===t)hits[pos]++;
+        }
+      }
+    }
+    if(blocks.length>1)$('#count').textContent='Searching… '+(++done)+' / '+blocks.length;
+  });
+  return rows.filter(r=>hits[r.position]===terms.length);
+}
+function order(rows){
+  const [key,dir]=sort.value.split(':');
+  if(key==='latest')rows.reverse();
+  else if(key==='combined')rows.sort((a,b)=>
+    combined(b)-combined(a) || (agent==='Fuzzer'?b.impact-a.impact:0));
+  else rows.sort((a,b)=>{
+    if(key==='law')return dir*collator.compare(a.law_id,b.law_id);
+    return dir*(a[key]-b[key]);
+  });
+}
+async function render(token,focus=false){
+  const data=agents[agent],count=matched?matched.length:data.initial;
+  const pages=Math.ceil(count/size);
+  page=Math.min(page,Math.max(0,pages-1));
+  const start=page*size;
+  const positions=matched?matched.slice(start,start+size).map(r=>r.position):
+    Array.from({length:Math.min(size,count-start)},(_,i)=>start+i);
+  $('#pages').hidden=true;
+  $('#count').textContent=fmt(count)+(count===data.count?'':' of '+fmt(data.count))+(count===1?' finding':' findings');
+  if(count&&!matched&&agent==='Fuzzer'&&!page){
+    list.replaceChildren(...preview.map(finding));
+  }else if(count){
+    const numbers=[...new Set(positions.map(i=>Math.floor(i/chunkSize)))];
+    const details=new Map();
+    const loading=setTimeout(()=>{
+      if(token===revision)list.replaceChildren(el('div','empty','Loading findings…'));
+    },120);
+    try{
+      await fetchGroups(numbers,token,n=>chunk(data,n),(n,rows)=>details.set(n,rows));
+    }finally{clearTimeout(loading)}
+    if(token!==revision)return;
+    list.replaceChildren(...positions.map(i=>finding(details.get(Math.floor(i/chunkSize))[i%chunkSize])));
+  }else list.replaceChildren(el('div','empty','No matching findings'));
+  $('#pages').hidden=pages<2;
+  $('#pages span').textContent=(page+1)+' / '+pages;
+  $('#prev').disabled=!page;
+  $('#next').disabled=page+1>=pages;
+  if(focus)$('summary')?.focus({preventScroll:true});
+  // Prefetch only when the reader reaches the last page of a default chunk.
+  if(!matched&&(start+size)%chunkSize===0&&start+size<count){
+    chunk(data,(start+size)/chunkSize).catch(()=>{});
   }
 }
-function waiting(showPreview){
-  const data=agents[agent];
-  page=0;
+function failed(token,error){
+  if(token!==revision)return;
+  ++revision;
+  console.error(error);
   $('#pages').hidden=true;
-  $('#count').textContent=showPreview?fmt(data.count)+' findings':'';
-  list.dataset.preview=String(showPreview && !data.failed && preview.length>0);
-  list.replaceChildren();
-  if(showPreview && preview.length)list.append(...preview.map(finding));
-  if(!data.failed){
-    if(!showPreview)$('#count').textContent='Loading findings…';
-    loadFindings(agent);
-    return;
-  }
+  $('#count').textContent='';
   const message=el('div','empty',location.protocol==='file:'?
     'Open this page through a web server to load the full results.':'Could not load findings.');
   message.setAttribute('role','alert');
   const retry=el('button','box','Retry');
   retry.style.margin='12px auto 0';
-  retry.onclick=()=>{data.failed=false;update()};
+  retry.onclick=()=>update(page);
   message.append(retry);
-  list.append(message);
+  list.replaceChildren(message);
 }
-function update(){
+async function update(target=0){
+  clearTimeout(searchTimer);
+  const token=++revision,data=agents[agent];
+  page=target;
   const terms=normalize(search.value.trim()).split(/\s+/).filter(Boolean);
   const active=[...filters.querySelectorAll('select')].filter(s=>s.value);
   $('#toggle span').textContent='Filters'+(active.length?' ('+active.length+')':'');
   const equality=agent==='Equality';
   $('#clear').hidden=!active.length&&!terms.length&&!(equality&&(effect||characteristic.value));
-  const initial=agent==='Fuzzer' && !terms.length && !active.length && sort.value==='combined';
-  if(!rows){
-    waiting(initial);
-    return;
-  }
-  matched=rows.filter(r=>{
-    if(equality){
-      if(effect&&r.effect!==effect)return false;
-      if(characteristic.value&&!r.characteristics.includes(characteristic.value))return false;
+  $('#pages').hidden=true;
+  matched=null;
+  try{
+    const initial=equality?effect==='negative'&&!characteristic.value&&sort.value==='impact:-1':
+      sort.value==='combined';
+    if(!initial||active.length||terms.length){
+      $('#count').textContent=terms.length?'Searching…':'Loading findings…';
+      const rows=await metadata(data);
+      if(token!==revision)return;
+      let results=rows.filter(r=>{
+        if(equality){
+          if(effect&&r.effect!==effect)return false;
+          if(characteristic.value&&!r.characteristics.includes(characteristic.value))return false;
+        }
+        for(const {name,value} of active){
+          if(name==='law'){if(law(r)!==value)return false}
+          else if(max[name]){if(r[name]<Number(value))return false}
+          else if(![r[name]].flat().includes(value))return false;
+        }
+        return true;
+      });
+      if(terms.length)results=await searchRows(data,results,terms,token);
+      if(token!==revision)return;
+      order(results);
+      matched=results;
     }
-    for(const {name,value} of active){
-      if(name==='law'){if(law(r)!==value)return false}
-      else if(max[name]){if(r[name]<Number(value))return false}
-      else if(![r[name]].flat().includes(value))return false;
-    }
-    if(terms.length&&!index.has(r))index.set(r,normalize(Object.values(r).flat().join(' ')));
-    return terms.every(term=>index.get(r).includes(term));
-  });
-  const [key,dir]=sort.value.split(':');
-  if(key==='latest')matched.reverse();
-  else if(key==='combined')matched.sort((a,b)=>
-    combined(b)-combined(a) || (agent==='Fuzzer'?b.impact-a.impact:0));
-  else matched.sort((a,b)=>{
-    if(key==='law')return dir*collator.compare(a.law_id,b.law_id);
-    return dir*(a[key]-b[key]);
-  });
-  $('#count').textContent=fmt(matched.length)+(matched.length===rows.length?'':' of '+fmt(rows.length))+(rows.length===1?' finding':' findings');
-  page=0;render(initial && list.dataset.preview==='true');
-  delete list.dataset.preview;
+    await render(token);
+  }catch(error){failed(token,error)}
 }
 function showFilters(open){
   filters.hidden=!open;
@@ -676,9 +809,10 @@ function showFilters(open){
 function selectAgent(name){
   if(agent)states[agent]={query:search.value,order:sort.value,open:!filters.hidden,page,
     values:Object.fromEntries([...filters.querySelectorAll('select')].map(s=>[s.name,s.value]))};
+  if(agent!==name)list.replaceChildren();
   agent=name;mobile.value=name;
   const state=states[name]||{};
-  rows=agents[name].rows;fields=config[name];
+  fields=agents[name].fields;
   for(const btn of $('nav').children){
     if(btn.dataset.name===name)btn.setAttribute('aria-current','page');
     else btn.removeAttribute('aria-current');
@@ -709,8 +843,7 @@ function selectAgent(name){
   sort.add(new Option('Law number ↓','law:-1'));
   sort.add(new Option('Latest added','latest'));
   if(state.order)sort.value=state.order;
-  showFilters(!!state.open);update();
-  if(state.page){page=state.page;render()}
+  showFilters(!!state.open);update(state.page||0);
 }
 for(const [name,{count}] of Object.entries(agents)){
   const btn=el('button','',name);
@@ -726,9 +859,20 @@ $('#clear').onclick=()=>{
   filters.querySelectorAll('select').forEach(s=>s.value='');
   update();
 };
-search.oninput=sort.onchange=filters.onchange=update;
+sort.onchange=filters.onchange=()=>update();
+search.oninput=()=>{
+  clearTimeout(searchTimer);
+  ++revision;
+  page=0;
+  $('#pages').hidden=true;
+  if(search.value.trim())searchTimer=setTimeout(()=>update(),200);
+  else update();
+};
 function move(step){
-  page+=step;render();$('.tools').scrollIntoView();$('summary').focus({preventScroll:true});
+  page+=step;
+  $('.tools').scrollIntoView();
+  const token=++revision;
+  render(token,true).catch(error=>failed(token,error));
 }
 $('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);
 const dialog=$('#promptDialog');
