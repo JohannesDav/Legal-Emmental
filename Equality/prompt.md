@@ -32,6 +32,8 @@ Append one JSON object per finding to findings.jsonl:
   7  — Significant consequences for many people.
   10 — Shapes the lives of a large part of the population.
 
+Keep the language of every finding clear. The text should be clean, understandable without looking up the law, and no more verbose than needed, without ever compromising clarity for extra conciseness.
+
 Once you have finished a law, append it to history.jsonl, even if you found nothing. Use the same ID as in law_id.
 
 {
@@ -40,6 +42,8 @@ Once you have finished a law, append it to history.jsonl, even if you found noth
   "findings": 0
 }
 
-Continue with the next law. Once you have covered them all, you may revisit laws already recorded in history.jsonl.
+Continue with the next law. Once you have covered them all, you may revisit laws already recorded in history.jsonl. Keep going for as long as there are real findings left to make. Only once the search is genuinely exhausted, with every law covered and revisiting no longer producing real findings, should you stop.
+
+Every so often, briefly review your existing findings in light of what you have found since. If you notice any issues, such as findings that no longer hold up, duplicates, unclear language or scores that no longer fit alongside your other findings, fix them directly in findings.jsonl. Do not nitpick.
 
 You may use Notes/ for your own notes, scripts and other working files.

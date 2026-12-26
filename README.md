@@ -37,7 +37,7 @@ You need an AI agent that supports MCP and can run unattended for a long time. W
 Start one agent in each folder with:
 
 ```
-/goal Follow prompt.md until further notice.
+/goal Follow the instructions in prompt.md.
 ```
 
 Results go to JSONL files in each folder. To follow progress, run this in the folder:
