@@ -70,7 +70,7 @@ Append one JSON object per scenario to findings.jsonl.
 
 Use exactly one listed value for each categorical field. Impact and likelihood must be integers from 1 to 10 or null. Explain each score in its reasoning field.
 
-Keep the language of every scenario and finding clear. The text should be clean, understandable without looking up the law, and no more verbose than needed, without ever compromising clarity for extra conciseness. The scenarios and findings should be easy to read and make sense on their own.
+Keep the language of every scenario and finding clear. The text should be clean, understandable without looking up the law, and no more verbose than needed, without ever compromising clarity for extra conciseness. Together, a scenario and its finding should be easy to read and make sense on their own.
 
 Once you have checked every scenario for a law, append it to history.jsonl. Use the same ID as in law_id.
 
