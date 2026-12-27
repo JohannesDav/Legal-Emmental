@@ -23,6 +23,21 @@ LOGO = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="78 48 457 548">
     M154 489 H497 V559 H154 A35 35 0 0 1 154 489 Z"/>
 </svg>"""
 
+# A square, pixel-aligned version for browser tabs, independent of the page theme.
+FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <style>
+    .cover{fill:#405e75}.paper{fill:#ffffff}
+    @media(prefers-color-scheme:dark){.cover{fill:#b3c7d8}.paper{fill:#191919}}
+  </style>
+  <path class="cover" d="M3 0H15V4a2.25 2.25 0 0 0 0 4.5V13h-1v2h1v1H3a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2Z"/>
+  <g class="paper">
+    <circle cx="5.5" cy="3.5" r="2"/>
+    <circle cx="10" cy="9" r="1.6"/>
+    <circle cx="5" cy="10" r="1"/>
+    <path d="M3.5 13H13v2H3.5a1 1 0 0 1 0-2Z"/>
+  </g>
+</svg>"""
+
 ROOT = Path(__file__).resolve().parent
 
 
@@ -239,7 +254,7 @@ def build():
     if updated != readme:
         files[readme_path] = updated.encode("utf-8")
     output = ROOT / "index.html"
-    page = HTML.replace("ICON_URL", quote(LOGO)).replace("HEADER_ICON", LOGO)
+    page = HTML.replace("ICON_URL", quote(FAVICON)).replace("HEADER_ICON", LOGO)
     page = page.replace("DISCLAIMER_TEXT", escape(md["disclaimer"], quote=False))
     files[output] = page.replace("DATA_JSON", payload).encode("utf-8")
     # Publish the index last, replacing the old page only after all data is ready.
@@ -272,23 +287,24 @@ try{
 *{box-sizing:border-box}
 :root:not([data-theme="light"]){
   color-scheme:dark;
-  --paper:#202121;--surface:#252726;--expanded:#2a2c2b;--chip:#323534;
-  --ink:#e5e4df;--gray:#b1b4b1;--intro:#c5c7c3;--body:#d2d3cf;
-  --primary:#a2bfb7;--accent:#789d94;--soft:#33423f;--focus:#a5c3c0;
-  --line:#393c3b;--border:#4b4f4e;--hover:#767c79;--track:#444947;
-  --header:#191b1b;--field:#1a1c1c;--divider:#536863;--outline:#526560;--overlay:#0c0d0dc2;
+  --paper:#1b1b1b;--surface:#232323;--expanded:#292929;--chip:#323232;
+  --ink:#f0f0ef;--gray:#b6b6b6;--intro:#c9c9c9;--body:#ddd;
+  --primary:#b3c7d8;--reference:#b3cde2;--accent:#8ea4b6;--soft:#31383e;--focus:#b6cadf;
+  --line:#393939;--border:#505050;--hover:#878787;--track:#414141;
+  --field:#212121;--overlay:#0c0d0dc2;
+  --rail:#2d2d2d;--selected:#c6d1d9;--selected-ink:#222b32;
 }
 :root[data-theme="light"]{
   color-scheme:light;
-  --filter-active:#eeefec;--select-border:#c7c9c5;
-  --paper:#f7f8f6;--surface:white;--expanded:#fafcfb;--chip:#f1f2ef;
-  --ink:#182e37;--gray:#53636a;--intro:#455960;--body:#394e56;
-  --primary:#14635f;--accent:#25857d;--soft:#e2f2ee;--focus:#3979b6;
-  --line:#dce2e1;--border:#d6d8d5;--hover:#939997;--track:#eaeae6;
-  --header:white;--field:white;--divider:#a1c9c3;--outline:#86b8b2;--overlay:#181a2066;
+  --paper:#f9f9f9;--surface:#fff;--expanded:#f7f7f7;--chip:#efefef;
+  --ink:#212326;--gray:#5c6165;--intro:#45484b;--body:#333639;
+  --primary:#405e75;--reference:#385b78;--accent:#657e91;--soft:#e3eaef;--focus:#405e75;
+  --line:#e2e2e2;--border:#d3d3d3;--hover:#919191;--track:#e7e7e7;
+  --field:#fff;--overlay:#181a2066;
+  --rail:#ebebeb;--selected:#354654;--selected-ink:#fbfdfd;
 }
 html{scrollbar-gutter:stable;background:var(--paper)}
-.logo path{fill:var(--ink)}
+.logo path{fill:var(--primary)}
 #theme{position:absolute;right:0;justify-content:center;width:40px;height:40px;border-radius:50%;
   border:1px solid var(--line);color:var(--body);flex:none}
 #theme:hover{background:var(--soft);color:var(--primary)}
@@ -297,12 +313,10 @@ html{scrollbar-gutter:stable;background:var(--paper)}
 :root:not([data-theme="light"]) input::placeholder{color:var(--gray);opacity:1}
 body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
 .wrap{width:min(1100px,91%);margin:auto}
-header{background:var(--header);border-bottom:1px solid var(--line)}
-.flex,button,.control,nav,.metrics,.tools{display:flex;align-items:center;gap:10px}
-.brand{position:relative;padding:23px 0 8px}
-.project{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px;color:var(--gray);font-size:15px}
+.flex,button,.control,.metrics,.tools{display:flex;align-items:center;gap:10px}
+.brand{position:relative;padding:23px 0 4px;font-size:21px;letter-spacing:-.8px;font-weight:710}
+.project{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin:0;color:var(--gray)}
 .project a{font-size:14px;font-weight:550;text-underline-offset:3px}
-.brand{font-size:21px;letter-spacing:-.8px;font-weight:710}
 .logo{display:flex;width:30px;height:36px}
 .logo svg{width:100%;height:100%}
 button,input,select{color:inherit;font:inherit;min-width:0}
@@ -311,14 +325,17 @@ button{background:none;border:0;padding:0;font-weight:550}
 button:hover,a,summary:hover{color:var(--primary)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 svg.icon{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-nav{gap:clamp(15px,3vw,45px)}
-nav button{padding:13px 0 16px;position:relative;font-size:14px;color:var(--gray);gap:8px}
-nav span{font-size:12px;background:var(--chip);border-radius:6px;padding:1px 7px;font-variant-numeric:tabular-nums}
-nav [aria-current]{color:var(--primary)}
-nav [aria-current] span{background:var(--soft)}
-nav [aria-current]:after{content:"";position:absolute;bottom:-1px;height:3px;left:0;right:0;background:var(--accent)}
-.hero{padding:30px 0 25px}
-h1,h2{font:normal 36px/1.1 Georgia,serif;letter-spacing:-1.4px;margin:0 0 12px}
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;padding:4px;
+  margin-top:20px;background:var(--rail);border-radius:12px}
+nav button{justify-content:center;gap:8px;min-height:46px;padding:8px 0;border-radius:9px;
+  font-size:16px;font-weight:600;line-height:1.35;letter-spacing:-.22px;color:var(--body);
+  -webkit-tap-highlight-color:transparent}
+nav span{font-size:13px;font-weight:450;letter-spacing:0;color:var(--gray);font-variant-numeric:tabular-nums}
+@media(hover:hover){nav button:not([aria-current]):hover{background:var(--paper);color:var(--primary)}}
+nav button[aria-current]{background:var(--selected);color:var(--selected-ink)}
+nav [aria-current] span{color:inherit;font-size:12px}
+.hero{padding:28px 0 22px}
+h1,h2{font:normal 30px/1.1 Georgia,serif;letter-spacing:-1px;margin:0 0 12px}
 #intro{max-width:84ch;color:var(--intro);line-height:1.65;margin:0}
 #showPrompt{color:var(--primary);font-size:14px;gap:6px;margin-top:7px;padding:4px 0}
 #showPrompt:hover{text-decoration:underline;text-underline-offset:3px}
@@ -338,11 +355,11 @@ input:focus{outline:none}
 .sort svg{position:absolute;left:14px;pointer-events:none}
 .sort select{padding-left:42px}
 .box:hover{border-color:var(--hover)}
-#toggle[aria-expanded=true]{background:var(--filter-active,var(--chip))}
+#toggle[aria-expanded=true]{background:var(--chip)}
 #equality{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:14px;flex-wrap:wrap}
 #equality>div{min-width:0}
 #equality .caption{display:block;font-weight:600;font-size:16px;margin-bottom:6px}
-#equality select{width:100%;height:41px;border-color:var(--select-border,var(--border))}
+#equality select{width:100%;height:41px;border-color:var(--border)}
 #effects{display:flex;background:var(--field);border-radius:8px;border:1px solid var(--line);padding:3px}
 #effects button{justify-content:center;padding:6px 12px;border-radius:5px;color:var(--gray)}
 #effects [aria-pressed=true]{background:var(--soft);color:var(--primary)}
@@ -358,15 +375,21 @@ summary{display:flex;align-items:center;gap:28px;padding:22px 25px;list-style:no
 summary::-webkit-details-marker{display:none}
 summary:hover,details[open] summary{background:var(--expanded)}
 .copy{flex:1;min-width:0}
-.ref{font-size:13px;font-weight:620;color:var(--primary);margin-bottom:6px}
+.ref{font-size:13px;font-weight:620;color:var(--reference);margin-bottom:6px}
 .text,.question{line-height:1.55;color:var(--ink)}
 .secondary{margin-top:7px}
 .secondary strong{font-weight:630;color:var(--ink);margin-right:5px}
 .question{font-weight:620;margin:10px 0}
 .answers{display:flex;flex-wrap:wrap;gap:6px 24px;color:var(--gray);font-size:14px}
 .answers strong{color:var(--ink);margin-left:6px}
-.metrics{gap:20px;text-align:right;color:var(--gray);font-size:12px}
+.metrics{gap:20px;text-align:right;color:var(--gray)}
 .metric{min-width:74px}
+button.metric{display:block;text-align:inherit;font-weight:inherit;cursor:help}
+.metric-label{text-decoration:underline dotted var(--hover);text-underline-offset:3px}
+.metric:hover .metric-label,.metric:focus-visible .metric-label{text-decoration-color:currentColor}
+#metric-tip{position:fixed;z-index:2;width:min(255px,calc(100% - 24px));padding:10px 13px;
+  background:var(--surface);color:var(--body);border:1px solid var(--border);border-radius:9px;
+  box-shadow:0 3px 14px #0002;font-size:14px;pointer-events:none}
 .metric b{font-weight:610;font-size:17px;color:var(--ink);display:block;font-variant-numeric:tabular-nums}
 .metric small{color:var(--gray);font-size:13px;font-weight:400}
 .meter{display:block;margin-top:5px;background:var(--track);height:4px;border-radius:4px}
@@ -378,6 +401,7 @@ dl{margin:0;border-top:1px solid var(--line);padding-top:3px}
 dt{margin:15px 0 3px;font-weight:650;font-size:14px}
 dd{margin:0;color:var(--body);max-width:82ch;line-height:1.65}
 dd+dd{margin-top:5px}
+dd a{text-underline-offset:3px;text-decoration-thickness:1px}
 details,dialog{overflow-wrap:anywhere}
 #pages{justify-content:center;gap:22px;margin:20px 0;font-size:14px}
 :disabled{opacity:.4;cursor:default}
@@ -386,34 +410,29 @@ dialog{background:var(--surface);width:min(92%,480px);padding:28px;border:0;bord
 dialog::backdrop{background:var(--overlay)}
 dialog button{float:right;padding:6px}
 h2{font-size:32px;letter-spacing:-.7px}
-.agent-picker{display:none}
 .empty{text-align:center;padding:42px 10px;color:var(--gray)}
+@media(max-width:990px){
+nav button{flex-direction:column;gap:2px;font-size:15px}
+}
 @media(max-width:850px){
-nav{justify-content:space-between;gap:6px}
-nav button{font-size:13px;gap:4px}
 summary{gap:15px;padding:18px}
 .metrics{gap:10px}
 .detail{padding:0 18px 20px}
 }
 @media(max-width:720px){
-nav{display:none}
+nav{grid-template-columns:repeat(6,minmax(0,1fr));margin-top:16px}
+nav button{grid-column:span 2;min-height:51px;padding:6px 0;font-size:clamp(12px,3.65vw,16px);letter-spacing:-.3px}
+nav button:nth-child(n+4){grid-column:span 3}
+nav span{font-size:12px}
 #equality{gap:12px}
 #equality>div{width:100%}
 #effects button{flex:auto;font-size:13px;padding:9px 3px}
 input{font-size:16px}
-.agent-picker{display:flex;position:relative;align-items:center;margin-bottom:15px;color:var(--primary)}
-.agent-picker span,.agent-picker svg{position:absolute;pointer-events:none}
-.agent-picker span{left:12px;padding-right:11px;border-right:1px solid var(--divider);font-size:13px;font-weight:550}
-.agent-picker svg.icon{right:12px;width:21px;height:21px;stroke-width:2.3}
-#mobile{appearance:none;width:100%;height:48px;padding:0 40px 0 76px;border:1px solid var(--outline);
-  border-radius:9px;background:var(--soft);font-size:16px;font-weight:620}
-#mobile:hover,#mobile:active{border-color:var(--primary)}
-.brand{padding:14px 0 6px}
-.project{font-size:14px;margin-bottom:16px}
-.brand{font-size:18px}
+.brand{padding-top:14px;font-size:18px}
+.project{font-size:14px}
 .logo{width:25px;height:30px}
-.hero{padding:24px 0 20px}
-h1{font-size:24px;letter-spacing:-1px}
+.hero{padding:22px 0 18px}
+h1{font-size:21px;letter-spacing:-.6px}
 #promptDialog .flex{padding:12px 16px}
 #promptText{padding:16px;font-size:14px}
 #promptDialog h2{font-size:23px}
@@ -421,21 +440,25 @@ h1{font-size:24px;letter-spacing:-1px}
 .tools{flex-wrap:wrap;gap:8px}
 .control{flex-basis:100%}
 .sort{flex:1;min-width:0}
-.sort select{width:100%;padding-left:9px}
+.sort select{appearance:none;width:100%;padding:0 34px 0 12px}
+.sort::after{content:"";position:absolute;right:15px;top:50%;width:7px;height:7px;
+  border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;
+  transform:translateY(-70%) rotate(45deg);pointer-events:none}
 .sort svg{display:none}
 .box{padding:0 10px}
 summary{display:grid;grid-template-columns:1fr auto;gap:13px;padding:16px}
 .copy{grid-column:1/-1}
-.metrics{gap:18px;text-align:left}
-.metric{display:flex;gap:5px;align-items:center;min-width:0}
-.metric b{font-size:14px}
+.metrics{gap:24px;text-align:left}
+.metric b{font-size:16px}
 .meter{display:none}
 #filters label{flex:1 1 145px}
 .bar{margin:14px 0 9px}
 #pages{gap:10px;font-size:13px}
 }
-@media(max-width:350px){#effects{display:grid;grid-template-columns:1fr 1fr;gap:2px}}
 @media(max-width:380px){.metrics{flex-wrap:wrap;gap:5px 12px}.tools{font-size:13px}}
+@media(max-width:370px){#toggle svg{display:none}}
+@media(max-width:350px){#effects{display:grid;grid-template-columns:1fr 1fr;gap:2px}}
+@media(max-width:340px){.sort select{padding-left:8px;padding-right:29px}.sort::after{right:12px}#toggle{padding:0 6px}}
 </style>
 <header><div class="wrap">
 <div class="brand flex"><span class="logo" aria-hidden="true">HEADER_ICON</span>Legal Emmental
@@ -446,11 +469,6 @@ summary{display:grid;grid-template-columns:1fr auto;gap:13px;padding:16px}
 <p class="project"><span>AI agents looking for holes in Swiss law.</span>
 <a href="https://github.com/JohannesDav/Legal-Emmental" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
 <nav aria-label="Agents"></nav>
-<label class="agent-picker">
-<span>Agent</span>
-<select id="mobile"></select>
-<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-</label>
 </div></header>
 <main class="wrap">
 <section class="hero">
@@ -480,6 +498,7 @@ summary{display:grid;grid-template-columns:1fr auto;gap:13px;padding:16px}
 <div class="flex" id="pages"><button class="box" id="prev">Previous</button><span></span><button class="box" id="next">Next</button></div>
 <footer><strong>Disclaimer:</strong> DISCLAIMER_TEXT<br>Scores and percentages are only agent estimates.</footer>
 </main>
+<div id="metric-tip" role="tooltip" hidden></div>
 <dialog id="promptDialog" aria-labelledby="promptTitle">
 <div class="flex"><h2 id="promptTitle"></h2><button aria-label="Close prompt" autofocus><svg class="icon" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
 <div id="promptText"></div>
@@ -527,15 +546,33 @@ function formula(){
   return labels[score]+' × '+labels[weight].toLowerCase();
 }
 const notes={
+ likelihood:'How often the situation arises in practice.',
  agreement:'Estimated share of Swiss legal professionals who would agree the fix is an improvement.',
  expected_support:'Estimated share of eligible voters who would vote for change.',
  intensity:'How strongly voters would care.',
  conflict_probability:'Estimated probability that the Federal Supreme Court would find a conflict if it could review the provision freely.'
 };
-const list=$('#list'),search=$('#search'),sort=$('#sort'),filters=$('#filters'),mobile=$('#mobile');
+const list=$('#list'),search=$('#search'),sort=$('#sort'),filters=$('#filters');
 const states={},collator=new Intl.Collator('en',{numeric:true});
 let agent,fields,page,matched,revision=0,searchTimer;
 const law=r=>r.law_id.split(' ')[0];
+// Keep source annotations as plain text and only link HTTP(S) destinations.
+function appendLinks(node,text){
+  function link(label,url){
+    const a=el('a','',label);
+    a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+    node.append(a);
+  }
+  if(/^https?:\/\/\S+$/i.test(text))return link(text,text);
+  const pattern=/\[([^\]\n]+)\]\((https?:\/\/(?:[^\s()]|\([^\s()]*\))+)\)/gi;
+  let start=0;
+  for(const match of text.matchAll(pattern)){
+    node.append(text.slice(start,match.index));
+    link(match[1],match[2]);
+    start=match.index+match[0].length;
+  }
+  node.append(text.slice(start));
+}
 function expand(r,body){
   const dl=el('dl');
   function add(title,value){
@@ -543,10 +580,7 @@ function expand(r,body){
     dl.append(el('dt','',title));
     for(const item of [value].flat()){
       const dd=el('dd');
-      if(/^https?:\/\/\S+$/i.test(item)){
-        const a=el('a','',item);
-        a.href=item;a.target='_blank';a.rel='noopener noreferrer';dd.append(a);
-      }else dd.textContent=item;
+      appendLinks(dd,item);
       dl.append(dd);
     }
   }
@@ -566,15 +600,50 @@ function expand(r,body){
 
   add(({Equality:'Justification',Constitution:'Case for constitutionality'})[agent]||'Case for keeping the rule',r.rationale);
   if(agent!=='Opinion')add('Proposed changes',r.fixes);
-  if(combinations[agent]){
-    const [score,weight]=combinations[agent];
-    const percentage=max[weight]===100;
-    add(formula(),r[score]+' × '+r[weight]+(percentage?'%':'')+' = '+combined(r)+(percentage?' / 10':' / 100'));
-  }
-  for(const key of fields)if(notes[key])add(labels[key],notes[key]);
   add('Sources',r.sources);
   body.append(dl);
 }
+const impactNotes={
+ Fuzzer:'How serious the consequences are each time the situation arises.',
+ Constitution:'How much the conflict matters in practice.',
+ Equality:'How much the difference in treatment matters in practice.',
+ Housekeeping:'How much the proposed fix would change in practice.'
+};
+const tip=$('#metric-tip');
+let tipOwner;
+function hideTip(){
+  tip.hidden=true;
+  tipOwner=null;
+}
+function metricButton(key){
+  const button=el('button','metric');
+  const note=key==='impact'?impactNotes[agent]:notes[key];
+  button.append(el('span','metric-label',labels[key]));
+  button.setAttribute('aria-description',note);
+  function show(){
+    tipOwner=button;
+    tip.textContent=note;
+    tip.hidden=false;
+    const box=button.getBoundingClientRect();
+    const left=box.left+(box.width-tip.offsetWidth)/2;
+    tip.style.left=Math.max(12,Math.min(left,root.clientWidth-tip.offsetWidth-12))+'px';
+    tip.style.top=(box.top>tip.offsetHeight+8?box.top-tip.offsetHeight-8:box.bottom+8)+'px';
+  }
+  button.onpointerenter=e=>{if(e.pointerType==='mouse')show()};
+  button.onpointerleave=e=>{if(e.pointerType==='mouse'&&tipOwner===button)hideTip()};
+  button.onfocus=()=>{if(button.matches(':focus-visible'))show()};
+  button.onblur=()=>{if(tipOwner===button)hideTip()};
+  button.onclick=e=>{
+    e.preventDefault();
+    if(tipOwner===button&&e.pointerType==='touch')hideTip();
+    else show();
+  };
+  return button;
+}
+document.addEventListener('pointerdown',e=>{if(tipOwner&&!tipOwner.contains(e.target))hideTip()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hideTip()});
+window.addEventListener('scroll',hideTip,{passive:true});
+window.addEventListener('resize',hideTip);
 function finding(r){
   const item=el('details'),head=el('summary'),copy=el('div','copy'),metrics=el('div','metrics');
   copy.append(el('div','ref','SR '+r.law_id+(r.instrument?' · '+cap(r.instrument):'')));
@@ -597,12 +666,10 @@ function finding(r){
   if(r.problem)explain('Problem',r.problem);
   if(r.conflict)explain('Possible conflict',r.conflict);
   for(const key of fields.slice(0,2)){
-    const metric=el('div','metric',labels[key]),value=r[key];
+    const metric=max[key]?metricButton(key):el('div','metric',labels[key]),value=r[key];
     const score=el('b','',key==='effect'?effectLabels[value]:max[key]?value:cap(value));
     metric.append(score);
     if(max[key]){
-      metric.title=key==='likelihood'?'How often the situation arises in practice.':
-        notes[key]||'Practical impact on a scale of 1 to 10';
       score.append(el('small','',max[key]===10?' / 10':'%'));
       const meter=el('span','meter'),fill=el('i');
       fill.style.width=value/max[key]*100+'%';meter.append(fill);metric.append(meter);
@@ -717,6 +784,7 @@ function order(rows){
   });
 }
 async function render(token,focus=false){
+  hideTip();
   const data=agents[agent],count=matched?matched.length:data.initial;
   const pages=Math.ceil(count/size);
   page=Math.min(page,Math.max(0,pages-1));
@@ -810,7 +878,7 @@ function selectAgent(name){
   if(agent)states[agent]={query:search.value,order:sort.value,open:!filters.hidden,page,
     values:Object.fromEntries([...filters.querySelectorAll('select')].map(s=>[s.name,s.value]))};
   if(agent!==name)list.replaceChildren();
-  agent=name;mobile.value=name;
+  agent=name;
   const state=states[name]||{};
   fields=agents[name].fields;
   for(const btn of $('nav').children){
@@ -849,9 +917,8 @@ for(const [name,{count}] of Object.entries(agents)){
   const btn=el('button','',name);
   btn.dataset.name=name;btn.append(el('span','',fmt(count)));
   btn.onclick=()=>selectAgent(name);
-  $('nav').append(btn);mobile.add(new Option(name+' ('+fmt(count)+')',name));
+  $('nav').append(btn);
 }
-mobile.onchange=()=>selectAgent(mobile.value);
 $('#toggle').onclick=()=>showFilters(filters.hidden);
 $('#clear').onclick=()=>{
   if(agent==='Equality'){setEffect('');characteristic.value=''}
