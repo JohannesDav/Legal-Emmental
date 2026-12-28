@@ -79,8 +79,7 @@ The tokens break down as follows. The last column shows roughly what they would 
 |---|---:|---:|---:|
 | Cache writes | 96,573,749 | $10.00 | $965.74 |
 | Cached input | 8,592,316,974 | $0.40 | $3,436.93 |
-| Reasoning | 1,102,686 | $40.00 | $44.11 |
-| Output excluding reasoning | 16,235,002 | $40.00 | $649.40 |
+| Output | 17,337,688 | $40.00 | $693.51 |
 | **Total** | **8,706,228,411** | | **$5,096.17** |
 
 <!-- /usage:breakdown -->

@@ -178,13 +178,11 @@ def token_breakdown(usage):
     # GPT-6.3 Astra Standard, USD per million short-context tokens, 2026-12-28.
     # https://developers.openai.com/api/docs/models/gpt-6.3-astra
     cached = usage["cached_input_tokens"]
-    reasoning = usage["reasoning_output_tokens"]
     categories = [
         # Estimate all uncached input at the 30-minute cache-write rate.
         ("Cache writes", usage["input_tokens"] - cached, 10),
         ("Cached input", cached, 0.40),
-        ("Reasoning", reasoning, 40),
-        ("Output excluding reasoning", usage["output_tokens"] - reasoning, 40),
+        ("Output", usage["output_tokens"], 40),
     ]
     table = ["| Token type | Tokens | USD per million | Estimated cost (USD) |",
              "|---|---:|---:|---:|"]
