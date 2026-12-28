@@ -785,3 +785,243 @@
 {"id": "810.30 Arts. 32-35", "title": "HFG – Weiterverwendung von Proben und Gesundheitsdaten, Einwilligung und Ausnahmen", "findings": 9}
 {"id": "810.301 Arts. 14-23a", "title": "HFV – Bewilligung, Schutzmassnahmen, Meldungen und Aufbewahrung bei Forschung mit Personen", "findings": 6}
 {"id": "810.301 Arts. 24-40, Annex 2 §§ 4-5", "title": "HFV – Weiterverwendung, Information, Bewilligung und Meldung bei Forschung mit bestehenden Daten und Proben", "findings": 12}
+{"id": "221.213.15", "title": "Bundesgesetz über Rahmenmietverträge und deren Allgemeinverbindlicherklärung", "findings": 14}
+{"id": "221.213.151", "title": "VRA – Verordnung über Rahmenmietverträge und deren Allgemeinverbindlicherklärung", "findings": 5}
+{"id": "220 Arts. 253-253b", "title": "OR – Mietvertrag, Nebenräume, gemischte Verträge und Ausnahmen vom Mieterschutz", "findings": 7}
+{"id": "220 Arts. 269-269a", "title": "OR – Missbräuchliche Mietzinse, Rendite, Vergleichsmieten und Kosten", "findings": 9}
+{"id": "220 Arts. 270-270b", "title": "OR – Anfechtung des Anfangsmietzinses, Herabsetzung und einseitige Vertragsänderungen", "findings": 10}
+{"id": "220 Arts. 269b-269d, 270c-270e", "title": "OR – Index- und Staffelmiete, Mitteilung von Änderungen und Vertrag während des Verfahrens", "findings": 7}
+{"id": "221.213.11 Arts. 12-13", "title": "VMWG – Kostensteigerungen, Referenzzinssatz und Überwälzung von Hypothekarzinsänderungen", "findings": 6}
+{"id": "221.213.111", "title": "Zinssatzverordnung – Erhebung des für die Mietzinse massgebenden hypothekarischen Durchschnittszinssatzes", "findings": 5}
+{"id": "431.01 Arts. 14-17", "title": "BStatG – Statistikgeheimnis, Datenverknüpfung, Aufbewahrung und kantonaler Datenschutz", "findings": 5}
+{"id": "431.011 Arts. 24-36", "title": "BStatV – Identifikatoren, Datenabgleich, Verknüpfung, Anonymisierung und Aufbewahrung", "findings": 8}
+{"id": "431.012.13", "title": "Datenverknüpfungsverordnung des EDI – Projektkennungen, Mitwirkung Dritter und Unabhängigkeit", "findings": 4}
+{"id": "431.011 Arts. 37-39", "title": "BStatV – Weitergabe statistischer Einzeldaten und Verknüpfung im Auftrag Dritter", "findings": 4}
+{"id": "431.01 Arts. 1-9", "title": "BStatG – Erhebungen, Datenzugriff, Auskunftspflicht und Mitwirkung", "findings": 7}
+{"id": "431.01 Arts. 10-13", "title": "BStatG – Register, Informationslieferungen an das Bundesamt und Koordination", "findings": 5}
+{"id": "431.01 Arts. 18-27", "title": "BStatG – Veröffentlichung, Forschung, Gebühren, Strafrecht und internationale Zusammenarbeit", "findings": 8}
+{"id": "431.09", "title": "GebV-Stat – Gebühren für statistische Dienstleistungen und Registerdaten", "findings": 6}
+{"id": "152.3 Arts. 1-5", "title": "BGÖ – Geltungsbereich und amtliche Dokumente", "findings": 9}
+{"id": "152.3 Arts. 6-9", "title": "BGÖ – Zugangsrecht, Ausnahmen, besondere Fälle und Anonymisierung", "findings": 14}
+{"id": "152.3 Arts. 10-24", "title": "BGÖ – Verfahren, Gebühren, Beauftragter und Übergangsrecht", "findings": 9}
+{"id": "152.31", "title": "VBGÖ – Öffentlichkeitsverordnung", "findings": 12}
+{"id": "128 Arts. 27-33", "title": "ISG – Zweck, Personenkreis, Prüfstufen, Mitwirkung und Zeitpunkt der Personensicherheitsprüfung", "findings": 7}
+{"id": "128 Arts. 34-37", "title": "ISG – Datenerhebung, Amtshilfe, Kosten und Einstellung der Personensicherheitsprüfung", "findings": 7}
+{"id": "128 Arts. 38-44", "title": "ISG – Sicherheitsrisiko, Erklärungen, Auflagen, Wiederholungen und Rechtsschutz", "findings": 10}
+{"id": "128 Arts. 45-48", "title": "ISG – Informationssystem für Personensicherheitsprüfungen, Zugriffe und Aufbewahrung", "findings": 7}
+{"id": "128.31 Arts. 1-17 and Annex 2", "title": "VPSP – Funktionenlisten, Prüfstufen, Zuständigkeiten und Voraussetzungen", "findings": 10}
+{"id": "128.31 Arts. 18-29", "title": "VPSP – Mitwirkung, Datenerhebung, Auflagen, Mitteilungen, Wiederverwendung, Wiederholung und Rechtsschutz", "findings": 10}
+{"id": "128.31 Arts. 30-38", "title": "VPSP – Bescheinigung, Datenschutz, elektronischer Verkehr, Gebühren und Übergang", "findings": 4}
+{"id": "922.0 Arts. 1-11a", "title": "JSG – Jagdplanung, Jagderlaubnis, Schonzeiten, Artenschutz, Regulierung und Lebensräume", "findings": 8}
+{"id": "922.01 Arts. 1-3ter", "title": "JSV – Nachsuche, Fachkunde, Hilfsmittel und Ausnahmen, Schonzeiten und Nachtjagd", "findings": 8}
+{"id": "922.0 Arts. 12-14", "title": "JSG – Abwehr von Gefahren, Wildschäden, Entschädigung, Dokumentation und Forschung", "findings": 8}
+{"id": "922.0 Arts. 15-16", "title": "JSG – Haftung bei der Jagd und obligatorische Haftpflichtversicherung", "findings": 2}
+{"id": "922.0 Arts. 17-19", "title": "JSG – Vergehen, Übertretungen und Verantwortlichkeit bei Tätigkeit für andere", "findings": 8}
+{"id": "922.0 Arts. 20-29", "title": "JSG – Jagdausschluss, Strafverfolgung, Daten, Schadenersatz, Aufsicht und Zwangsmassnahmen", "findings": 11}
+{"id": "922.01 Arts. 4-4e and Annex 3", "title": "JSV – Regulierung geschützter Arten, Steinbockkolonien, Wolfsregionen, Finanzhilfen und Wildruhezonen", "findings": 10}
+{"id": "922.01 Arts. 5-8d and Annexes 1-2", "title": "JSV – Präparate, Pflege und Haltung, Falknerei, Handel, gebietsfremde Tiere und Wildtierkorridore", "findings": 10}
+{"id": "922.01 Arts. 9-10i", "title": "JSV – Einzelabschüsse, Verhütung und Entschädigung von Wildschäden, Herdenschutz und Daten über Grossraubtiere", "findings": 18}
+{"id": "922.01 Arts. 11-22", "title": "JSV – Forschung, Wildtiermanagement, Markierung, Versicherung, Zuständigkeit, Statistik und Listenänderungen", "findings": 5}
+{"id": "910.13 Arts. 39-49", "title": "DZV – Normalbesatz, Offenhaltung, Hang- und Steillagen, Alpung, Sömmerung und Herdenschutz", "findings": 14}
+{"id": "910.13 Arts. 105-107a", "title": "DZV – Beitragskürzung, höhere Gewalt, besondere Ausnahmen und vorzeitige Abalpung", "findings": 5}
+{"id": "451 Arts. 12-12g, 25e", "title": "NHG – Beschwerderecht, Wohnbauten, Verfahren, Vereinbarungen, Kosten und Übergangsrecht", "findings": 15}
+{"id": "451.1 Arts. 1-3", "title": "NHV – Mitwirkung der Fachorgane und Begriff des Kulturdenkmals für das Verbandsbeschwerderecht", "findings": 2}
+{"id": "814.076", "title": "VBO – Bezeichnung, Überprüfung und Berichterstattung beschwerdeberechtigter Organisationen", "findings": 5}
+{"id": "451 Arts. 1-11", "title": "NHG – Bundesaufgaben, Inventare, Erhaltung, Begutachtung und militärische Anlagen", "findings": 7}
+{"id": "451.12 Arts. 1-15 and Annex 2", "title": "VISOS – Inventarisierung, Erhaltungsziele und Eingriffe in Ortsbilder einschliesslich der Änderung vom 1. November 2026", "findings": 7}
+{"id": "451.11 Arts. 1-13", "title": "VBLN – Grenzen der Schutzgebiete, Beurteilung von Eingriffen, Ersatz und bestehende Nutzungen", "findings": 5}
+{"id": "814.01 Arts. 10a-10h", "title": "USG – Umweltverträglichkeitsprüfung, Berichte, Zugang zu Umweltinformationen und Ressourcenschonung", "findings": 8}
+{"id": "814.01 Arts. 55-57", "title": "USG – Verbandsbeschwerde, Beteiligung am Planverfahren, Kosten und Behördenbeschwerde", "findings": 7}
+{"id": "510.10 Arts. 126-130", "title": "MG – Militärische Plangenehmigung, Beteiligung, Geheimhaltung und vorzeitige Besitzeinweisung", "findings": 9}
+{"id": "510.51", "title": "MPV – Militärische Planverfahren, Geheimhaltung, Ausnahmen, Mitwirkung, Änderungen und Baubeginn", "findings": 10}
+{"id": "510.518", "title": "Bundesgesetz über den Schutz militärischer Anlagen – Aufenthaltsverbote, Medien, Bewachung, Strafen und Militärjustiz", "findings": 11}
+{"id": "510.518.1", "title": "Anlageschutzverordnung – Einstufung, Bewilligungen, Aufnahmen, private Bewachung und Meldepflichten", "findings": 11}
+{"id": "510.10 Art. 92a", "title": "MG – Waffeneinsatz gegen zivile und staatliche Luftfahrzeuge, Entscheidungsbefugnis und Notfälle", "findings": 5}
+{"id": "748.111.1", "title": "VWL – Wahrung der Lufthoheit, Bewilligungen, Überwachung, Zuständigkeiten und luftpolizeiliche Eingriffe", "findings": 6}
+{"id": "748.132.1 Arts. 6-8", "title": "VFSD – Skyguide, Aufgabenübertragung, Ausbildung und Arbeitskampf", "findings": 3}
+{"id": "221.229.1 Arts. 38-47a", "title": "VVG – Schadenfall, Auskünfte, Verjährung, Mehrfachversicherung und AHV-Nummer", "findings": 8}
+{"id": "221.229.1 Arts. 48-61", "title": "VVG – Sachversicherung, Handänderung, Schadensermittlung und Haftpflicht", "findings": 5}
+{"id": "221.229.1 Arts. 73-96", "title": "VVG – Lebensversicherung, Begünstigung, Vollstreckung, Umwandlung und kollektive Personenversicherung", "findings": 6}
+{"id": "221.229.1 Arts. 97-104", "title": "VVG – Zwingende Bestimmungen, professionelle Versicherungsnehmer, Arbeitslose und Übergangsrecht", "findings": 5}
+{"id": "221.229.1 Arts. 1-37", "title": "VVG – Antrag, Informations- und Anzeigepflichten, Prämien, Gefahrserhöhung und Vertragsende", "findings": 6}
+{"id": "321.0 Arts. 1-9a", "title": "MStG – Persönlicher Geltungsbereich, Zivilpersonen, Mitwirkung, Aktivdienst und Kriegszeiten", "findings": 9}
+{"id": "321.0 Art. 10", "title": "MStG – Auslandtaten, Einstellung und ausländische Strafurteile", "findings": 2}
+{"id": "321.0 Arts. 218-223", "title": "MStG – Abgrenzung der Gerichtsbarkeit, Verfahrensvereinigung, Ermächtigungen und Kompetenzkonflikte", "findings": 7}
+{"id": "321.0 Arts. 180-194", "title": "MStG – Disziplinarfehler, Strafzumessung, Ausgangssperre, Bussen, Umwandlung und Arrest", "findings": 7}
+{"id": "321.0 Arts. 195-205", "title": "MStG – Disziplinarstrafgewalt, Anhörung, Anhaltung und Strafkontrolle", "findings": 7}
+{"id": "321.0 Arts. 206-213", "title": "MStG – Disziplinarbeschwerde, Gerichtsweg, Fristen, Säumnis und Rechtsmittelverzicht", "findings": 9}
+{"id": "322.1 Arts. 1-17", "title": "MStP – Unabhängigkeit, Richterwahl, Rangordnung, Gerichtsbesetzung und Oberauditor", "findings": 5}
+{"id": "322.1 Arts. 18-25e", "title": "MStP – Rechtshilfe, Vorladungen und Datenschutz in hängigen Verfahren", "findings": 6}
+{"id": "322.1 Arts. 26-37", "title": "MStP – Sprachregionen, besonderer Gerichtsstand und Ausstand", "findings": 7}
+{"id": "516.41", "title": "Verordnung über die Militärjustiz (MJV)", "findings": 12}
+{"id": "322.2 Arts. 38-46", "title": "MStV – Untersuchungsbefehl, Verteidigung und Zuweisung gemischter Verfahren", "findings": 7}
+{"id": "642.21 Arts. 21-33, 70d", "title": "VStG – Rückerstattung, Verwirkung, Fristen und Übergangsrecht", "findings": 16}
+{"id": "642.21 Arts. 1-9", "title": "VStG – Steuergegenstand, Beteiligungsrechte, Geldspielgewinne, Versicherungen und Kundenguthaben", "findings": 19}
+{"id": "642.21 Arts. 10-20a", "title": "VStG – Steuerpflicht, Überwälzung, persönliche Haftung, Zins, Verjährung und Meldung", "findings": 17}
+{"id": "642.21 Arts. 34-47", "title": "VStG – Verfahren, Amtshilfe, Steuergeheimnis, Auskunft und Sicherstellung", "findings": 17}
+{"id": "745.11 Arts. 57-58b", "title": "VPB – Fahrausweise und Informationssysteme über Reisende ohne gültigen Fahrausweis", "findings": 11}
+{"id": "745.1 Arts. 57-60", "title": "PBG – Übertretungen, Vergehen, Verfolgung von Amtes wegen und Zuständigkeit", "findings": 11}
+{"id": "742.147.2", "title": "VüV-ÖV – Videoüberwachung im öffentlichen Verkehr", "findings": 8}
+{"id": "745.1 Arts. 52-56", "title": "PBG – Aufsicht, Öffentlichkeitsprinzip, Datenbearbeitung, Videoüberwachung und Rechtsweg", "findings": 16}
+{"id": "745.1 Arts. 61-67", "title": "PBG – Verwaltungsmassnahmen, Meldungen, Vollzug und Übergangsrecht", "findings": 9}
+{"id": "745.2", "title": "BGST – Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr", "findings": 21}
+{"id": "745.21", "title": "VST – Sicherheitsorgane der Transportunternehmen, Einsatzmittel, Sicherheitsleistung und private Anbieter", "findings": 11}
+{"id": "364 Arts. 1-18", "title": "ZAG – Geltungsbereich, Grundsätze, Gewaltanwendung, Hilfsmittel und Waffen", "findings": 11}
+{"id": "364 Arts. 19-21", "title": "ZAG – Kurzfristiges Festhalten, Wegweisung, Durchsuchungen und Beschlagnahme", "findings": 11}
+{"id": "364 Arts. 22-33", "title": "ZAG – Medizinische Versorgung, Transporte, Rückführungen auf dem Luftweg, Ausbildung und Haftung", "findings": 9}
+{"id": "364.3 Arts. 15-26", "title": "ZAV – Transportauftrag, Reisefähigkeit, Fesselung und Transportbedingungen", "findings": 11}
+{"id": "364.3 Arts. 27-39", "title": "ZAV – Rückführungen auf dem Luftweg, Ausbildung und Schlussbestimmungen", "findings": 9}
+{"id": "364.3 Arts. 1-14", "title": "ZAV – Geltung, zugelassene Zwangsmittel, Bewaffnung und Prüfung", "findings": 15}
+{"id": "812.21 Arts. 23-30", "title": "HMG – Abgabekategorien, Verschreibung, Versandhandel, Grosshandel und Abgabebewilligung", "findings": 19}
+{"id": "812.21 Arts. 31-33", "title": "HMG – Werbung für Arzneimittel und aufgehobener Art. 33", "findings": 9}
+{"id": "812.212.5 Arts. 1-13", "title": "AWV – Geltungsbereich und Fachwerbung", "findings": 13}
+{"id": "812.212.5 Arts. 14-26", "title": "AWV – Publikumswerbung, Werbeelemente, Vorkontrolle, interne Kontrollen und Schlussrecht", "findings": 26}
+{"id": "812.21 Arts. 82-85", "title": "HMG – Vollzug, internationale Zusammenarbeit, Verfahren und Rechtsschutz", "findings": 6}
+{"id": "420.1 Arts. 9-13", "title": "FIFG – Forschungsförderungsinstitutionen, wissenschaftliche Integrität, Verfahren und Rechtsschutz", "findings": 15}
+{"id": "642.211 Arts. 1-13", "title": "VStV – Abrechnung, Kontrolle, Steuersicherung, Löschung und Rückvergütung zu Unrecht bezahlter Steuern", "findings": 13}
+{"id": "642.211 Arts. 14-26a", "title": "VStV – Obligationen, Kundenguthaben, Konzernfinanzierung, Ausschüttungen und Meldeverfahren", "findings": 19}
+{"id": "510.10 Art. 92", "title": "MG – Polizeibefugnisse der Truppe und der zivilen Militärverwaltung", "findings": 6}
+{"id": "510.32", "title": "Verordnung über die Polizeibefugnisse der Armee (VPA)", "findings": 37}
+{"id": "322.1 Arts. 166-171", "title": "MStP – Beschwerde gegen Untersuchungshandlungen, Zuständigkeit, Fristen und Kosten", "findings": 10}
+{"id": "843.1 Arts. 13-25", "title": "VWEG – Mietzinsüberwachung, Eigentümerwechsel, Erneuerung und Finanzierung", "findings": 14}
+{"id": "843 Arts. 33-46", "title": "WEG – Wohnbaufinanzierung, Verbilligung der Mietzinse, Mietzinsüberwachung und Zweckerhaltung", "findings": 9}
+{"id": "843.1 Arts. 26-33", "title": "VWEG – Belegung, Einkommens- und Vermögensgrenzen, Anspruch und Wegfall der Zusatzverbilligungen", "findings": 17}
+{"id": "843 Arts. 47-50", "title": "WEG – Erwerb, Umwandlung und Sicherung von Wohnungs- und Hauseigentum", "findings": 4}
+{"id": "843.1 Arts. 34-44a", "title": "VWEG – Voraussetzungen und Sicherung der Hilfe für Wohnungs- und Hauseigentum", "findings": 8}
+{"id": "843 Arts. 51-68", "title": "WEG – Gemeinnütziger Wohnungsbau, Verfahren, Daten, Sanktionen und Übergangsrecht", "findings": 14}
+{"id": "843.1 Arts. 61-78", "title": "VWEG – Prioritäten, Durchführung, Zusicherung, Abrechnung und Rechtsschutz", "findings": 7}
+{"id": "843 Arts. 1-11", "title": "WEG – Geltungsbereich, Erschliessung, Baulandumlegung, Bauverpflichtung und Grenzregulierung", "findings": 9}
+{"id": "843 Arts. 12-24", "title": "WEG – Erschliessungsdarlehen und vorsorglicher Landerwerb", "findings": 6}
+{"id": "843 Arts. 25-32", "title": "WEG – Wohnungsmarktforschung, Bauforschung, Auskunftspflicht und Baurationalisierung", "findings": 2}
+{"id": "843.1 Arts. 1-12", "title": "VWEG – Beiträge zur Erschliessung, Landerwerb und Forschung", "findings": 7}
+{"id": "843.1 Arts. 45-60a", "title": "VWEG – Anforderungen an Bauvorhaben und Förderung des gemeinnützigen Wohnungsbaus", "findings": 9}
+{"id": "842.1 Arts. 60-62", "title": "WFV – Wohnbaugenossenschaften des Bundespersonals, altrechtliche Darlehen und Schlussbestimmungen", "findings": 4}
+{"id": "842.18", "title": "Verordnung des WBF über Wohnbaugenossenschaften des Bundespersonals", "findings": 26}
+{"id": "842 Arts. 33-45", "title": "WFG – Organisationen des gemeinnützigen Wohnungsbaus, Forschung, Finanzierung und Gebühren", "findings": 11}
+{"id": "842 Arts. 46-61", "title": "WFG – Vollzug, Datenschutz, Sanktionen, Rechtsschutz und Schlussbestimmungen", "findings": 16}
+{"id": "842.1 Arts. 36-45", "title": "WFV – Gemeinnützige Organisationen, Aufsicht, Bürgschaften und Fonds de roulement", "findings": 15}
+{"id": "842.1 Arts. 46-49", "title": "WFV – Forschungsförderung und Datenschutz", "findings": 5}
+{"id": "313.0 Arts. 32-36", "title": "VStrR – Verteidigung, Zustellung, Teilnahme und Akteneinsicht", "findings": 13}
+{"id": "313.0 Arts. 37-44", "title": "VStrR – Untersuchung, Protokolle, Befragung, Gutachten und Augenschein", "findings": 15}
+{"id": "313.0 Arts. 19-20", "title": "VStrR – Anzeige, Sofortmassnahmen und Untersuchungszuständigkeit", "findings": 7}
+{"id": "313.0 Arts. 22-24", "title": "VStrR – Gerichtsstand, Jugendliche und Bundesanwaltschaft", "findings": 5}
+{"id": "313.0 Arts. 25-27", "title": "VStrR – Beschwerdekammer, Beweise, Kosten und Beschwerdewege", "findings": 8}
+{"id": "313.0 Arts. 28-29", "title": "VStrR – Beschwerdebefugnis, Frist, Wirkung und Ausstand", "findings": 4}
+{"id": "313.0 Art. 30", "title": "VStrR – Rechtshilfe und Streitigkeiten zwischen Behörden", "findings": 5}
+{"id": "313.0 Arts. 31-31a", "title": "VStrR – Fristen, Form und Zustellung", "findings": 5}
+{"id": "313.0 Arts. 45-46", "title": "VStrR – Voraussetzungen der Zwangsmassnahmen, Beschlagnahme und Anwaltsgeheimnis", "findings": 11}
+{"id": "313.0 Art. 47", "title": "VStrR – Herausgabe, Verwahrung und vorzeitige Verwertung", "findings": 5}
+{"id": "313.0 Arts. 48-49", "title": "VStrR – Haus- und Personendurchsuchung, Anordnung und Durchführung", "findings": 10}
+{"id": "313.0 Art. 50(1)-(2)", "title": "VStrR – Durchsuchung von Aufzeichnungen, private und berufliche Geheimnisse", "findings": 8}
+{"id": "313.0 Art. 50(3)", "title": "VStrR – Einsprache, Siegelung und gerichtliche Freigabe", "findings": 12}
+{"id": "313.0 Arts. 51-52", "title": "VStrR – Vorläufige Festnahme, Beschwerde gegen Freilassung und Haftgründe", "findings": 12}
+{"id": "313.0 Arts. 53-56", "title": "VStrR – Haftbefehl, Fahndung, richterliche Einvernahme und Benachrichtigung", "findings": 5}
+{"id": "313.0 Art. 57", "title": "VStrR – Dauer der Untersuchungshaft und Haftverlängerung", "findings": 4}
+{"id": "313.0 Art. 58", "title": "VStrR – Haftvollzug und Kontakt mit der Verteidigung", "findings": 6}
+{"id": "313.0 Art. 59", "title": "VStrR – Haftentlassung und Übergang zur Sicherheitshaft", "findings": 5}
+{"id": "313.0 Art. 60", "title": "VStrR – Ersatzmassnahmen und Verfall der Sicherheitsleistung", "findings": 4}
+{"id": "313.0 Art. 61", "title": "VStrR – Inhalt und Eröffnung des Schlussprotokolls, Beweisanträge", "findings": 5}
+{"id": "313.0 Art. 62", "title": "VStrR – Zuständigkeit für den Entscheid, rechtliches Gehör und Mitteilung der Einstellung", "findings": 4}
+{"id": "313.0 Arts. 81-83", "title": "VStrR – Verfahren vor dem Bundesstrafgericht und ergänzende Anwendung der StPO", "findings": 2}
+{"id": "313.0 Art. 84", "title": "VStrR – Wiederaufnahme rechtskräftig abgeschlossener Verwaltungsstrafverfahren", "findings": 4}
+{"id": "313.0 Arts. 85-89", "title": "VStrR – Antrag, Sicherung des Anspruchs und richterliche Prüfung bei Revision", "findings": 6}
+{"id": "313.0 Arts. 90-93", "title": "VStrR – Vollstreckung, Umwandlung von Bussen und Rückgabe beschlagnahmter Gegenstände", "findings": 5}
+{"id": "313.0 Arts. 94-95", "title": "VStrR – Verfahrenskosten, Gebühren und Kostenauflage durch die Verwaltung", "findings": 5}
+{"id": "313.0 Arts. 96-98", "title": "VStrR – Beschwerden über Kosten, gerichtliche Kostenverlegung und Vergütung an Kantone", "findings": 4}
+{"id": "313.0 Art. 99", "title": "VStrR – Entschädigung für Haft, Verteidigung und Schäden Dritter", "findings": 5}
+{"id": "313.0 Arts. 100-102", "title": "VStrR – Geltendmachung von Entschädigungen, gerichtliche Beurteilung und Rückgriff", "findings": 6}
+{"id": "313.0 Arts. 103-107", "title": "VStrR – Abwesenheitsverfahren, Wiedereinsetzung und Schlussbestimmungen", "findings": 4}
+{"id": "313.32 Arts. 1-4", "title": "Verordnung über Kosten und Entschädigungen im Verwaltungsstrafverfahren – Kostenzusammenzug, Übersetzung und Barauslagen", "findings": 5}
+{"id": "313.32 Arts. 5-6", "title": "Verordnung über Kosten und Entschädigungen im Verwaltungsstrafverfahren – amtliche Verteidigung und Auskunftspersonen", "findings": 4}
+{"id": "313.32 Arts. 6a-10", "title": "Verordnung über Kosten und Entschädigungen im Verwaltungsstrafverfahren – Spruchgebühren und Säumniskosten", "findings": 5}
+{"id": "313.32 Arts. 11-18", "title": "Verordnung über Kosten und Entschädigungen im Verwaltungsstrafverfahren – Entschädigungsnachweis, Schreib- und Kanzleigebühren", "findings": 4}
+{"id": "745.1 Arts. 18b-18c", "title": "PBG – Benützungsvorschriften, Verfügungen der Unternehmen und Nebennutzungen", "findings": 6}
+{"id": "745.11 Arts. 59-60", "title": "VPB – Ausschluss vom Transport und Entzug des Fahrausweises im Sportverkehr", "findings": 6}
+{"id": "745.1 Arts. 12-15a", "title": "PBG – Transportpflicht, Fahrplan, Betrieb, Tarife und Fahrgastinformation", "findings": 6}
+{"id": "745.1 Arts. 16-18a", "title": "PBG – Direkter Verkehr, Vertriebsinfrastruktur, Mindeststandards und Durchsetzung", "findings": 6}
+{"id": "745.11 Arts. 55a-56a", "title": "VPB – Tarifgestaltung und Information, direkter Verkehr und gemeinsame Vertriebssysteme", "findings": 4}
+{"id": "151.34", "title": "VböV – Verordnung über die behindertengerechte Gestaltung des öffentlichen Verkehrs", "findings": 6}
+{"id": "151.342 Arts. 1-9", "title": "VAböV – Geltungsbereich und allgemeine Anforderungen an Zugänglichkeit, Information und Billettbezug", "findings": 8}
+{"id": "151.342 Arts. 10-22", "title": "VAböV – Bus- und Trolleybushaltestellen, Fahrzeugausrüstung, Seilbahnen und Evaluation", "findings": 8}
+{"id": "173.320.2 Arts. 1-6a", "title": "VGKE – Auslagen, Gerichtsgebühren, Kostenverzicht und solidarische Haftung vor dem Bundesverwaltungsgericht", "findings": 7}
+{"id": "173.320.2 Arts. 7-15", "title": "VGKE – Parteientschädigung, Vertretungskosten, amtliche Bestellung und Kostennote", "findings": 7}
+{"id": "173.320.2 Arts. 16-23", "title": "VGKE – Zeugen, Auskunftspersonen, Sachverständige, Dolmetschen und Übersetzen", "findings": 4}
+{"id": "172.021 Arts. 60-62", "title": "VwVG – Verfahrensdisziplin, Beschwerdeentscheid und Änderung zulasten einer Partei", "findings": 7}
+{"id": "172.021 Arts. 63-65", "title": "VwVG – Verfahrenskosten, Parteientschädigung und unentgeltliche Rechtspflege", "findings": 13}
+{"id": "172.021 Arts. 66-71a", "title": "VwVG – Revision und Erläuterung von Beschwerdeentscheiden, Aufsichtsanzeige", "findings": 10}
+{"id": "172.021 Arts. 80-82", "title": "VwVG – Aufhebung bisherigen Rechts, Übergangsregel und Inkrafttreten", "findings": 0}
+{"id": "172.056.1 Art. 43", "title": "BöB – Abbruch des Vergabeverfahrens", "findings": 3}
+{"id": "822.41 Art. 13", "title": "BGSA – Ausschluss von öffentlichen Aufträgen, Kürzung von Finanzhilfen und öffentliche Liste", "findings": 10}
+{"id": "172.056.1 Art. 44", "title": "BöB – Ausschluss, Streichung und Widerruf des Zuschlags", "findings": 15}
+{"id": "172.056.1 Art. 45", "title": "BöB – Sanktionen, Meldungen und Liste der gesperrten Anbieterinnen", "findings": 7}
+{"id": "172.056.11 Art. 24", "title": "VöB – Vereinbarte Preisprüfung, Mitwirkung und Rückforderung", "findings": 5}
+{"id": "172.056.11 Arts. 25-27", "title": "VöB – Sanktionsliste, Zugangsrecht der WEKO und Veröffentlichung von Aufträgen ab 50 000 Franken", "findings": 5}
+{"id": "172.056.11 Arts. 20-23", "title": "VöB – Sprachen der Publikationen, Unterlagen, Eingaben und des Vergabeverfahrens", "findings": 8}
+{"id": "172.056.1 Arts. 46-50", "title": "BöB – Angebotsfristen, Veröffentlichungen, Aufbewahrung und Statistik", "findings": 10}
+{"id": "172.056.1 Arts. 59-63", "title": "BöB – Kommission Beschaffungswesen Bund-Kantone, Vollzug und Schlussbestimmungen", "findings": 1}
+{"id": "172.056.11 Arts. 28-32", "title": "VöB – Statistik, Finanzierung der KBBK und Schlussbestimmungen", "findings": 1}
+{"id": "822.41 Arts. 1-3", "title": "BGSA – Zugang zur vereinfachten Lohnabrechnung und Steuerbezug durch AHV-Ausgleichskassen", "findings": 6}
+{"id": "642.11 Art. 37a", "title": "DBG – Abgeltende Quellensteuer für kleine Arbeitsentgelte", "findings": 4}
+{"id": "642.14 Art. 11(4)", "title": "StHG – Vereinfachtes Abrechnungsverfahren bei den Kantons- und Gemeindesteuern", "findings": 2}
+{"id": "822.411 Art. 1", "title": "VOSA – Anmeldung, Wechsel, Ausschluss und Bezugsprovision beim vereinfachten Verfahren", "findings": 3}
+{"id": "642.118.2 Arts. 21-24", "title": "QStV – Bemessung, Abrechnung und Weiterleitung der Steuern für kleine Arbeitsentgelte", "findings": 5}
+{"id": "822.41 Arts. 4-6", "title": "BGSA – Kantonale Kontrollorgane, Verschwiegenheit und Auswahl der Kontrollen", "findings": 4}
+{"id": "822.41 Arts. 7-8", "title": "BGSA – Zutritt, Befragungen, Unterlagen, Ausweiskontrollen und Mitwirkung", "findings": 8}
+{"id": "822.41 Art. 9", "title": "BGSA – Feststellungen, Unterschrift und Weitergabe des Kontrollprotokolls", "findings": 5}
+{"id": "822.41 Arts. 18-22", "title": "BGSA – Behinderung der Kontrolle, Amtspflichten, Evaluation und Schlussbestimmungen", "findings": 4}
+{"id": "822.41 Arts. 10-11", "title": "BGSA – Rückmeldungen zu Entscheiden und Zusammenarbeit der Behörden", "findings": 5}
+{"id": "822.41 Art. 12", "title": "BGSA – Weiterleitung von Kontrollergebnissen an Steuer-, Sozialversicherungs-, Migrations- und weitere Stellen", "findings": 9}
+{"id": "822.41 Arts. 17-17a", "title": "BGSA – Bearbeitung von Daten natürlicher und juristischer Personen", "findings": 5}
+{"id": "822.411 Arts. 9-9a", "title": "VOSA – Zugriffsrechte, Datensicherheit und Löschfristen bei Kontrollen", "findings": 5}
+{"id": "822.41 Arts. 14-15", "title": "BGSA – Arbeitnehmeransprüche bei Ausreise und Feststellungsklage der Gewerkschaften", "findings": 5}
+{"id": "822.41 Art. 16", "title": "BGSA – Kontrollgebühren und Verteilung der Lohnkosten", "findings": 5}
+{"id": "822.411 Arts. 7-8", "title": "VOSA – Kreis der Gebührenpflichtigen, Stundenansatz und Finanzierung durch den Bund", "findings": 7}
+{"id": "822.411 Arts. 2-4", "title": "VOSA – Koordination, Delegation von Kontrollen und einzufordernde Nachweise", "findings": 5}
+{"id": "822.411 Arts. 5-6", "title": "VOSA – Einkommensgrenze für Steuermeldungen und Umfang der Sanktionsliste", "findings": 4}
+{"id": "822.411 Arts. 10-11", "title": "VOSA – Änderung bisherigen Rechts und Inkrafttreten", "findings": 0}
+{"id": "823.20 Art. 9(2)(f)", "title": "EntsG – Verwaltungssanktionen wegen Verletzung zwingender Mindestlöhne bei Anstellung in der Schweiz", "findings": 5}
+{"id": "823.20 Art. 9(2)(b)-(d)", "title": "EntsG – Geldbeträge, Dienstleistungssperren und Sanktionen für Erstunternehmer", "findings": 6}
+{"id": "823.20 Art. 9(2)(e)", "title": "EntsG – Dienstleistungssperre wegen verweigerter Auskunft, Kontrollbehinderung oder Nichtzahlung", "findings": 6}
+{"id": "823.20 Art. 9(1), (2)(a) and (g)", "title": "EntsG – Verstossmeldungen, Sanktionen für Melde-, Nachweis- und Unterkunftsmängel und Kontrollkosten", "findings": 5}
+{"id": "823.20 Art. 9(3)", "title": "EntsG – Zustellung der Sanktionsentscheide und öffentliche Liste des SECO", "findings": 4}
+{"id": "823.201 Art. 17a", "title": "EntsV – Abruf der Sanktionen und Löschung fünf Jahre nach Ausspruch", "findings": 5}
+{"id": "823.20 Arts. 1-1b", "title": "EntsG – Geltungsbereich, Nachweis selbstständiger Erwerbstätigkeit und sofortiger Arbeitsunterbruch", "findings": 9}
+{"id": "823.20 Arts. 12-13", "title": "EntsG – Strafbestimmungen und kantonale Strafverfolgung", "findings": 7}
+{"id": "823.20 Art. 7", "title": "EntsG – Kontrollorgane, Herausgabe, Beweislast, Zutritt und Kontrollkosten", "findings": 7}
+{"id": "823.20 Arts. 8-8a", "title": "EntsG – Informationsaustausch, Meldungen der Arbeitslosenkassen und elektronische Plattform", "findings": 4}
+{"id": "823.201 Art. 13a", "title": "EntsV – Zugriffsrechte der Kontrollvereine, Dateiübermittlung und automatische Vernichtung", "findings": 3}
+{"id": "823.20 Arts. 7a, 10-11, 14-15", "title": "EntsG – Inspektoren, Verbandsklage, Aufsicht und Geltungsdauer", "findings": 4}
+{"id": "823.201 Arts. 16a-17, 18-19", "title": "EntsV – Umfang, Leistungsvereinbarungen, Finanzierung, Mindestkontrollzahl und Bundesbehörden", "findings": 5}
+{"id": "823.201 Arts. 9-13, 14-16", "title": "EntsV – Entschädigung der Sozialpartner, Wahl, Aufgaben, Zusammenarbeit und Kosten der tripartiten Kommissionen", "findings": 6}
+{"id": "823.20 Art. 2(2)-(2quater)", "title": "EntsG – Beiträge an Ausgleichskassen und Weiterbildung, Kautionen und Konventionalstrafen", "findings": 4}
+{"id": "823.20 Art. 2(1), (3)-(5), Art. 3", "title": "EntsG – Mindestbedingungen, Entlöhnung, Auslagenersatz, Unterkunft und Sozialabgaben", "findings": 7}
+{"id": "823.20 Art. 4", "title": "EntsG – Ausnahmen von den Mindestvorschriften für Entlöhnung und Ferien", "findings": 3}
+{"id": "823.201 Arts. 3-5", "title": "EntsV – Geringfügige Arbeiten, Montage, Garantie und Abgrenzung des Baugewerbes", "findings": 6}
+{"id": "823.201 Arts. 1-2, 8", "title": "EntsV – Bestandteile der Mindestentlöhnung, langfristige Entsendungen, Arbeitszeit und Nachweis der Sozialbeiträge", "findings": 8}
+{"id": "823.20 Art. 6", "title": "EntsG – Voranmeldung, achttägige Wartefrist und Weiterleitung der Einsatzmeldungen", "findings": 6}
+{"id": "823.201 Arts. 6-7", "title": "EntsV – Meldefreie Tage, Ausnahmen, Pflichtangaben, Bestätigungsgebühr und Weitergabe der Bewilligung", "findings": 10}
+{"id": "142.203 Arts. 9, 32-32a", "title": "VFP – Anmeldeverfahren, Stellenantritt, selbstständige Dienstleistungen, Grenzgänger und Sanktionen", "findings": 10}
+{"id": "142.20 Arts. 91, 117", "title": "AIG – Prüfung der Arbeitsberechtigung, tatsächliche Arbeitgeber, Auftraggeber und Strafrahmen", "findings": 6}
+{"id": "142.20 Art. 122", "title": "AIG – Sanktionen gegen Arbeitgeber und Haftung für Lebensunterhalt, Behandlung und Rückreise", "findings": 4}
+{"id": "142.20 Art. 117a", "title": "AIG – Strafbarkeit unterlassener Stellenmeldungen und Bewerbungsgespräche", "findings": 3}
+{"id": "142.20 Art. 123", "title": "AIG – Gebühren, Barauslagen, kantonale Höchstgrenzen und formlose Geltendmachung", "findings": 3}
+{"id": "142.209 Arts. 1-7, 9", "title": "GebV-AIG – Gebührenpflicht, solidarische Haftung, Bemessung, Vorschüsse und kantonale Tarife", "findings": 5}
+{"id": "142.209 Art. 8", "title": "GebV-AIG – Kantonale Höchstgebühren, Ausweiskosten, Familienangehörige und ablehnende Entscheide", "findings": 6}
+{"id": "142.209 Arts. 10-11", "title": "GebV-AIG – Aufhebung von Einreiseverboten, ZEMIS-Verrechnung und Arbeitgebergebühren", "findings": 5}
+{"id": "142.209 Arts. 12-15", "title": "GebV-AIG – Visumgebühren, Reduktionen und Befreiungen für Familien, Forschung, Veranstaltungen und Dienstpässe", "findings": 7}
+{"id": "142.20 Art. 99", "title": "AIG – Zustimmung des SEM nach rechtskräftigen kantonalen Gerichtsurteilen und Umfang der Bundesaufsicht", "findings": 4}
+{"id": "142.201 Arts. 85-86", "title": "VZAE – Fakultative Vorlage, Zustimmungsbedingungen, Verweigerungsgründe und Ausstellung des Ausweises", "findings": 7}
+{"id": "142.201 Arts. 83-84 except 83a", "title": "VZAE – Arbeitsmarktlicher Vorentscheid, Bedingungen, Pauschalzustimmung und Geltungsdauer", "findings": 5}
+{"id": "142.20 Arts. 32-33, 38, 40", "title": "AIG – Kurzaufenthalts- und Aufenthaltsbewilligung, Arbeitsmobilität, Auflagen und Zuständigkeit", "findings": 8}
+{"id": "142.201 Arts. 54-57", "title": "VZAE – Zweckwechsel, Stellenwechsel, Erneuerung und Aneinanderreihung von Kurzaufenthaltsbewilligungen", "findings": 7}
+{"id": "142.201 Arts. 58-59", "title": "VZAE – Dauer der Aufenthaltsbewilligung, Ausweispapiere, Frist und Aufenthalt während der Verlängerung", "findings": 4}
+{"id": "142.201.1", "title": "ZV-EJPD – Auswahl der zustimmungspflichtigen Bewilligungen und Vorentscheide durch das EJPD und das SEM", "findings": 19}
+{"id": "142.20 Art. 34", "title": "AIG – Niederlassung, zeitliche Voraussetzungen, Ausbildung und Rückstufung", "findings": 4}
+{"id": "142.201 Arts. 60-63", "title": "VZAE – Sprachkenntnisse, Einbezug der Familie, Wiedererteilung, Rückstufung und Kontrollfrist der Niederlassung", "findings": 8}
+{"id": "142.20 Arts. 36-37", "title": "AIG – Freie Wohnortwahl im Kanton, Bewilligung des Kantonswechsels, Erwerbstätigkeit und Widerrufsgründe", "findings": 6}
+{"id": "142.201 Arts. 66-70 except 67a", "title": "VZAE – Räumliche Geltung der Bewilligung, vorübergehender Aufenthalt, Erwachsenenschutz und Vollzug", "findings": 5}
+{"id": "142.20 Arts. 35, 39", "title": "AIG – Wöchentliche Rückkehr, Verlängerung und berufliche Mobilität bei Grenzgängerbewilligungen", "findings": 5}
+{"id": "142.201 Art. 64", "title": "VZAE – Stellenwechsel von Asylsuchenden und Meldeverfahren bei anerkannten Flüchtlingen", "findings": 2}
+{"id": "142.20 Art. 98", "title": "AIG – Auffangzuständigkeit des SEM und Übertragung des Aufenthaltsrechts für Gaststaatbegünstigte", "findings": 2}
+{"id": "700 Art. 37a", "title": "RPG – Bestehende Gewerbebauten ausserhalb der Bauzone und Sonderregel für Gast- und Beherbergungsbetriebe", "findings": 3}
+{"id": "700.1 Art. 43", "title": "RPV – Nutzungsänderung und Erweiterung altrechtlicher Gewerbebauten, Wiederaufbau und Rückbaupflicht im Gastgewerbe", "findings": 6}

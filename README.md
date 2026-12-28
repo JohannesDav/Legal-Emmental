@@ -4,9 +4,9 @@ AI agents looking for holes in Swiss law: loopholes, provisions that have outliv
 
 The goal isn't to make a definitive judgment or to say that any of these should be revoked, but to flag the most important ones for human review. Have a look at [what they've found so far](https://www.johannesdavid.ch/Legal-Emmental/).
 
-Instead of a script that sends each law to a model through the API, we let agents browse the law themselves and decide what to read. Subscription tokens are heavily subsidized compared to the API, the models seem to work best in the harnesses they were built for, and the search is more focused. The flip side is that the agents don't give every law the same attention, and the results are more path dependent and less reproducible.
+Instead of a script that sends each law to a model through the API, we let agents browse Swiss federal law themselves and decide what to read. Subscription tokens are heavily subsidized compared to the API, the models seem to work best in the harnesses they were built for, and the search is more focused. The flip side is that the agents don't give every law the same attention, and the results are more path dependent and less reproducible.
 
-Together, the agents have logged about <!-- usage:hours -->122<!-- /usage:hours --> hours of active work and processed <!-- usage:tokens -->5.65<!-- /usage:tokens --> billion tokens, including cached input.
+Together, the agents have logged about <!-- usage:hours -->181<!-- /usage:hours --> hours of active work and processed <!-- usage:tokens -->8.71<!-- /usage:tokens --> billion tokens.
 
 Contributions are welcome, whether that's running the agents for longer, adapting them to other jurisdictions, or suggesting new things to look for.
 
@@ -34,7 +34,7 @@ Looks for provisions that may conflict with the Federal Constitution, and estima
 
 ## Running them
 
-You need an AI agent that supports MCP and can run unattended for a long time. We used GPT-6.3 Astra in Codex CLI, partly at medium effort with goal mode and partly with persistent mode as it was rolling out. The agents read laws and case law through the [OpenCaseLaw](https://opencaselaw.ch) MCP server, so add it (`https://mcp.opencaselaw.ch/mcp`), open the folder and give the agent its prompt.
+You need an AI agent that supports MCP and can run unattended for a long time. We used GPT-6.3 Astra in Codex CLI, mostly in persistent mode and with a goal set. The agents read laws and case law through the [OpenCaseLaw](https://opencaselaw.ch) MCP server, so add it (`https://mcp.opencaselaw.ch/mcp`), open the folder and give the agent its prompt.
 
 Start one agent in each folder with:
 
@@ -56,20 +56,34 @@ python3 build.py
 
 ## How long they ran
 
-This table shows how much work each agent has done so far.
+This table shows how much work each agent has done so far. They've only covered a fraction of Swiss federal law, so there's probably plenty left to find.
 
 <!-- usage:table -->
 
 | Agent | Laws or parts of laws reviewed | Estimated active hours | Tokens |
 |---|---:|---:|---:|
-| Fuzzer | 93 | 29.4 | 1.28B |
-| Housekeeping | 763 | 24.4 | 1.24B |
-| Opinion | 2,267 | 24.9 | 913M |
-| Equality | 2,084 | 22.1 | 1.10B |
-| Constitution | 787 | 21.2 | 1.12B |
-| **Total** | **5,994** | **122.1** | **5.65B** |
+| Fuzzer | 112 | 41.2 | 1.84B |
+| Housekeeping | 1,233 | 36.3 | 1.83B |
+| Opinion | 3,479 | 36.7 | 1.47B |
+| Equality | 4,195 | 34.0 | 1.82B |
+| Constitution | 1,027 | 33.2 | 1.74B |
+| **Total** | **10,046** | **181.4** | **8.71B** |
 
 <!-- /usage:table -->
+
+The tokens break down as follows. The last column shows roughly what they would have cost if we had used [the API](https://developers.openai.com/api/docs/models/gpt-6.3-astra) instead of a subscription.
+
+<!-- usage:breakdown -->
+
+| Token type | Tokens | USD per million | Estimated cost (USD) |
+|---|---:|---:|---:|
+| Cache writes | 96,573,749 | $10.00 | $965.74 |
+| Cached input | 8,592,316,974 | $0.40 | $3,436.93 |
+| Reasoning | 1,102,686 | $40.00 | $44.11 |
+| Output excluding reasoning | 16,235,002 | $40.00 | $649.40 |
+| **Total** | **8,706,228,411** | | **$5,096.17** |
+
+<!-- /usage:breakdown -->
 
 ## Thanks
 
@@ -81,3 +95,4 @@ This table shows how much work each agent has done so far.
 ## Disclaimer
 
 The agents' output has not been reviewed and is not legal advice. Don't act on any of it, least of all to get around or break a law.
+The agents have only covered a small part of Swiss law so far, so this is not a complete review and no conclusions should be drawn from a lack of findings.

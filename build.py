@@ -157,7 +157,7 @@ def token_label(count):
 def usage_blocks(readme):
     """Locate only the managed values, regardless of surrounding prose or order."""
     blocks = {}
-    for key in ("hours", "tokens", "table"):
+    for key in ("hours", "tokens", "table", "breakdown"):
         start, end = f"<!-- usage:{key} -->", f"<!-- /usage:{key} -->"
         if readme.count(start) != 1 or readme.count(end) != 1:
             return None
@@ -165,7 +165,7 @@ def usage_blocks(readme):
         content = readme[left:right].strip()
         if right < left or "<!--" in content:
             return None
-        if key == "table":
+        if key in ("table", "breakdown"):
             if any(not line.strip().startswith("|") for line in content.splitlines() if line.strip()):
                 return None
         elif not re.fullmatch(r"\d+(?:\.\d+)?", content):
@@ -174,8 +174,31 @@ def usage_blocks(readme):
     return blocks
 
 
+def token_breakdown(usage):
+    # GPT-6.3 Astra Standard, USD per million short-context tokens, 2026-12-28.
+    # https://developers.openai.com/api/docs/models/gpt-6.3-astra
+    cached = usage["cached_input_tokens"]
+    reasoning = usage["reasoning_output_tokens"]
+    categories = [
+        # Estimate all uncached input at the 30-minute cache-write rate.
+        ("Cache writes", usage["input_tokens"] - cached, 10),
+        ("Cached input", cached, 0.40),
+        ("Reasoning", reasoning, 40),
+        ("Output excluding reasoning", usage["output_tokens"] - reasoning, 40),
+    ]
+    table = ["| Token type | Tokens | USD per million | Estimated cost (USD) |",
+             "|---|---:|---:|---:|"]
+    total = 0
+    for label, count, rate in categories:
+        cost = count * rate / 1_000_000
+        total += cost
+        table.append(f"| {label} | {count:,} | ${rate:.2f} | ${cost:,.2f} |")
+    table.append(f"| **Total** | **{usage['total_tokens']:,}** | | **${total:,.2f}** |")
+    return table
+
+
 def update_usage(readme, agents):
-    """Refresh the summary and table together, or preserve both."""
+    """Refresh the summary and both tables together, or preserve all three."""
     blocks = usage_blocks(readme)
     if not blocks:
         print("Keeping README estimates: check the usage markers.")
@@ -191,7 +214,13 @@ def update_usage(readme, agents):
         return readme
 
     hours = sum(totals[name]["active"] for name in agents) / 3600
-    tokens = sum(totals[name]["total_tokens"] for name in agents)
+    usage = {key: sum(totals[name][key] for name in agents) for key in codex_usage.FIELDS}
+    tokens = usage["total_tokens"]
+    if (usage["input_tokens"] + usage["output_tokens"] != tokens
+            or not 0 <= usage["cached_input_tokens"] <= usage["input_tokens"]
+            or not 0 <= usage["reasoning_output_tokens"] <= usage["output_tokens"]):
+        print("Keeping README estimates: inconsistent token counts.")
+        return readme
     values = {"hours": f"{hours:.0f}", "tokens": f"{tokens / 1e9:.2f}"}
     for key, value in values.items():
         left, right = blocks[key]
@@ -208,6 +237,7 @@ def update_usage(readme, agents):
     table.append(f"| **Total** | **{sum(reviewed.values()):,}** | **{hours:.1f}** | **{token_label(tokens)}** |")
     newline = "\r\n" if "\r\n" in readme else "\n"
     values["table"] = newline.join(["", "", *table, "", ""])
+    values["breakdown"] = newline.join(["", "", *token_breakdown(usage), "", ""])
     # Work backwards so earlier offsets remain valid.
     for key in sorted(blocks, key=blocks.get, reverse=True):
         left, right = blocks[key]
@@ -287,7 +317,7 @@ try{
 *{box-sizing:border-box}
 :root:not([data-theme="light"]){
   color-scheme:dark;
-  --paper:#1b1b1b;--surface:#232323;--expanded:#292929;--chip:#323232;
+  --paper:#171717;--surface:#232323;--expanded:#292929;--chip:#323232;
   --ink:#f0f0ef;--gray:#b6b6b6;--intro:#c9c9c9;--body:#ddd;
   --primary:#b3c7d8;--reference:#b3cde2;--accent:#8ea4b6;--soft:#31383e;--focus:#b6cadf;
   --line:#393939;--border:#505050;--hover:#878787;--track:#414141;
@@ -314,7 +344,7 @@ html{scrollbar-gutter:stable;background:var(--paper)}
 body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
 .wrap{width:min(1100px,91%);margin:auto}
 .flex,button,.control,.metrics,.tools{display:flex;align-items:center;gap:10px}
-.brand{position:relative;padding:23px 0 4px;font-size:21px;letter-spacing:-.8px;font-weight:710}
+.brand{position:relative;padding:23px 0 6px;font-size:21px;letter-spacing:-.8px;font-weight:710}
 .project{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin:0;color:var(--gray)}
 .project a{font-size:14px;font-weight:550;text-underline-offset:3px}
 .logo{display:flex;width:30px;height:36px}
@@ -327,13 +357,13 @@ button:hover,a,summary:hover{color:var(--primary)}
 svg.icon{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;padding:4px;
   margin-top:20px;background:var(--rail);border-radius:12px}
-nav button{justify-content:center;gap:8px;min-height:46px;padding:8px 0;border-radius:9px;
+nav button{display:block;text-align:center;min-height:46px;padding:8px 0;border-radius:9px;
   font-size:16px;font-weight:600;line-height:1.35;letter-spacing:-.22px;color:var(--body);
   -webkit-tap-highlight-color:transparent}
-nav span{font-size:13px;font-weight:450;letter-spacing:0;color:var(--gray);font-variant-numeric:tabular-nums}
+nav span{margin-left:8px;font-size:13px;font-weight:450;letter-spacing:0;color:var(--gray);font-variant-numeric:tabular-nums}
 @media(hover:hover){nav button:not([aria-current]):hover{background:var(--paper);color:var(--primary)}}
 nav button[aria-current]{background:var(--selected);color:var(--selected-ink)}
-nav [aria-current] span{color:inherit;font-size:12px}
+nav [aria-current] span{color:inherit}
 .hero{padding:28px 0 22px}
 h1,h2{font:normal 30px/1.1 Georgia,serif;letter-spacing:-1px;margin:0 0 12px}
 #intro{max-width:84ch;color:var(--intro);line-height:1.65;margin:0}
@@ -412,7 +442,8 @@ dialog button{float:right;padding:6px}
 h2{font-size:32px;letter-spacing:-.7px}
 .empty{text-align:center;padding:42px 10px;color:var(--gray)}
 @media(max-width:990px){
-nav button{flex-direction:column;gap:2px;font-size:15px}
+nav button{font-size:15px}
+nav span{display:block;margin:2px 0 0}
 }
 @media(max-width:850px){
 summary{gap:15px;padding:18px}
