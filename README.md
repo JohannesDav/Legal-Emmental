@@ -6,7 +6,7 @@ The goal isn't to make a definitive judgment or to say that any of these should 
 
 Instead of a script that sends each law to a model through the API, we let agents browse Swiss federal law themselves and decide what to read. Subscription tokens are heavily subsidized compared to the API, the models seem to work best in the harnesses they were built for, and the search is more focused. The flip side is that the agents don't give every law the same attention, and the results are more path dependent and less reproducible.
 
-Together, the agents have logged about <!-- usage:hours -->181<!-- /usage:hours --> hours of active work and processed <!-- usage:tokens -->8.71<!-- /usage:tokens --> billion tokens.
+Together, the agents have logged about <!-- usage:hours -->207<!-- /usage:hours --> hours of active work and processed <!-- usage:tokens -->9.95<!-- /usage:tokens --> billion tokens.
 
 Contributions are welcome, whether that's running the agents for longer, adapting them to other jurisdictions, or suggesting new things to look for.
 
@@ -62,12 +62,12 @@ This table shows how much work each agent has done so far. They've only covered 
 
 | Agent | Laws or parts of laws reviewed | Estimated active hours | Tokens |
 |---|---:|---:|---:|
-| Fuzzer | 112 | 41.2 | 1.84B |
+| Fuzzer | 127 | 67.2 | 3.09B |
 | Housekeeping | 1,233 | 36.3 | 1.83B |
 | Opinion | 3,479 | 36.7 | 1.47B |
 | Equality | 4,195 | 34.0 | 1.82B |
 | Constitution | 1,027 | 33.2 | 1.74B |
-| **Total** | **10,046** | **181.4** | **8.71B** |
+| **Total** | **10,061** | **207.4** | **9.95B** |
 
 <!-- /usage:table -->
 
@@ -77,10 +77,10 @@ The tokens break down as follows. The last column shows roughly what they would 
 
 | Token type | Tokens | USD per million | Estimated cost (USD) |
 |---|---:|---:|---:|
-| Cache writes | 96,573,749 | $10.00 | $965.74 |
-| Cached input | 8,592,316,974 | $0.40 | $3,436.93 |
-| Output | 17,337,688 | $40.00 | $693.51 |
-| **Total** | **8,706,228,411** | | **$5,096.17** |
+| Cache writes | 109,234,864 | $10.00 | $1,092.35 |
+| Cached input | 9,820,708,459 | $0.40 | $3,928.28 |
+| Output | 20,219,150 | $40.00 | $808.77 |
+| **Total** | **9,950,162,473** | | **$5,829.40** |
 
 <!-- /usage:breakdown -->
 
